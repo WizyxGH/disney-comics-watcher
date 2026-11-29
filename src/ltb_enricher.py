@@ -67,6 +67,14 @@ def _parse_issue_date(soup) -> str | None:
                 return f"{d}/{m_str}/{y}"
     return None
 
+def _parse_cover_url(soup) -> str | None:
+    """Extract the cover image URL from OpenGraph metadata on lustiges-taschenbuch.de."""
+    og = soup.find('meta', property='og:image')
+    if og and og.get('content'):
+        return og['content'].strip()
+    return None
+
+
 def _parse_stories(html: str) -> tuple[str | None, str | None, list[dict]]:
     """Parse both the issue subtitle, publication date, and story list from a lustiges-taschenbuch.de page."""
     soup = BeautifulSoup(html, 'html.parser')
@@ -139,7 +147,12 @@ def enrich_ltb_metadata(info: dict) -> dict:
     try:
         r = requests.get(url, timeout=15)
         r.raise_for_status()
+        soup = BeautifulSoup(r.text, 'html.parser')
         cover_title, issue_date, stories = _parse_stories(r.text)
+        if not info.get('cover_url'):
+            og_cover = _parse_cover_url(soup)
+            if og_cover:
+                info['cover_url'] = og_cover
         if stories:
             info['stories'] = stories
             last_story = stories[-1]

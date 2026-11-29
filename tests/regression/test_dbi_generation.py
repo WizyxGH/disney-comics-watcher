@@ -222,6 +222,39 @@ class GreekEnricherTests(unittest.TestCase):
         self.assertEqual(title_it, "E IL MISTERO")
         self.assertEqual(code_it, "MM")
 
+    def test_ltb_enricher_extracts_og_image_cover_url(self):
+        from bs4 import BeautifulSoup
+        from src.ltb_enricher import _parse_cover_url
+        soup = BeautifulSoup(
+            '<meta property="og:image" content="https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-618.jpg">',
+            "html.parser",
+        )
+        self.assertEqual(
+            _parse_cover_url(soup),
+            "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-618.jpg",
+        )
+
+    def test_cover_reprint_of_emits_question_mark_and_re_tag(self):
+        from src.dbi.generator import generate_dbi_skeleton
+        with FakeInducks(), tempfile.TemporaryDirectory() as tmpdir:
+            old_cwd = os.getcwd()
+            os.chdir(tmpdir)
+            try:
+                block = generate_dbi_skeleton(
+                    {
+                        "title": "Lustiges Taschenbuch 613",
+                        "date": "2026-11-29",
+                        "price": "8.99 EUR",
+                        "cover_reprint_of": "dk/AA2026-48a",
+                        "_skip_vision": True,
+                    },
+                    publication_type="de",
+                )
+                self.assertIn("LTB 613a    ?", block)
+                self.assertIn("[re:dk/AA2026-48a]", block)
+            finally:
+                os.chdir(old_cwd)
+
 
 if __name__ == "__main__":
     unittest.main()

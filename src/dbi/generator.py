@@ -170,8 +170,12 @@ def _inedit_cover_code(issue_path: str, dbi_issue_code: str) -> str:
 def _format_cover_line(info: dict, issue_path: str, dbi_issue_code: str, isslet_val: str) -> str:
     """Formats the Bolderbast cover entry line ('a') with cover code, credits, and [xapp:...] if inédit."""
     cover_ec = dbi_issue_code + "a"
+    reprint_of = (info.get("cover_reprint_of") or "").strip()
     is_inedit_cover = not info.get("cover_code") or info.get("cover_code") == "?"
-    storycode = _inedit_cover_code(issue_path, dbi_issue_code) if is_inedit_cover else info["cover_code"]
+    if reprint_of and is_inedit_cover:
+        storycode = "?"
+    else:
+        storycode = _inedit_cover_code(issue_path, dbi_issue_code) if is_inedit_cover else info["cover_code"]
 
     storycode_field, pages_field, cover_overflow = _code_and_pages(storycode, "1")
     brokpg = " "
@@ -199,6 +203,8 @@ def _format_cover_line(info: dict, issue_path: str, dbi_issue_code: str, isslet_
     suffixes = []
     if cover_title:
         suffixes.append(cover_title)
+    if reprint_of:
+        suffixes.append(f"[re:{reprint_of}]")
     suffixes += cover_overflow
     if len(cover_ec) > 12:
         suffixes.append(f"[entrycode:{cover_ec}]")
@@ -372,10 +378,14 @@ def generate_dbi_skeleton(info: dict, publication_type: str, overrides: dict | N
                 except Exception as e:
                     print(f"  [warn] Cover vision xapp failed: {e}")
             # Check shared-story covers (dHash + character filter) and global cover embedding index.
-            from src.dbi.story_rules import find_cover_code
+            from src.dbi.story_rules import find_cover_code, find_cover_reprint_entry
             info["cover_code"] = find_cover_code(
                 info["cover_url"], info.get("stories") or [], issue_path, cover_chars=detected_cover_chars
             )
+            if not info.get("cover_code") and not info.get("cover_reprint_of"):
+                re_entry = find_cover_reprint_entry(info["cover_url"], info.get("stories") or [], issue_path)
+                if re_entry:
+                    info["cover_reprint_of"] = re_entry
 
         # If the cover is still unpublished (inédit), attach xapp characters detected via vision
         if (not info.get("cover_code") or info.get("cover_code") == "?") and not info.get("characters") and info.get("cover_url") and not info.get("_skip_vision"):

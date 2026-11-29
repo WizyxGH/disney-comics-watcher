@@ -4,7 +4,11 @@ rules (serial parts, strips per page, codes an equivalent issue prints) and the 
 from collections import Counter
 import re
 import unicodedata
-from inducks_dbi.covers import find_cover_code as _find_cover_code, find_story_code as _find_story_code
+from inducks_dbi.covers import (
+    find_cover_code as _find_cover_code,
+    find_cover_reprint_entry as _find_cover_reprint_entry,
+    find_story_code as _find_story_code,
+)
 import inducks_dbi.story_rules as _idbi_story_rules
 from inducks_dbi.story_rules import apply_story_rules as _apply_story_rules
 
@@ -200,4 +204,21 @@ def find_cover_code(cover_url: str, stories: list[dict], issue_path: str = "",
                                     _fetch, own_issue=issue_path or "", log=log)
     except Exception as e:
         log(f"  [cover] lookup skipped: {e}")
+        return None
+
+
+def find_cover_reprint_entry(cover_url: str, stories: list[dict], issue_path: str = "", log=print) -> str | None:
+    """Finds another magazine's cover entrycode (for ``[re:<entrycode>]``) when the cover's
+    storycode does not exist yet on Inducks."""
+    try:
+        if not _query("SELECT 1 FROM sqlite_master WHERE type='table' AND name='inducks_entryurl'"):
+            return None
+        cover = _fetch(cover_url)
+        if not cover:
+            return None
+        return _find_cover_reprint_entry(
+            _query, cover, [s.get("story_code") for s in stories], _fetch, own_issue=issue_path or "", log=log
+        )
+    except Exception as e:
+        log(f"  [cover-re] lookup skipped: {e}")
         return None

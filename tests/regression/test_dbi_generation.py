@@ -255,6 +255,27 @@ class GreekEnricherTests(unittest.TestCase):
             finally:
                 os.chdir(old_cwd)
 
+    def test_resolve_stories_by_title_normalizes_curly_apostrophe(self):
+        from src.dbi.story_rules import resolve_stories_by_title
+        with FakeInducks():
+            # Add a story with straight apostrophe to FakeInducks
+            # and resolve a curly-apostrophe title against it.
+            from tests.regression import fake_inducks as _fi
+            _ = _fi
+        import sqlite3
+        from unittest.mock import patch
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE inducks_story (storycode TEXT, title TEXT)")
+        conn.execute("CREATE TABLE inducks_storyversion (storyversioncode TEXT, storycode TEXT, entirepages TEXT)")
+        conn.execute("INSERT INTO inducks_story VALUES ('D 97144', \"Here's Looking at You, Kid\")")
+        conn.execute("INSERT INTO inducks_storyversion VALUES ('D 97144', 'D 97144', '8')")
+        q = lambda sql, params=(): conn.execute(sql, params).fetchall()
+        stories = [{"title": "ΚΟΙΤΑ ΜΕ ΣΤΑ ΜΑΤΙΑ, ΜΙΚΡΕ!", "orig_title": "Here\u2019s Looking at You, Kid"}]
+        with patch("src.dbi.story_rules._query", q):
+            resolve_stories_by_title(stories)
+        self.assertEqual(stories[0]["story_code"], "D 97144")
+        self.assertEqual(stories[0]["pages"], 8)
+
 
 if __name__ == "__main__":
     unittest.main()

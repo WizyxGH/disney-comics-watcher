@@ -130,6 +130,8 @@ def resolve_stories_by_title(stories: list[dict], log=print) -> None:
         title = (s.get("orig_title") or s.get("title") or "").strip()
         if not title:
             continue
+        # Normalize typographic apostrophes/quotes so "Here’s ..." matches "Here's ...".
+        norm_title = title.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
         rows = _query(
             "SELECT s.storycode, sv.entirepages "
             "FROM inducks_story s "
@@ -137,7 +139,7 @@ def resolve_stories_by_title(stories: list[dict], log=print) -> None:
             "WHERE LOWER(s.title) = LOWER(?) "
             "ORDER BY CASE WHEN sv.entirepages IS NOT NULL AND sv.entirepages <> '' THEN 0 ELSE 1 END "
             "LIMIT 1",
-            (title,),
+            (norm_title,),
         )
         if rows and rows[0]:
             s["story_code"] = rows[0][0]
@@ -207,18 +209,84 @@ def find_cover_code(cover_url: str, stories: list[dict], issue_path: str = "",
         return None
 
 
+def _find_local_cover_reprint(cover: bytes, issue_path: str = "", covers_dir: str = "covers", issues_dir: str = "issues") -> str | None:
+    """Matches ``cover`` against locally archived covers (``covers/``) of other watched issues
+    recorded in ``issues/*.dbi``, returning ``'<country>/<issue>a'`` for ``[re:...]``."""
+    import glob
+    import os
+    from inducks_dbi.covers import MAX_DISTANCE, MIN_MARGIN, dhash, distance
+    from inducks_dbi.lines import split_blocks
+    from src.utils import cover_filename
+
+    if not os.path.isdir(covers_dir) or not os.path.isdir(issues_dir):
+        return None
+    mine = dhash(cover)
+    if mine is None:
+        return None
+
+    own_country = issue_path.split("/", 1)[0].lower() if "/" in issue_path else ""
+    own_stem = cover_filename(issue_path, own_country) if issue_path and own_country else ""
+
+    by_stem: dict[str, str] = {}
+    for dbi_path in glob.glob(os.path.join(issues_dir, "*.dbi")):
+        country = os.path.splitext(os.path.basename(dbi_path))[0].lower()
+        try:
+            with open(dbi_path, encoding="utf-8", errors="replace") as f:
+                for blk in split_blocks(f.read()):
+                    first = blk.splitlines()[0] if blk.splitlines() else ""
+                    if not first:
+                        continue
+                    dbi_code = first[:13].strip()
+                    if not dbi_code:
+                        continue
+                    full_issue = f"{country}/{dbi_code}"
+                    if issue_path and full_issue.lower() == issue_path.lower():
+                        continue
+                    stem = cover_filename(dbi_code, country)
+                    if stem and stem != own_stem:
+                        by_stem[stem] = f"{full_issue}a"
+        except Exception:
+            continue
+
+    if not by_stem:
+        return None
+
+    scores: list[tuple[float, str]] = []
+    for img_path in glob.glob(os.path.join(covers_dir, "*")):
+        stem = os.path.splitext(os.path.basename(img_path))[0].lower()
+        ec = by_stem.get(stem)
+        if not ec:
+            continue
+        try:
+            with open(img_path, "rb") as f:
+                other = dhash(f.read())
+            if other is not None:
+                scores.append((round(distance(mine, other), 3), ec))
+        except Exception:
+            continue
+    scores.sort()
+    if scores and scores[0][0] <= MAX_DISTANCE and (len(scores) == 1 or scores[1][0] - scores[0][0] >= MIN_MARGIN):
+        return scores[0][1]
+    return None
+
+
 def find_cover_reprint_entry(cover_url: str, stories: list[dict], issue_path: str = "", log=print) -> str | None:
     """Finds another magazine's cover entrycode (for ``[re:<entrycode>]``) when the cover's
-    storycode does not exist yet on Inducks."""
+    storycode does not exist yet on Inducks (checking Inducks first, then local ``covers/``)."""
     try:
-        if not _query("SELECT 1 FROM sqlite_master WHERE type='table' AND name='inducks_entryurl'"):
-            return None
         cover = _fetch(cover_url)
         if not cover:
             return None
-        return _find_cover_reprint_entry(
-            _query, cover, [s.get("story_code") for s in stories], _fetch, own_issue=issue_path or "", log=log
-        )
+        if _query("SELECT 1 FROM sqlite_master WHERE type='table' AND name='inducks_entryurl'"):
+            ec = _find_cover_reprint_entry(
+                _query, cover, [s.get("story_code") for s in stories], _fetch, own_issue=issue_path or "", log=log
+            )
+            if ec:
+                return ec
+        local_ec = _find_local_cover_reprint(cover, issue_path=issue_path)
+        if local_ec:
+            log(f"  [cover-re] reprint of local entry {local_ec}")
+        return local_ec
     except Exception as e:
         log(f"  [cover-re] lookup skipped: {e}")
         return None

@@ -131,6 +131,7 @@ CANONICAL_SERIES: dict[str, dict[str, str]] = {
         "entenhausen edition": "de/EEDCB",
         "disney stitch": "de/DS",
         "donald duck & co": "de/DDCO",
+        "donald duck sonderheft": "de/TGDD",
         "tollste geschichten von donald duck": "de/TGDD",
     },
     "gr": {
@@ -732,12 +733,15 @@ def _search_issue_path(raw_title: str, country: str, page_url: str | None, publi
 
         best_score, best_tied = 0, []
         for term in dict.fromkeys(t for t in search_terms if t):
+            term_words = set(term.split())
             scores: dict[str, int] = {}
             for pub_code, norm_title, clean_title, count in pubs:
                 if not clean_title:
                     continue
                 if term == clean_title or term == norm_title:
                     score = 100
+                elif len(term_words) >= 2 and term_words <= set(norm_title.split()):
+                    score = 80
                 elif term.startswith(clean_title + " ") or clean_title.startswith(term + " "):
                     score = 70
                 elif _contains_words(term, clean_title) or _contains_words(clean_title, term):

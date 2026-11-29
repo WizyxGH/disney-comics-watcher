@@ -45,9 +45,12 @@ PUBLICATIONS = [
     # Bulgaria: same title, one series numbered YYYY-MM.
     ("bg/MA",   "Макрокомикс",               [("30", "2010-01-01")], []),
     ("bg/MAC",  "Макрокомикс",               [("2026-09", "2026-09-01")], []),
-    # Germany: "Sonderband" must not be read as "Sonder" + "Band 134".
+    # Germany: "Sonderband" must not be read as "Sonder" + "Band 134", and
+    # "Donald Duck Sonderheft" must hit TGDD, not dead Donald Duck Zweitauflage (DDZ).
     ("de/LTB",   "Lustiges Taschenbuch",         [("613", "2026-07-20")], []),
     ("de/LTBSP", "Lustiges Taschenbuch Spezial", [("133", "2026-05-01")], []),
+    ("de/DDZ",   "Donald Duck (Zweitauflage)",   [("347", "1995-12-07")], []),
+    ("de/TGDD",  "Die tollsten Geschichten von Donald Duck (Sonderheft)", [("471", "2026-08-04")], []),
     # Egypt: Mickey and Mickey Geib (Nahdet Misr).
     ("eg/MNM",   "ميكي",                         [("1183", "2026-10-01"), ("1184", "2026-10-08", "eg/MNM1184")], []),
     ("eg/MMP",   "ميكي جيب",                     [("78", "2026-05-01"), ("79", "2026-06-01", "eg/MMP  79")], []),

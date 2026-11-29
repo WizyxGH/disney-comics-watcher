@@ -148,6 +148,9 @@ class IssueCodeDetection(unittest.TestCase):
         self.assertEqual(self.resolve("Lustiges Taschenbuch Sonderband 134", "de"), "de/LTBSP 134")
         self.assertEqual(self.resolve("LTB Band 614", "de"), "de/LTB 614")
 
+    def test_all_words_subset_beats_dead_prefix_series(self):
+        self.assertEqual(self.resolve("Donald Duck Sonderheft Nr. 475", "de"), "de/TGDD 475")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1056,11 +1056,11 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 29,
+      "empty_runs": 30,
       "alerted": true
     },
     "ES": {
-      "empty_runs": 1,
+      "empty_runs": 2,
       "alerted": false
     }
   },
@@ -1151,7 +1151,7 @@
   "dk:udgivelse-jumbo_9_2026": "released",
   "dk:udgivelse-jumbo_10_2026": "released",
   "dk:udgivelse-jumbo_11_2026": "released",
-  "dk:udgivelse-jumbo_12_2026": "announced",
+  "dk:udgivelse-jumbo_12_2026": "released",
   "dk:udgivelse-tema_1_2026": "released",
   "dk:udgivelse-tema_2_2026": "released",
   "dk:udgivelse-tema_3_2026": "released",
@@ -1636,7 +1636,7 @@
   "dynamite:61950": "announced",
   "dynamite:61948": "announced",
   "ltb-de:LTB_Mystery_Band_6": "released",
-  "panini-it:342516": "announced",
+  "panini-it:342516": "released",
   "fi:fi-aa2026-48": "released",
   "nl:11501817004374": "released",
   "tr:0002244011001": "released",

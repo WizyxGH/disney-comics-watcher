@@ -234,6 +234,17 @@ class GreekEnricherTests(unittest.TestCase):
             "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-618.jpg",
         )
 
+    def test_build_ltb_url_handles_unspaced_issue_codes(self):
+        from src.ltb_enricher import _build_ltb_url
+        self.assertEqual(
+            _build_ltb_url("de/LTBE100"),
+            "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/enten-edition/band-100",
+        )
+        self.assertEqual(
+            _build_ltb_url("de/LTB 618"),
+            "https://www.lustiges-taschenbuch.de/ausgaben/alle-ausgaben/ltb-618",
+        )
+
     def test_cover_reprint_of_emits_question_mark_and_re_tag(self):
         from src.dbi.generator import generate_dbi_skeleton
         with FakeInducks(), tempfile.TemporaryDirectory() as tmpdir:

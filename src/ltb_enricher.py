@@ -35,7 +35,8 @@ def _build_ltb_url(issue_path: str) -> str | None:
     for pub_prefix in sorted(LTB_URL_PATTERNS.keys(), key=len, reverse=True):
         url_tpl = LTB_URL_PATTERNS[pub_prefix]
         if issue_path.startswith(pub_prefix):
-            m = re.search(r'\s+(\d+)$', issue_path)
+            rest = issue_path[len(pub_prefix):].strip()
+            m = re.match(r'^(\d+)$', rest)
             if m:
                 return LTB_BASE + url_tpl.format(num=m.group(1))
     return None

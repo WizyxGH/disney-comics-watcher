@@ -10,6 +10,12 @@ DSE  61Ba   ?              1 c
 DSE  62B     h3 PK: Meno Tre all'Alba - Variant Simone Di Meo [issdate:2026-10-29] [price:8.90 EUR] [inx:-]
 DSE  62Ba   ?              1 c
 
+DSE  63      h3 Pinocchio [issdate:2026-12-03] [price:14.90 EUR] [inx:-]
+DSE  63a    IC DSE  63     1 c                      CV
+
+GCDN132      h3 I Grandi Classici 132 [issdate:2026-12-07] [price:5.50 EUR] [inx:-]
+GCDN132a    IC GCDN132     1 c                      CV
+
 PM  558      h3 Paperino 558 [issdate:2026-11-30] [price:3.90 EUR] [inx:-]
 PM  558a    IC PM  558     1 c                      CV
 

@@ -1056,12 +1056,8 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 32,
+      "empty_runs": 33,
       "alerted": true
-    },
-    "ES": {
-      "empty_runs": 1,
-      "alerted": false
     }
   },
   "es:341708": "released",
@@ -1658,5 +1654,12 @@
   "panini-it:342480": "announced",
   "panini-it:346996": "announced",
   "panini-it:347008": "announced",
-  "panini-it:342510": "released"
+  "panini-it:342510": "released",
+  "glenat:9782344079775": "announced",
+  "egmont-de:200/03460": "released",
+  "egmont-de:200/03459": "released",
+  "panini-it:347068": "announced",
+  "panini-it:342378": "announced",
+  "fi:fi-aa2026-49": "released",
+  "tr:0001720782001": "released"
 }

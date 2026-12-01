@@ -151,6 +151,19 @@ class IssueCodeDetection(unittest.TestCase):
     def test_all_words_subset_beats_dead_prefix_series(self):
         self.assertEqual(self.resolve("Donald Duck Sonderheft Nr. 475", "de"), "de/TGDD 475")
 
+    def test_running_panini_series_beats_dead_parenthetical_series(self):
+        self.assertEqual(self.resolve("Almanacco Topolino 28", "it"), "it/ATP 28")
+
+    def test_panini_dha_sku(self):
+        self.assertEqual(
+            self.resolve(
+                "The Best of Paperopoli: Feste",
+                "it",
+                page_url="https://www.panini.it/shp_ita_it/the-best-of-paperopoli-feste-1wdiha053-it08.html",
+            ),
+            "it/DHA 53",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

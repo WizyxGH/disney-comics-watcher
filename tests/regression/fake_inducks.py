@@ -37,6 +37,10 @@ PUBLICATIONS = [
                                               ("552", "2026-05-29", "it/PM  552")], []),
     ("it/PK",   "Paperinik e altri supereroi", [("119", "2003-08-31", "it/PK  119"), ("139", "2005-04-31", "it/PK  139")], []),
     ("it/PPK",  "Paperinik",                 [("114", "2026-06-05")], []),
+    ("it/AT",   "Almanacco Topolino",        [("28", "1959-04-01"), ("336", "1984-12-31")], []),
+    ("it/ATN",  "Almanacco Topolino (nuova serie)", [("13", "2002-03-31")], []),
+    ("it/ATP",  "Almanacco Topolino Panini", [("27", "2026-06-26")], []),
+    ("it/DHA",  "Disney Happy",              [("50", "2026-06-05")], ["Disney Compilation"]),
     # USA: book titles stack series and subtitles.
     ("us/DMF",  "Disney Masters",            [("7", "2026-01-01")], []),
     ("us/DDKK", "Walt Disney's Donald Duck", [("3", "2015-01-01")], []),

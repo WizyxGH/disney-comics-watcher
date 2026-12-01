@@ -46,6 +46,8 @@ CANONICAL_SERIES: dict[str, dict[str, str]] = {
         "paperinik": "it/PPK",
         "paperino mese": "it/PM",
         "paperino": "it/PM",
+        "disney compilation": "it/DHA",
+        "disney happy": "it/DHA",
     },
     "de": {
         "micky maus comics": "de/MMC",
@@ -215,6 +217,7 @@ PANINI_SKU_MAP = {
     "1wgcd": "it/GCDN",
     "1wpk": "it/PPK",
     "1wpap": "it/PM",
+    "1wdiha": "it/DHA",
 }
 
 # In-memory publication cache: {country: [(pub_code, norm_title, clean_title, issue_count)]}
@@ -732,14 +735,17 @@ def _search_issue_path(raw_title: str, country: str, page_url: str | None, publi
             search_terms.append(re.sub(r"^ltb[\s\-]+", "lustiges taschenbuch ", norm_base))
 
         best_score, best_tied = 0, []
+        newest = _country_newest_year(country)
         for term in dict.fromkeys(t for t in search_terms if t):
             term_words = set(term.split())
             scores: dict[str, int] = {}
             for pub_code, norm_title, clean_title, count in pubs:
                 if not clean_title:
                     continue
-                if term == clean_title or term == norm_title:
+                if term == norm_title:
                     score = 100
+                elif term == clean_title:
+                    score = 90
                 elif len(term_words) >= 2 and term_words <= set(norm_title.split()):
                     score = 80
                 elif term.startswith(clean_title + " ") or clean_title.startswith(term + " "):
@@ -749,27 +755,27 @@ def _search_issue_path(raw_title: str, country: str, page_url: str | None, publi
                 else:
                     continue
                 scores[pub_code] = max(score, scores.get(pub_code, 0))
-            if term == segment_term and 100 not in scores.values():
+            if term == segment_term and 100 not in scores.values() and 90 not in scores.values():
                 # A lone segment is only trusted as an exact series name: a
                 # loose hit on "Das Magazin" means nothing.
                 continue
+            if scores:
+                # Never pick a series that already printed this number long ago (even on
+                # an exact title match like 1957 it/AT #28 vs 2026 it/ATP #28).
+                scores = {p: sc for p, sc in scores.items() if _not_an_old_number(p, num)}
+            if scores and 100 not in scores.values():
+                # A loose or parenthetical-stripped match to a series that stopped years ago
+                # must not beat a running series (e.g. dead it/ATN vs running it/ATP).
+                scores = {
+                    p: sc for p, sc in scores.items()
+                    if not newest or _pub_stats(p)["last_year"] >= newest - _RUNNING_YEARS
+                }
             if scores and max(scores.values()) > best_score:
                 best_score = max(scores.values())
                 # Homonyms (periods of one magazine) tie: the number decides.
                 best_tied = [p for p, sc in scores.items() if sc == best_score]
             if best_score == 100:
                 break
-
-        if best_tied and best_score < 100:
-            # A loose match to a series that stopped years ago is a different
-            # magazine sharing a word ("DuckTales - Nuova Serie" is not the
-            # DuckTales of 1994): a new release belongs to a running series.
-            newest = _country_newest_year(country)
-            best_tied = [p for p in best_tied
-                         if not newest or _pub_stats(p)["last_year"] >= newest - _RUNNING_YEARS]
-            # Nor does a new release reuse a number the series printed long
-            # ago: "Donald Duck Gift Box Set 3" is not Donald Duck #3 (1940s).
-            best_tied = [p for p in best_tied if _not_an_old_number(p, num)]
 
         if best_tied:
             return issue_code(_pick_publication(best_tied, num), num)

@@ -251,24 +251,6 @@ class GreekEnricherTests(unittest.TestCase):
             self.assertEqual(_inedit_cover_code("de/LTBE100", "LTBE100"), "DC LTBE100")
             self.assertEqual(_inedit_cover_code("fi/AA2026-42", "AA2026-42"), "FC AA2026-42")
 
-    def test_infer_publication_cover_character_for_dedicated_series(self):
-        import sqlite3
-        from unittest.mock import patch
-        from src.dbi.story_rules import infer_publication_cover_character
-        conn = sqlite3.connect(":memory:")
-        conn.executescript("""
-            CREATE TABLE inducks_issue (issuecode TEXT, publicationcode TEXT);
-            CREATE TABLE inducks_entry (entrycode TEXT, issuecode TEXT, storyversioncode TEXT, position TEXT);
-            CREATE TABLE inducks_appearance (storyversioncode TEXT, charactercode TEXT);
-        """)
-        for n in range(110, 116):
-            conn.execute("INSERT INTO inducks_issue VALUES (?, 'it/PPK')", (f"it/PPK {n}",))
-            conn.execute("INSERT INTO inducks_entry VALUES (?, ?, ?, 'a')", (f"it/PPK {n}a", f"it/PPK {n}", f"IC PPK {n}"))
-            conn.execute("INSERT INTO inducks_appearance VALUES (?, 'PK')", (f"IC PPK {n}",))
-        q = lambda sql, params=(): conn.execute(sql, params).fetchall()
-        with patch("src.dbi.story_rules._query", q):
-            self.assertEqual(infer_publication_cover_character("it/PPK 120"), "PK")
-
     def test_cover_reprint_of_emits_question_mark_and_re_tag(self):
         from src.dbi.generator import generate_dbi_skeleton
         with FakeInducks(), tempfile.TemporaryDirectory() as tmpdir:

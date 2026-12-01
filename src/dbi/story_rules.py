@@ -290,39 +290,3 @@ def find_cover_reprint_entry(cover_url: str, stories: list[dict], issue_path: st
     except Exception as e:
         log(f"  [cover-re] lookup skipped: {e}")
         return None
-
-
-def infer_publication_cover_character(issue_path: str, min_covers: int = 5, min_ratio: float = 0.95) -> str | None:
-    """Infers the signature cover character (e.g. 'PK' for it/PPK) when nearly all recent covers
-    of the publication feature that character in ``inducks_appearance``."""
-    if not issue_path or "/" not in issue_path:
-        return None
-    m_pub = re.match(r"^([a-z]{2}/[A-Za-z]+)", issue_path)
-    pub_code = m_pub.group(1) if m_pub else issue_path.split()[0]
-    try:
-        if not _query("SELECT 1 FROM sqlite_master WHERE type='table' AND name='inducks_appearance'"):
-            return None
-        rows = _query(
-            "SELECT e.issuecode, a.charactercode "
-            "FROM inducks_entry e "
-            "JOIN inducks_issue i ON i.issuecode = e.issuecode "
-            "JOIN inducks_appearance a ON a.storyversioncode = e.storyversioncode "
-            "WHERE i.publicationcode = ? AND e.position = 'a' "
-            "ORDER BY e.issuecode DESC LIMIT 80",
-            (pub_code,),
-        ) or []
-    except Exception:
-        return None
-    by_issue: dict[str, set[str]] = {}
-    for iss, ch in rows:
-        if iss and ch:
-            by_issue.setdefault(iss, set()).add(ch)
-            if len(by_issue) >= 20:
-                break
-    if len(by_issue) < min_covers:
-        return None
-    counts = Counter(ch for chars in by_issue.values() for ch in chars)
-    top_char, top_n = counts.most_common(1)[0]
-    if top_n / len(by_issue) >= min_ratio:
-        return top_char
-    return None

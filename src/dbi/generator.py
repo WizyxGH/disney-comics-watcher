@@ -401,12 +401,6 @@ def generate_dbi_skeleton(info: dict, publication_type: str, overrides: dict | N
                     print(f"  [warn] Cover vision xapp failed: {e}")
             if detected_cover_chars:
                 info["characters"] = [{"code": c} for c in detected_cover_chars]
-
-        if (not info.get("cover_code") or info.get("cover_code") == "?") and not info.get("characters"):
-            from src.dbi.story_rules import infer_publication_cover_character
-            sig_char = infer_publication_cover_character(issue_path)
-            if sig_char:
-                info["characters"] = [{"code": sig_char}]
                 
         if preindexed:
             if preindexed.get("title"):

@@ -137,7 +137,8 @@ def _inedit_cover_code(issue_path: str, dbi_issue_code: str) -> str:
     if not issue_path or "/" not in issue_path:
         return "?"
     country, rest = issue_path.split("/", 1)
-    short = rest.split()[0] if rest else ""
+    m_pub = re.match(r"^([A-Za-z]+)", rest.strip()) if rest else None
+    short = m_pub.group(1) if m_pub else (rest.split()[0] if rest else "")
     full_pub = f"{country}/{short}" if short else ""
 
     prefix = None

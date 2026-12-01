@@ -245,6 +245,12 @@ class GreekEnricherTests(unittest.TestCase):
             "https://www.lustiges-taschenbuch.de/ausgaben/alle-ausgaben/ltb-618",
         )
 
+    def test_inedit_cover_code_handles_unspaced_issue_path(self):
+        from src.dbi.generator import _inedit_cover_code
+        with FakeInducks():
+            self.assertEqual(_inedit_cover_code("de/LTBE100", "LTBE100"), "DC LTBE100")
+            self.assertEqual(_inedit_cover_code("fi/AA2026-42", "AA2026-42"), "FC AA2026-42")
+
     def test_cover_reprint_of_emits_question_mark_and_re_tag(self):
         from src.dbi.generator import generate_dbi_skeleton
         with FakeInducks(), tempfile.TemporaryDirectory() as tmpdir:

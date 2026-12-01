@@ -35,7 +35,8 @@ PRESSREADER_SLUGS = {
 
 def get_pressreader_cover_url(issue_path: str, height: int = 1200) -> str | None:
     """Returns the high-resolution PressReader cover URL for a Greek issue."""
-    pub_code = issue_path.split()[0] if issue_path else ""
+    m_pub = re.match(r"^([a-z]{2}/[A-Za-z]+)", issue_path or "")
+    pub_code = m_pub.group(1) if m_pub else (issue_path.split()[0] if issue_path else "")
     cid = PRESSREADER_CIDS.get(pub_code)
     if not cid:
         for prefix, c in PRESSREADER_CIDS.items():
@@ -262,7 +263,8 @@ def enrich_gr_metadata(info: dict) -> dict:
         except Exception as e:
             print(f"  [warn] Could not fetch Kathimerini article for enrichment: {e}")
 
-    pub_code = issue_path.split()[0] if issue_path else ""
+    m_pub = re.match(r"^([a-z]{2}/[A-Za-z]+)", issue_path or "")
+    pub_code = m_pub.group(1) if m_pub else (issue_path.split()[0] if issue_path else "")
     cid = PRESSREADER_CIDS.get(pub_code)
     slug = PRESSREADER_SLUGS.get(pub_code, "miky-maous")
 

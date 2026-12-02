@@ -10,6 +10,9 @@ TLK   8a    ?              1 c
 TLK   9      h3 The Lion King #9 [issdate:2026-12-23] [price:4.99 USD] [inx:-]
 TLK   9a    ?              1 c
 
+TSL   5      h3 TaleSpin #5 [issdate:2026-12-02] [price:4.99 USD] [inx:-]
+TSL   5a    UC TSL   5     1 c                      CV
+
 US  470      h3 Uncle Scrooge Legacy #470: The Mask of Misra-Bool [issdate:2026-11-18] [price:5.99 USD] [inx:-]
 US  470a    ?              1 c                      CV
 

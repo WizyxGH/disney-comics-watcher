@@ -776,7 +776,7 @@
   "panini-it:340085": "announced",
   "hr:1795": "released",
   "hr:1343": "released",
-  "glenat:9782344078440": "announced",
+  "glenat:9782344078440": "released",
   "panini-it:335548": "released",
   "panini-br:421121": "announced",
   "fr_kiosk:14067_3872-3873": "released",
@@ -905,7 +905,7 @@
   "dynamite:61736": "announced",
   "dynamite:61733": "announced",
   "dynamite:61732": "announced",
-  "dynamite:61731": "announced",
+  "dynamite:61731": "released",
   "panini-it:340466": "released",
   "fr_kiosk:15858_1": "released",
   "fr_kiosk:12011_2": "released",
@@ -984,7 +984,7 @@
   "dynamite:61885": "released",
   "dynamite:61884": "released",
   "dynamite:61880": "released",
-  "dynamite:61879": "announced",
+  "dynamite:61879": "released",
   "dynamite:61870": "announced",
   "panini-it:314885": "released",
   "panini-it:314888": "announced",
@@ -1056,7 +1056,7 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 33,
+      "empty_runs": 34,
       "alerted": true
     }
   },
@@ -1629,7 +1629,7 @@
   "nahdet_misr_eg:c040817220012p": "released",
   "nahdet_misr_eg:c040926211171p": "released",
   "dynamite:61951": "announced",
-  "dynamite:61950": "announced",
+  "dynamite:61950": "released",
   "dynamite:61948": "announced",
   "ltb-de:LTB_Mystery_Band_6": "released",
   "panini-it:342516": "released",
@@ -1652,8 +1652,8 @@
   "ltb-de:enten_edition_band_100": "released",
   "panini-it:342519": "announced",
   "panini-it:342480": "announced",
-  "panini-it:346996": "announced",
-  "panini-it:347008": "announced",
+  "panini-it:346996": "released",
+  "panini-it:347008": "released",
   "panini-it:342510": "released",
   "glenat:9782344079775": "announced",
   "egmont-de:200/03460": "released",
@@ -1661,5 +1661,7 @@
   "panini-it:347068": "announced",
   "panini-it:342378": "announced",
   "fi:fi-aa2026-49": "released",
-  "tr:0001720782001": "released"
+  "tr:0001720782001": "released",
+  "kathi-gr:564625492": "announced",
+  "rs:70212": "released"
 }

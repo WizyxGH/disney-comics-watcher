@@ -163,7 +163,10 @@ def _inedit_cover_code(issue_path: str, dbi_issue_code: str) -> str:
         prefix = {
             "fr": "FC", "it": "IC", "nl": "HC", "de": "DC",
             "br": "BC", "es": "EC", "gr": "GC", "pl": "PC", "tr": "TC",
-        }.get(country.lower(), f"{country[0].upper()}C" if country else "IC")
+        }.get(country.lower())
+
+    if not prefix:
+        return "?"
 
     return f"{prefix} {dbi_issue_code}"
 

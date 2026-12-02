@@ -280,7 +280,7 @@ for _cc in SUPPORTED_COUNTRIES:
 # configured: switching over is a config change, not a code change.
 NOTIFY_BACKENDS = {
     b.strip().lower()
-    for b in os.environ.get("NOTIFY_BACKENDS", "telegram").split(",")
+    for b in os.environ.get("NOTIFY_BACKENDS", "discord").split(",")
     if b.strip()
 }
 

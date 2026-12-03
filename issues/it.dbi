@@ -34,9 +34,6 @@ TL 3702Ca   ?              1 c                      CV
 TL 3704B     h3 Topolino 3704 con Calendario da Tavolo 2027 [issdate:2026-11-18] [price:7.90 EUR] [inx:-]
 TL 3704Ba   ?              1 c                      CV
 
-TL 3705      h3 Topolino 3705 [issdate:2026-11-25] [price:3.50 EUR] [inx:-]
-TL 3705a    ?              1 c                      CV
-
 TL 3705B     h3 Topolino 3705 con le Luci di Natale Led [issdate:2026-11-25] [price:14.90 EUR] [inx:-]
 TL 3705Ba   ?              1 c                      CV
 
@@ -45,4 +42,7 @@ TL 3706a    IC TL 3706     1 c                      CV
 
 TL 3706B     h3 Topolino 3706 con Francobollo Amelia [issdate:2026-12-02] [price:6.90 EUR] [inx:-]
 TL 3706Ba   IC TL 3706B    1 c                      CV
+
+TL 3707      h3 Topolino 3707 [issdate:2026-12-09] [price:3.50 EUR] [inx:-]
+TL 3707a    IC TL 3707     1 c                      CV
 

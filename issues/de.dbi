@@ -7,6 +7,9 @@ DDZ 475a    DC DDZ 475     1 c                      CV
 DSTP2026-02  h3 Disney Stars präsentiert 02/2026 [price:5.99 EUR] [inx:-]
 DSTP2026-02a?              1 c
 
+EEDCB101     h3 Entenhausen-Edition Dagobert Nr. 101 [price:7.99 EUR] [inx:-]
+EEDCB101a   DC EEDCB101    1 c                      CV
+
 EIB  7       h3 Entenhausener Ikonen 07 - Donald Duck III - Der Held der Arbeit [price:39.00 EUR] [inx:-]
 EIB  7a     ?              1 c
 

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T09:50:09.721994+01:00",
-  "total_count": 435,
+  "generated_at": "2026-12-04T18:37:25.652152+01:00",
+  "total_count": 437,
   "countries": [
     {
       "code": "fr",
@@ -18,7 +18,7 @@
       "code": "it",
       "name": "Italy",
       "flag": "🇮🇹",
-      "count": 60
+      "count": 61
     },
     {
       "code": "tr",
@@ -30,7 +30,7 @@
       "code": "de",
       "name": "Germany",
       "flag": "🇩🇪",
-      "count": 35
+      "count": 36
     },
     {
       "code": "hr",
@@ -551,7 +551,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=D2A4CAED10D92465C7DA729AA609281A",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
       "source": "scraper",
       "status": "released"
     },
@@ -924,7 +924,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=D2A4CAED10D92465C7DA729AA609281A",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
       "source": "scraper",
       "status": "released"
     },
@@ -942,7 +942,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=D2A4CAED10D92465C7DA729AA609281A",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
       "source": "scraper",
       "status": "released"
     },
@@ -1476,7 +1476,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=D2A4CAED10D92465C7DA729AA609281A",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
       "source": "scraper",
       "status": "released"
     },
@@ -1712,9 +1712,9 @@
       "status": "released"
     },
     {
-      "id": "de_spezial_band_133",
+      "id": "de_weihnachten_band_32",
       "issue_code": null,
-      "title": "spezial - Nr.\n  133 Guten Appetit!",
+      "title": "weihnachten - Nr.\n  32 Frohes Fest in Entenhausen 32",
       "country": "de",
       "country_name": "Germany",
       "country_flag": "🇩🇪",
@@ -1723,9 +1723,9 @@
       "formatted_date": "Tuesday, November 3, 2026",
       "price": null,
       "pages": null,
-      "ean": "spezial_band_133",
-      "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Spezial-133.jpg",
-      "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/spezial/band-133",
+      "ean": "weihnachten_band_32",
+      "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Weihnachten-32.jpg",
+      "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/weihnachten/band-32",
       "source": "scraper",
       "status": "released"
     },
@@ -2420,7 +2420,7 @@
       "pages": null,
       "ean": "14068_76",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/a9/a944fd8df9bf4edf2ee81c41895ec88f.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=D2A4CAED10D92465C7DA729AA609281A",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
       "source": "scraper",
       "status": "released"
     },
@@ -2438,7 +2438,7 @@
       "pages": null,
       "ean": "15420_1",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f6/f61e2812c435ff4898d656cb6e28ba5d.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=D2A4CAED10D92465C7DA729AA609281A",
+      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
       "source": "scraper",
       "status": "released"
     },
@@ -2760,7 +2760,7 @@
       "pages": null,
       "ean": "18658_3",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e1/e1ab93323e556c5618ab556bcf721c01.jpg",
-      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=D2A4CAED10D92465C7DA729AA609281A",
+      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
       "source": "scraper",
       "status": "released"
     },
@@ -4619,6 +4619,24 @@
       "ean": "9782344053058",
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2022/9782344053058-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/fantomiald-integrale-tome-07-9782344053058",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "it_9788852239083",
+      "issue_code": "it/GIU",
+      "title": "Più belle storie The Best of. Mondiali",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Giunti Editore",
+      "date": "2022-05-25",
+      "formatted_date": "Wednesday, May 25, 2022",
+      "price": "13.90 €",
+      "pages": null,
+      "ean": "9788852239083",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/20261104_e910ebb7957d4d8c8e1470ef630493dc.jpg?v=1793772861",
+      "url": "https://www.giunti.it/products/piu-belle-storie-the-best-of-mondiali-disney-walt-9788852239083",
       "source": "scraper",
       "status": "released"
     },
@@ -7017,42 +7035,6 @@
       "status": "upcoming"
     },
     {
-      "id": "tr_0002217315001",
-      "issue_code": null,
-      "title": "Disney Stiç - Bahar Coşkusu - Disney Okuma Adım...",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002217315001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-stic-bahar-coskusu-disney-okuma-adimlarim-2/virginia-murphy/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-kitaplari/urunno=0002217315001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "tr_0002095418001",
-      "issue_code": null,
-      "title": "Disney Twisted-Wonderland Vol. 2 (Disney Twiste...",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002095418001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-twisted-wonderland-vol-2-disney-twisted-wonderland-/wakana-hazuki/foreign-languages/graphic-novel/graphic-novel/urunno=0002095418001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
       "id": "tr_0001996393001",
       "issue_code": null,
       "title": "Disney Manga Karmakarışık",
@@ -7103,6 +7085,42 @@
       "ean": "0002036551001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-hocus-pocus/kolektif/cocuk-ve-genclik/genclik-10-yas/fantastik-bilim-kurgu/urunno=0002036551001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0002217315001",
+      "issue_code": null,
+      "title": "Disney Stiç - Bahar Coşkusu - Disney Okuma Adım...",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002217315001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-stic-bahar-coskusu-disney-okuma-adimlarim-2/virginia-murphy/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-kitaplari/urunno=0002217315001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0002095418001",
+      "issue_code": null,
+      "title": "Disney Twisted-Wonderland Vol. 2 (Disney Twiste...",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002095418001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-twisted-wonderland-vol-2-disney-twisted-wonderland-/wakana-hazuki/foreign-languages/graphic-novel/graphic-novel/urunno=0002095418001",
       "source": "scraper",
       "status": "upcoming"
     },
@@ -7642,6 +7660,23 @@
       "ean": null,
       "cover_url": "https://raw.githubusercontent.com/WizyxGH/disney-comics-watcher/datas/covers/de_ddz_0474a_001.jpg",
       "url": "https://inducks.org/issue.php?c=de%2FDDZ+474",
+      "source": "dbi",
+      "status": "upcoming"
+    },
+    {
+      "id": "de_EEDCB101",
+      "issue_code": "EEDCB101",
+      "title": "Entenhausen-Edition Dagobert Nr. 101",
+      "country": "de",
+      "country_name": "Germany",
+      "country_flag": "🇩🇪",
+      "date": null,
+      "formatted_date": null,
+      "price": "7.99 EUR",
+      "pages": null,
+      "ean": null,
+      "cover_url": "https://raw.githubusercontent.com/WizyxGH/disney-comics-watcher/datas/covers/de_eedcb_0101a_001.jpg",
+      "url": "https://inducks.org/issue.php?c=de%2FEEDCB101",
       "source": "dbi",
       "status": "upcoming"
     },

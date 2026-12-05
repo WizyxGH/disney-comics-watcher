@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:37:25.652152+01:00",
+  "generated_at": "2026-12-05T01:26:32.268883+01:00",
   "total_count": 437,
   "countries": [
     {
@@ -551,7 +551,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=43FBD4EB2DD96853A0B61D1EA956D079",
       "source": "scraper",
       "status": "released"
     },
@@ -924,7 +924,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=43FBD4EB2DD96853A0B61D1EA956D079",
       "source": "scraper",
       "status": "released"
     },
@@ -942,7 +942,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=43FBD4EB2DD96853A0B61D1EA956D079",
       "source": "scraper",
       "status": "released"
     },
@@ -1334,7 +1334,7 @@
       "pages": null,
       "ean": "tidsam_0687_202612",
       "cover_url": "https://www.tidsam.se/covers/hq/cover_0687_202612.jpg",
-      "url": "https://www.tidsam.se/magazines/kalle-ankas-pocket-589-0687-sv/",
+      "url": "https://www.tidsam.se/magazines/kalle-ankas-pocket-590-0687-sv/",
       "source": "scraper",
       "status": "released"
     },
@@ -1476,7 +1476,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=43FBD4EB2DD96853A0B61D1EA956D079",
       "source": "scraper",
       "status": "released"
     },
@@ -2420,7 +2420,7 @@
       "pages": null,
       "ean": "14068_76",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/a9/a944fd8df9bf4edf2ee81c41895ec88f.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=43FBD4EB2DD96853A0B61D1EA956D079",
       "source": "scraper",
       "status": "released"
     },
@@ -2438,7 +2438,7 @@
       "pages": null,
       "ean": "15420_1",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f6/f61e2812c435ff4898d656cb6e28ba5d.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
+      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=43FBD4EB2DD96853A0B61D1EA956D079",
       "source": "scraper",
       "status": "released"
     },
@@ -2760,7 +2760,7 @@
       "pages": null,
       "ean": "18658_3",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e1/e1ab93323e556c5618ab556bcf721c01.jpg",
-      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=77C5958D00B5B4BB76407BE97E5E7D3B",
+      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=43FBD4EB2DD96853A0B61D1EA956D079",
       "source": "scraper",
       "status": "released"
     },
@@ -7035,6 +7035,42 @@
       "status": "upcoming"
     },
     {
+      "id": "tr_0002217315001",
+      "issue_code": null,
+      "title": "Disney Stiç - Bahar Coşkusu - Disney Okuma Adım...",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002217315001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-stic-bahar-coskusu-disney-okuma-adimlarim-2/virginia-murphy/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-kitaplari/urunno=0002217315001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0002095418001",
+      "issue_code": null,
+      "title": "Disney Twisted-Wonderland Vol. 2 (Disney Twiste...",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002095418001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-twisted-wonderland-vol-2-disney-twisted-wonderland-/wakana-hazuki/foreign-languages/graphic-novel/graphic-novel/urunno=0002095418001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
       "id": "tr_0001996393001",
       "issue_code": null,
       "title": "Disney Manga Karmakarışık",
@@ -7085,42 +7121,6 @@
       "ean": "0002036551001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-hocus-pocus/kolektif/cocuk-ve-genclik/genclik-10-yas/fantastik-bilim-kurgu/urunno=0002036551001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "tr_0002217315001",
-      "issue_code": null,
-      "title": "Disney Stiç - Bahar Coşkusu - Disney Okuma Adım...",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002217315001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-stic-bahar-coskusu-disney-okuma-adimlarim-2/virginia-murphy/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-kitaplari/urunno=0002217315001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "tr_0002095418001",
-      "issue_code": null,
-      "title": "Disney Twisted-Wonderland Vol. 2 (Disney Twiste...",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002095418001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-twisted-wonderland-vol-2-disney-twisted-wonderland-/wakana-hazuki/foreign-languages/graphic-novel/graphic-novel/urunno=0002095418001",
       "source": "scraper",
       "status": "upcoming"
     },

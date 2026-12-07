@@ -1056,10 +1056,14 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 44,
+      "empty_runs": 45,
       "alerted": true
     },
-    "Kiosque FR": {
+    "Panini IT": {
+      "empty_runs": 1,
+      "alerted": false
+    },
+    "ES": {
       "empty_runs": 1,
       "alerted": false
     }
@@ -1175,7 +1179,7 @@
   "dk:udgivelse-aaj_9_2026": "released",
   "dk:udgivelse-aaj_10_2026": "released",
   "dk:udgivelse-aaj_11_2026": "released",
-  "dk:udgivelse-aaj_12_2026": "announced",
+  "dk:udgivelse-aaj_12_2026": "released",
   "no:1073760049": "announced",
   "no:269637": "announced",
   "no:269627": "announced",

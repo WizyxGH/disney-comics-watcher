@@ -1056,11 +1056,11 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 47,
+      "empty_runs": 48,
       "alerted": true
     },
     "ES": {
-      "empty_runs": 1,
+      "empty_runs": 2,
       "alerted": false
     }
   },
@@ -1679,5 +1679,7 @@
   "giunti-it:giunti_8537447301451": "released",
   "egmont-de:200/03365": "released",
   "ltb-de:LTB_Abenteuer_Band_24": "released",
-  "fi:fi-aa2026-50": "released"
+  "fi:fi-aa2026-50": "released",
+  "egmont-de:200/03399": "released",
+  "egmont-de:200/03435": "released"
 }

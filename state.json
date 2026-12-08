@@ -1056,11 +1056,11 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 46,
+      "empty_runs": 47,
       "alerted": true
     },
-    "Panini IT": {
-      "empty_runs": 2,
+    "ES": {
+      "empty_runs": 1,
       "alerted": false
     }
   },
@@ -1662,7 +1662,7 @@
   "glenat:9782344079775": "announced",
   "egmont-de:200/03460": "released",
   "egmont-de:200/03459": "released",
-  "panini-it:347068": "announced",
+  "panini-it:347068": "released",
   "panini-it:342378": "released",
   "fi:fi-aa2026-49": "released",
   "tr:0001720782001": "released",
@@ -1676,5 +1676,8 @@
   "panini-it:347047": "announced",
   "egmont-de:377/32625": "released",
   "egmont-de:377/34071": "released",
-  "giunti-it:giunti_8537447301451": "released"
+  "giunti-it:giunti_8537447301451": "released",
+  "egmont-de:200/03365": "released",
+  "ltb-de:LTB_Abenteuer_Band_24": "released",
+  "fi:fi-aa2026-50": "released"
 }

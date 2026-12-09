@@ -43,7 +43,7 @@ def _get_local_sqlite_path() -> str | None:
     candidates = [
         Path(__file__).resolve().parents[3] / "data" / "inducks-db" / "inducks.sqlite",
         Path(__file__).resolve().parents[3] / "data" / "inducks.sqlite",
-        Path(__file__).resolve().parents[2] / "disney-comics-vision" / "data" / "inducks-db" / "inducks.sqlite",
+        Path(__file__).resolve().parents[2] / "vision" / "data" / "inducks-db" / "inducks.sqlite",
         Path(__file__).resolve().parents[2] / "transcript" / "data" / "inducks-db" / "inducks.sqlite",
         Path(__file__).resolve().parents[1] / "inducks.db",
     ]

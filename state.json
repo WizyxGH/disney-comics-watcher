@@ -889,7 +889,7 @@
   "fr_kiosk:14067_3876-3877": "released",
   "fr_kiosk:15528_493": "released",
   "kathi-gr:564490804": "released",
-  "dynamite:61721": "announced",
+  "dynamite:61721": "released",
   "panini-it:338185": "released",
   "panini-it:340058": "released",
   "panini-it:340094": "released",
@@ -899,7 +899,7 @@
   "panini-it:344728": "released",
   "panini-it:341360": "released",
   "fr_kiosk:15935_27": "released",
-  "dynamite:61715": "announced",
+  "dynamite:61715": "released",
   "panini-it:338266": "released",
   "panini-it:338269": "released",
   "dynamite:61736": "announced",
@@ -985,7 +985,7 @@
   "dynamite:61884": "released",
   "dynamite:61880": "released",
   "dynamite:61879": "released",
-  "dynamite:61870": "announced",
+  "dynamite:61870": "released",
   "panini-it:314885": "released",
   "panini-it:314888": "announced",
   "panini-it:340313": "released",
@@ -1056,11 +1056,11 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 48,
+      "empty_runs": 49,
       "alerted": true
     },
     "ES": {
-      "empty_runs": 2,
+      "empty_runs": 3,
       "alerted": false
     }
   },
@@ -1669,7 +1669,7 @@
   "kathi-gr:564625492": "released",
   "rs:70212": "released",
   "egmont-de:200/03461": "released",
-  "panini-it:347011": "announced",
+  "panini-it:347011": "released",
   "fr_kiosk:12228_4": "released",
   "panini-it:342501": "announced",
   "panini-it:342444": "announced",
@@ -1681,5 +1681,6 @@
   "ltb-de:LTB_Abenteuer_Band_24": "released",
   "fi:fi-aa2026-50": "released",
   "egmont-de:200/03399": "released",
-  "egmont-de:200/03435": "released"
+  "egmont-de:200/03435": "released",
+  "panini-it:347050": "announced"
 }

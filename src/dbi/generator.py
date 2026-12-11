@@ -471,10 +471,7 @@ def generate_dbi_skeleton(info: dict, publication_type: str, overrides: dict | N
         if ean_val: fields.append(f"[EAN {ean_val}]")
 
         
-        if info.get("stories"):
-            fields.append("[inx:FGK,-]")
-        else:
-            fields.append("[inx:-]")
+        fields.append("[inx:-]")
         if isstrans: fields.append(f"[isstrans:{isstrans}]")
 
         # Bolderbast DBI spec: position 1..12 is issue code or '->          ' with [entrycode:xx]

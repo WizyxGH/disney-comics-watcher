@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T04:55:07.598003+01:00",
-  "total_count": 430,
+  "generated_at": "2026-12-12T20:10:08.460449+01:00",
+  "total_count": 429,
   "countries": [
     {
       "code": "fr",
@@ -30,7 +30,7 @@
       "code": "tr",
       "name": "Turkey",
       "flag": "🇹🇷",
-      "count": 30
+      "count": 29
     },
     {
       "code": "hr",
@@ -745,7 +745,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=1D594CD1FF5D83ED988270290F898898",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
       "source": "scraper",
       "status": "released"
     },
@@ -1067,7 +1067,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=1D594CD1FF5D83ED988270290F898898",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
       "source": "scraper",
       "status": "released"
     },
@@ -1085,7 +1085,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=1D594CD1FF5D83ED988270290F898898",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
       "source": "scraper",
       "status": "released"
     },
@@ -1546,7 +1546,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=1D594CD1FF5D83ED988270290F898898",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
       "source": "scraper",
       "status": "released"
     },
@@ -1605,24 +1605,6 @@
       "status": "released"
     },
     {
-      "id": "fr_15190_40",
-      "issue_code": null,
-      "title": "Les Chroniques de Fantomiald - N°40",
-      "country": "fr",
-      "country_name": "France",
-      "country_flag": "🇫🇷",
-      "publisher": "Kiosque Presse",
-      "date": "2026-11-10",
-      "formatted_date": "Tuesday, November 10, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "15190_40",
-      "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "de_ltb_nikolaus_band_5",
       "issue_code": null,
       "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
@@ -1637,6 +1619,24 @@
       "ean": "ltb_nikolaus_band_5",
       "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
       "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "fr_15190_40",
+      "issue_code": null,
+      "title": "Les Chroniques de Fantomiald - N°40",
+      "country": "fr",
+      "country_name": "France",
+      "country_flag": "🇫🇷",
+      "publisher": "Kiosque Presse",
+      "date": "2026-11-10",
+      "formatted_date": "Tuesday, November 10, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "15190_40",
+      "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
+      "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
       "source": "scraper",
       "status": "released"
     },
@@ -2437,7 +2437,7 @@
       "pages": null,
       "ean": "14068_76",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/a9/a944fd8df9bf4edf2ee81c41895ec88f.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=1D594CD1FF5D83ED988270290F898898",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
       "source": "scraper",
       "status": "released"
     },
@@ -2455,7 +2455,7 @@
       "pages": null,
       "ean": "15420_1",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f6/f61e2812c435ff4898d656cb6e28ba5d.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=1D594CD1FF5D83ED988270290F898898",
+      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
       "source": "scraper",
       "status": "released"
     },
@@ -2777,7 +2777,7 @@
       "pages": null,
       "ean": "18658_3",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e1/e1ab93323e556c5618ab556bcf721c01.jpg",
-      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=1D594CD1FF5D83ED988270290F898898",
+      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
       "source": "scraper",
       "status": "released"
     },
@@ -4442,24 +4442,6 @@
       "status": "released"
     },
     {
-      "id": "it_9788852240478",
-      "issue_code": "it/WIT",
-      "title": "W.I.T.C.H. volume 4 - Da Il sigillo di Nerissa a Il soffio dell'odio",
-      "country": "it",
-      "country_name": "Italy",
-      "country_flag": "🇮🇹",
-      "publisher": "Giunti Editore",
-      "date": "2022-10-19",
-      "formatted_date": "Wednesday, October 19, 2022",
-      "price": "13.90 €",
-      "pages": null,
-      "ean": "9788852240478",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/edb541a5dc5c494bbb755f603b28cf1d.jpg?v=1796954577",
-      "url": "https://www.giunti.it/products/w-i-t-c-h-volume-4-da-il-sigillo-di-nerissa-a-il-soffio-dellodio-disney-walt-9788852240478",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_9782344051108",
       "issue_code": null,
       "title": "Terror Island",
@@ -4474,6 +4456,24 @@
       "ean": "9782344051108",
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2022/9782344051108-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/terror-island-9782344051108",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "it_9788852240478",
+      "issue_code": "it/WIT",
+      "title": "W.I.T.C.H. volume 4 - Da Il sigillo di Nerissa a Il soffio dell'odio",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Giunti Editore",
+      "date": "2022-10-19",
+      "formatted_date": "Wednesday, October 19, 2022",
+      "price": "13.90 €",
+      "pages": null,
+      "ean": "9788852240478",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/edb541a5dc5c494bbb755f603b28cf1d.jpg?v=1796954577",
+      "url": "https://www.giunti.it/products/w-i-t-c-h-volume-4-da-il-sigillo-di-nerissa-a-il-soffio-dellodio-disney-walt-9788852240478",
       "source": "scraper",
       "status": "released"
     },
@@ -4748,24 +4748,6 @@
       "status": "released"
     },
     {
-      "id": "it_9788852243578",
-      "issue_code": "it/GIU",
-      "title": "Moby Dick Disney::Il racconto illustrato e a fumetti ispirato al romanzo di Herman Melville",
-      "country": "it",
-      "country_name": "Italy",
-      "country_flag": "🇮🇹",
-      "publisher": "Giunti Editore",
-      "date": "2021-09-29",
-      "formatted_date": "Wednesday, September 29, 2021",
-      "price": "14.90 €",
-      "pages": null,
-      "ean": "9788852243578",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/7ba4d73548354d93bcbd49805c12fc1c.jpg?v=1796954697",
-      "url": "https://www.giunti.it/products/moby-dick-disney-disney-walt-9788852243578",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_9782344048870",
       "issue_code": null,
       "title": "Mickey et la cité engloutie",
@@ -4780,6 +4762,24 @@
       "ean": "9782344048870",
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2021/9782344048870-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/mickey-et-la-cite-engloutie-9782344048870",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "it_9788852243578",
+      "issue_code": "it/GIU",
+      "title": "Moby Dick Disney::Il racconto illustrato e a fumetti ispirato al romanzo di Herman Melville",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Giunti Editore",
+      "date": "2021-09-29",
+      "formatted_date": "Wednesday, September 29, 2021",
+      "price": "14.90 €",
+      "pages": null,
+      "ean": "9788852243578",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/7ba4d73548354d93bcbd49805c12fc1c.jpg?v=1796954697",
+      "url": "https://www.giunti.it/products/moby-dick-disney-disney-walt-9788852243578",
       "source": "scraper",
       "status": "released"
     },
@@ -6778,24 +6778,6 @@
       "ean": "0002088530001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-canavarlar-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088530001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "tr_0002088532001",
-      "issue_code": null,
-      "title": "Disney Futbol En Güzel Maceralar Serisi",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002088532001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-futbol-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088532001",
       "source": "scraper",
       "status": "upcoming"
     },

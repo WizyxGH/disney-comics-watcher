@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:45:50.067420+01:00",
+  "generated_at": "2026-12-12T04:55:07.598003+01:00",
   "total_count": 430,
   "countries": [
     {
@@ -265,6 +265,24 @@
       "ean": "61733",
       "cover_url": "https://cdn11.bigcommerce.com/s-fle6qzf7oq/images/stencil/original/products/61733/61121/TNAladdin06ABALDARI__97024.1789749257.jpg?c=1",
       "url": "https://disney.dynamite.com/products.php?productId=61733",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "it_347118",
+      "issue_code": null,
+      "title": "Disney Big 225",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Panini Comics",
+      "date": "2026-12-18",
+      "formatted_date": "Friday, December 18, 2026",
+      "price": "6,90 €",
+      "pages": null,
+      "ean": "347118",
+      "cover_url": "https://www.panini.it/media/catalog/product/1/w/1wdbig225_0.jpg",
+      "url": "https://www.panini.it/shp_ita_it/disney-big-225-1wdbig225-it08.html",
       "source": "scraper",
       "status": "upcoming"
     },
@@ -727,7 +745,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=2FB98D77CF94E5CA023C7F4DC7F6BBD2",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=1D594CD1FF5D83ED988270290F898898",
       "source": "scraper",
       "status": "released"
     },
@@ -1049,7 +1067,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=2FB98D77CF94E5CA023C7F4DC7F6BBD2",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=1D594CD1FF5D83ED988270290F898898",
       "source": "scraper",
       "status": "released"
     },
@@ -1067,7 +1085,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=2FB98D77CF94E5CA023C7F4DC7F6BBD2",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=1D594CD1FF5D83ED988270290F898898",
       "source": "scraper",
       "status": "released"
     },
@@ -1304,42 +1322,6 @@
       "status": "released"
     },
     {
-      "id": "it_349262",
-      "issue_code": null,
-      "title": "Topolino 3704",
-      "country": "it",
-      "country_name": "Italy",
-      "country_flag": "🇮🇹",
-      "publisher": "Panini Comics",
-      "date": "2026-11-18",
-      "formatted_date": "Wednesday, November 18, 2026",
-      "price": "3,50 €",
-      "pages": null,
-      "ean": "349262",
-      "cover_url": "https://www.panini.it/media/catalog/product/1/w/1wtopo3704_0.jpeg",
-      "url": "https://www.panini.it/shp_ita_it/topolino-3704-1wtopo3704-it08.html",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
-      "id": "it_344358",
-      "issue_code": null,
-      "title": "Topolino 3704 con Calendario da Tavolo 2027",
-      "country": "it",
-      "country_name": "Italy",
-      "country_flag": "🇮🇹",
-      "publisher": "Panini Comics",
-      "date": "2026-11-18",
-      "formatted_date": "Wednesday, November 18, 2026",
-      "price": "7,90 €",
-      "pages": null,
-      "ean": "344358",
-      "cover_url": "https://www.panini.it/media/catalog/product/1/w/1wtopo3704v_0.jpg",
-      "url": "https://www.panini.it/shp_ita_it/topolino-3704-con-calendario-da-tavolo-2027-1wtopo3704v-it08.html",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_9782344075135",
       "issue_code": null,
       "title": "La Grande Histoire de Picsou - Tome 04",
@@ -1355,6 +1337,23 @@
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2026/9782344075135-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/la-grande-histoire-de-picsou-tome-04-9782344075135",
       "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "it_TL_3704B",
+      "issue_code": "TL 3704B",
+      "title": "Topolino 3704 con Calendario da Tavolo 2027",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "date": "2026-11-18",
+      "formatted_date": "Wednesday, November 18, 2026",
+      "price": "7.90 EUR",
+      "pages": null,
+      "ean": null,
+      "cover_url": "https://raw.githubusercontent.com/WizyxGH/disney-comics-watcher/datas/covers/it_tl_3704ba_001.jpg",
+      "url": "https://inducks.org/issue.php?c=it%2FTL+3704B",
+      "source": "dbi",
       "status": "released"
     },
     {
@@ -1547,7 +1546,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=2FB98D77CF94E5CA023C7F4DC7F6BBD2",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=1D594CD1FF5D83ED988270290F898898",
       "source": "scraper",
       "status": "released"
     },
@@ -1606,24 +1605,6 @@
       "status": "released"
     },
     {
-      "id": "de_ltb_nikolaus_band_5",
-      "issue_code": null,
-      "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
-      "country": "de",
-      "country_name": "Germany",
-      "country_flag": "🇩🇪",
-      "publisher": "Egmont LTB",
-      "date": "2026-11-10",
-      "formatted_date": "Tuesday, November 10, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "ltb_nikolaus_band_5",
-      "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
-      "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_15190_40",
       "issue_code": null,
       "title": "Les Chroniques de Fantomiald - N°40",
@@ -1638,6 +1619,24 @@
       "ean": "15190_40",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
       "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "de_ltb_nikolaus_band_5",
+      "issue_code": null,
+      "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
+      "country": "de",
+      "country_name": "Germany",
+      "country_flag": "🇩🇪",
+      "publisher": "Egmont LTB",
+      "date": "2026-11-10",
+      "formatted_date": "Tuesday, November 10, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "ltb_nikolaus_band_5",
+      "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
+      "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
       "source": "scraper",
       "status": "released"
     },
@@ -2079,7 +2078,7 @@
       "price": "14.90 €",
       "pages": null,
       "ean": "9788852260902",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/e970d2d809d34094a5fb33045c1140b2image_2b2d2fef-809f-4d68-a7f0-7918ecb402d7.jpg?v=1796955172",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/e970d2d809d34094a5fb33045c1140b2image.jpg?v=1797039169",
       "url": "https://www.giunti.it/products/topodissea-disney-disney-walt-9788852260902",
       "source": "scraper",
       "status": "released"
@@ -2438,7 +2437,7 @@
       "pages": null,
       "ean": "14068_76",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/a9/a944fd8df9bf4edf2ee81c41895ec88f.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=2FB98D77CF94E5CA023C7F4DC7F6BBD2",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=1D594CD1FF5D83ED988270290F898898",
       "source": "scraper",
       "status": "released"
     },
@@ -2456,7 +2455,7 @@
       "pages": null,
       "ean": "15420_1",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f6/f61e2812c435ff4898d656cb6e28ba5d.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=2FB98D77CF94E5CA023C7F4DC7F6BBD2",
+      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=1D594CD1FF5D83ED988270290F898898",
       "source": "scraper",
       "status": "released"
     },
@@ -2778,7 +2777,7 @@
       "pages": null,
       "ean": "18658_3",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e1/e1ab93323e556c5618ab556bcf721c01.jpg",
-      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=2FB98D77CF94E5CA023C7F4DC7F6BBD2",
+      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=1D594CD1FF5D83ED988270290F898898",
       "source": "scraper",
       "status": "released"
     },
@@ -3791,7 +3790,7 @@
       "price": "13.90 €",
       "pages": null,
       "ean": "9788852251016",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/a4fc071fac23404cae4f61d5b4837cd7.jpg?v=1796955111",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/a4fc071fac23404cae4f61d5b4837cd7_40630428-abe5-40f3-9d4f-18228a7a15b3.jpg?v=1797038999",
       "url": "https://www.giunti.it/products/sulle-scienze-le-piu-belle-storie-disney-disney-walt-9788852251016",
       "source": "scraper",
       "status": "released"
@@ -3809,7 +3808,7 @@
       "price": "13.90 €",
       "pages": null,
       "ean": "9788852251023",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/a24d8a9417db48eba81d5dfa22bee051_e68e3c97-6904-4e5c-b1b9-a47c69a05a88.jpg?v=1796954924",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/a24d8a9417db48eba81d5dfa22bee051.jpg?v=1797039022",
       "url": "https://www.giunti.it/products/w-i-t-c-h-volume-7-da-la-voce-del-silenzio-a-vite-riflesse-disney-walt-9788852251023",
       "source": "scraper",
       "status": "released"
@@ -3897,7 +3896,7 @@
       "price": "4.90 €",
       "pages": null,
       "ean": "9788852250163",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/04b028b24d6e4a66bf0433417e13d460_935d2b51-3177-4d3f-ad2d-acbc084833fa.jpg?v=1796954847",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/04b028b24d6e4a66bf0433417e13d460.jpg?v=1797038889",
       "url": "https://www.giunti.it/products/frozen-prime-letture-a-fumetti-disney-walt-9788852250163",
       "source": "scraper",
       "status": "released"
@@ -3987,7 +3986,7 @@
       "price": "7.90 €",
       "pages": null,
       "ean": "9788852248900",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/30fa0d325b4a4e7686671a876f641a7c_afb447dc-3f22-4016-aaa2-2628df3097ed.jpg?v=1796954670",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/30fa0d325b4a4e7686671a876f641a7c.jpg?v=1797038811",
       "url": "https://www.giunti.it/products/topoprincipe-disney-walt-9788852248900",
       "source": "scraper",
       "status": "released"
@@ -4005,7 +4004,7 @@
       "price": "9.90 €",
       "pages": null,
       "ean": "9788852246555",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/9836577336cf4631b2ba217d9eb26f1f_90a44125-bbfd-427a-9526-088b9dd9d72d.jpg?v=1796954724",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/9836577336cf4631b2ba217d9eb26f1f.jpg?v=1797038919",
       "url": "https://www.giunti.it/products/top-del-giallo-le-piu-belle-storie-disney-the-best-of-disney-walt-9788852246555",
       "source": "scraper",
       "status": "released"
@@ -4527,7 +4526,7 @@
       "price": "9.90 €",
       "pages": null,
       "ean": "9788852240515",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/adeb710c7f5f4e5495b51a6d1b36624c_88a17639-06c1-4fe2-a8a4-9692645310d7.jpg?v=1796954542",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/adeb710c7f5f4e5495b51a6d1b36624c.jpg?v=1797038811",
       "url": "https://www.giunti.it/products/reali-le-piu-belle-storie-disney-pocket-disney-walt-9788852240515",
       "source": "scraper",
       "status": "released"
@@ -4815,7 +4814,7 @@
       "price": "13.90 €",
       "pages": null,
       "ean": "9788852238468",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8b9c712cdcc947fa8fe989d299677f6e.jpg?v=1796954490",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8b9c712cdcc947fa8fe989d299677f6e_3dbf8271-e279-4e21-b1bb-095805ea09d7.jpg?v=1797038778",
       "url": "https://www.giunti.it/products/w-i-t-c-h-volume-1-20-anni-di-magia-le-piu-belle-storie-special-disney-walt-9788852238468",
       "source": "scraper",
       "status": "released"
@@ -5175,7 +5174,7 @@
       "price": "13.90 €",
       "pages": null,
       "ean": "9788852234514",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8fa690f76e9b439c92a9e145bd1b51de.jpg?v=1796954465",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8fa690f76e9b439c92a9e145bd1b51de_3fa083a0-4987-43bb-97d6-e497f69c6d84.jpg?v=1797038765",
       "url": "https://www.giunti.it/products/le-piu-belle-storie-di-paperinik-disney-walt-9788852234514",
       "source": "scraper",
       "status": "released"

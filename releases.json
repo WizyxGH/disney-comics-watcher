@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:10:08.460449+01:00",
-  "total_count": 429,
+  "generated_at": "2026-12-13T09:21:36.386716+01:00",
+  "total_count": 428,
   "countries": [
     {
       "code": "fr",
@@ -24,7 +24,7 @@
       "code": "de",
       "name": "Germany",
       "flag": "🇩🇪",
-      "count": 37
+      "count": 36
     },
     {
       "code": "tr",
@@ -377,21 +377,39 @@
       "status": "upcoming"
     },
     {
-      "id": "de_LTB_618",
-      "issue_code": "LTB 618",
-      "title": "Track allein im Geldspeicher",
-      "country": "de",
-      "country_name": "Germany",
-      "country_flag": "🇩🇪",
-      "date": "2026-12-15",
-      "formatted_date": "Tuesday, December 15, 2026",
-      "price": null,
+      "id": "gr_564625603",
+      "issue_code": "gr/NTB 150",
+      "title": "Ντόναλντ #150 ΣΚΙ ΕΚΤΟΣ ΠΙΣΤΑΣ",
+      "country": "gr",
+      "country_name": "Greece",
+      "country_flag": "🇬🇷",
+      "publisher": "Kathimerini",
+      "date": "2026-12-13",
+      "formatted_date": "Sunday, December 13, 2026",
+      "price": "1,90 €",
       "pages": null,
+      "ean": "564625603",
+      "cover_url": "https://www.kathimerini.gr/wp-content/uploads/2026/12/Dd150_1920x1080.jpg",
+      "url": "https://www.kathimerini.gr/k/disney/564625603/ntonalnt-150-ski-ektos-pistas/",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "gr_NTB_150",
+      "issue_code": "NTB 150",
+      "title": "Ντόναλντ #150 ΣΚΙ ΕΚΤΟΣ ΠΙΣΤΑΣ",
+      "country": "gr",
+      "country_name": "Greece",
+      "country_flag": "🇬🇷",
+      "date": "2026-12-13",
+      "formatted_date": "Sunday, December 13, 2026",
+      "price": "1.90 EUR",
+      "pages": "100",
       "ean": null,
-      "cover_url": "https://raw.githubusercontent.com/WizyxGH/disney-comics-watcher/datas/covers/de_ltb_0618a_001.jpg",
-      "url": "https://inducks.org/issue.php?c=de%2FLTB+618",
+      "cover_url": "https://raw.githubusercontent.com/WizyxGH/disney-comics-watcher/datas/covers/gr_ntb_0150a_001.jpg",
+      "url": "https://inducks.org/issue.php?c=gr%2FNTB+150",
       "source": "dbi",
-      "status": "upcoming"
+      "status": "released"
     },
     {
       "id": "gr_564625570",
@@ -409,23 +427,6 @@
       "cover_url": "https://i.prcdn.co/img?file=464b2026121100000000001001&page=1&height=1200",
       "url": "https://www.kathimerini.gr/k/disney/564625570/miky-maoys-652-to-leyko-kai-to-mayro/",
       "source": "scraper",
-      "status": "released"
-    },
-    {
-      "id": "gr_MMB_652",
-      "issue_code": "MMB 652",
-      "title": "Μίκυ Μάους #652 ΤΟ ΛΕΥΚΟ ΚΑΙ ΤΟ ΜΑΥΡΟ",
-      "country": "gr",
-      "country_name": "Greece",
-      "country_flag": "🇬🇷",
-      "date": "2026-12-11",
-      "formatted_date": "Friday, December 11, 2026",
-      "price": "1.90 EUR",
-      "pages": "100",
-      "ean": null,
-      "cover_url": "https://raw.githubusercontent.com/WizyxGH/disney-comics-watcher/datas/covers/gr_mmb_0652a_001.jpg",
-      "url": "https://inducks.org/issue.php?c=gr%2FMMB+652",
-      "source": "dbi",
       "status": "released"
     },
     {
@@ -745,7 +746,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
       "source": "scraper",
       "status": "released"
     },
@@ -1067,7 +1068,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
       "source": "scraper",
       "status": "released"
     },
@@ -1085,7 +1086,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
       "source": "scraper",
       "status": "released"
     },
@@ -1440,7 +1441,7 @@
       "pages": null,
       "ean": "tidsam_0687_202612",
       "cover_url": "https://www.tidsam.se/covers/hq/cover_0687_202612.jpg",
-      "url": "https://www.tidsam.se/magazines/kalle-ankas-pocket-586-0687-sv/",
+      "url": "https://www.tidsam.se/magazines/kalle-ankas-pocket-590-0687-sv/",
       "source": "scraper",
       "status": "released"
     },
@@ -1546,7 +1547,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
       "source": "scraper",
       "status": "released"
     },
@@ -1605,24 +1606,6 @@
       "status": "released"
     },
     {
-      "id": "de_ltb_nikolaus_band_5",
-      "issue_code": null,
-      "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
-      "country": "de",
-      "country_name": "Germany",
-      "country_flag": "🇩🇪",
-      "publisher": "Egmont LTB",
-      "date": "2026-11-10",
-      "formatted_date": "Tuesday, November 10, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "ltb_nikolaus_band_5",
-      "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
-      "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_15190_40",
       "issue_code": null,
       "title": "Les Chroniques de Fantomiald - N°40",
@@ -1637,6 +1620,24 @@
       "ean": "15190_40",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
       "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "de_ltb_nikolaus_band_5",
+      "issue_code": null,
+      "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
+      "country": "de",
+      "country_name": "Germany",
+      "country_flag": "🇩🇪",
+      "publisher": "Egmont LTB",
+      "date": "2026-11-10",
+      "formatted_date": "Tuesday, November 10, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "ltb_nikolaus_band_5",
+      "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
+      "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
       "source": "scraper",
       "status": "released"
     },
@@ -2048,24 +2049,6 @@
       "status": "released"
     },
     {
-      "id": "gr_564490897",
-      "issue_code": "gr/SMB 134",
-      "title": "Super MIKY #134 ΕΝΑ ΟΧΙ ΚΑΙ ΤΟΣΟ ΦΙΛΙΚΟ ΤΟΥΡΝΟΥΑ",
-      "country": "gr",
-      "country_name": "Greece",
-      "country_flag": "🇬🇷",
-      "publisher": "Kathimerini",
-      "date": "2026-10-18",
-      "formatted_date": "Sunday, October 18, 2026",
-      "price": "3,90 €",
-      "pages": null,
-      "ean": "564490897",
-      "cover_url": "https://www.kathimerini.gr/wp-content/uploads/2026/09/SM134_1920x1080.jpg",
-      "url": "https://www.kathimerini.gr/k/disney/564490897/super-miky-134-ena-ochi-kai-toso-filiko-toyrnoya/",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "it_9788852260902",
       "issue_code": "it/GIU",
       "title": "TopOdissea Disney",
@@ -2078,7 +2061,7 @@
       "price": "14.90 €",
       "pages": null,
       "ean": "9788852260902",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/e970d2d809d34094a5fb33045c1140b2image.jpg?v=1797039169",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/e970d2d809d34094a5fb33045c1140b2image_cc4c68d5-912d-4e86-811d-2e8145a30fbd.jpg?v=1797126578",
       "url": "https://www.giunti.it/products/topodissea-disney-disney-walt-9788852260902",
       "source": "scraper",
       "status": "released"
@@ -2437,7 +2420,7 @@
       "pages": null,
       "ean": "14068_76",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/a9/a944fd8df9bf4edf2ee81c41895ec88f.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
       "source": "scraper",
       "status": "released"
     },
@@ -2455,7 +2438,7 @@
       "pages": null,
       "ean": "15420_1",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f6/f61e2812c435ff4898d656cb6e28ba5d.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
+      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
       "source": "scraper",
       "status": "released"
     },
@@ -2777,7 +2760,7 @@
       "pages": null,
       "ean": "18658_3",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e1/e1ab93323e556c5618ab556bcf721c01.jpg",
-      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=3F029B55D9D512248E1D88E198DA6F21",
+      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
       "source": "scraper",
       "status": "released"
     },
@@ -3718,7 +3701,7 @@
       "price": "12.00 €",
       "pages": null,
       "ean": "9788852252051",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/224e46868abc4cb98c5a6b6d7e18f0c1_5c5d958a-833f-4223-84ef-17095c73c461.jpg?v=1796528717",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/224e46868abc4cb98c5a6b6d7e18f0c1.jpg?v=1797126387",
       "url": "https://www.giunti.it/products/disney-agent-stitch-unondata-di-nemici-disney-walt-9788852252051",
       "source": "scraper",
       "status": "released"
@@ -3772,7 +3755,7 @@
       "price": "12.00 €",
       "pages": null,
       "ean": "9788852250989",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/c4d0a33aec2945e1bea8eb6df336b3c4_4163fae5-e923-4bcc-ae9d-e703bb7ff27f.jpg?v=1796528660",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/c4d0a33aec2945e1bea8eb6df336b3c4.jpg?v=1797126391",
       "url": "https://www.giunti.it/products/scrugulus-in-re-vere-mirabili-zio-paperone-in-un-caso-davvero-imprevedibile-disney-walt-9788852250989",
       "source": "scraper",
       "status": "released"
@@ -3790,7 +3773,7 @@
       "price": "13.90 €",
       "pages": null,
       "ean": "9788852251016",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/a4fc071fac23404cae4f61d5b4837cd7_40630428-abe5-40f3-9d4f-18228a7a15b3.jpg?v=1797038999",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/a4fc071fac23404cae4f61d5b4837cd7.jpg?v=1797126383",
       "url": "https://www.giunti.it/products/sulle-scienze-le-piu-belle-storie-disney-disney-walt-9788852251016",
       "source": "scraper",
       "status": "released"
@@ -3808,7 +3791,7 @@
       "price": "13.90 €",
       "pages": null,
       "ean": "9788852251023",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/a24d8a9417db48eba81d5dfa22bee051.jpg?v=1797039022",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/a24d8a9417db48eba81d5dfa22bee051_ea6d05a8-1dc0-488b-8614-9d1ab2bbe1ee.jpg?v=1797126368",
       "url": "https://www.giunti.it/products/w-i-t-c-h-volume-7-da-la-voce-del-silenzio-a-vite-riflesse-disney-walt-9788852251023",
       "source": "scraper",
       "status": "released"
@@ -3826,7 +3809,7 @@
       "price": "4.90 €",
       "pages": null,
       "ean": "9788852250972",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/fb5734a313ec4aafbeb36aebb0742096.jpg?v=1796954830",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/fb5734a313ec4aafbeb36aebb0742096_4bb4a6fc-bab2-4daa-84e2-d48948ab53c6.jpg?v=1797126247",
       "url": "https://www.giunti.it/products/principesse-prime-letture-a-fumetti-disney-princess-disney-walt-9788852250972",
       "source": "scraper",
       "status": "released"
@@ -3878,7 +3861,7 @@
       "price": "12.00 €",
       "pages": null,
       "ean": "9788852251009",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/1473cdb579ee4423958d32df24420e3f_67585799-77bb-46b3-af56-d377a7cebe68.jpg?v=1796528453",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/1473cdb579ee4423958d32df24420e3f.jpg?v=1797126219",
       "url": "https://www.giunti.it/products/ohana-means-family-disney-walt-9788852251009",
       "source": "scraper",
       "status": "released"
@@ -3914,7 +3897,7 @@
       "price": "4.90 €",
       "pages": null,
       "ean": "9788852250156",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/026b0e3b78fc4c8ba4df66096720bf9b_f31aefa5-a10f-4567-8a9a-1064d66f46cb.jpg?v=1796528433",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/026b0e3b78fc4c8ba4df66096720bf9b.jpg?v=1797126342",
       "url": "https://www.giunti.it/products/stitch-prime-letture-a-fumetti-disney-walt-9788852250156",
       "source": "scraper",
       "status": "released"
@@ -3986,7 +3969,7 @@
       "price": "7.90 €",
       "pages": null,
       "ean": "9788852248900",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/30fa0d325b4a4e7686671a876f641a7c.jpg?v=1797038811",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/30fa0d325b4a4e7686671a876f641a7c_da6a9009-02a6-47d8-a688-bc9cb02e6cfd.jpg?v=1797126108",
       "url": "https://www.giunti.it/products/topoprincipe-disney-walt-9788852248900",
       "source": "scraper",
       "status": "released"
@@ -4004,7 +3987,7 @@
       "price": "9.90 €",
       "pages": null,
       "ean": "9788852246555",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/9836577336cf4631b2ba217d9eb26f1f.jpg?v=1797038919",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/9836577336cf4631b2ba217d9eb26f1f_106bdb28-cc30-49c0-8df3-83b40b42becf.jpg?v=1797126214",
       "url": "https://www.giunti.it/products/top-del-giallo-le-piu-belle-storie-disney-the-best-of-disney-walt-9788852246555",
       "source": "scraper",
       "status": "released"
@@ -4292,7 +4275,7 @@
       "price": "13.90 €",
       "pages": null,
       "ean": "9788852241727",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/9425b2921b5945e4a2f26642f9989323_94c2022b-6f0c-49eb-8ce4-637ca09f8741.jpg?v=1796954617",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/9425b2921b5945e4a2f26642f9989323.jpg?v=1797126129",
       "url": "https://www.giunti.it/products/indiana-pipps-le-piu-belle-storie-disney-disney-walt-9788852241727",
       "source": "scraper",
       "status": "released"
@@ -4346,7 +4329,7 @@
       "price": "14.90 €",
       "pages": null,
       "ean": "9788852240539",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/ff1f710e6ae24604b629d3e39e89d1ac.jpg?v=1796527693",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/ff1f710e6ae24604b629d3e39e89d1ac_5cf8b393-64ea-4cf4-a2dc-acccf329b492.jpg?v=1797126038",
       "url": "https://www.giunti.it/products/papero-da-vinci-disney-walt-9788852240539",
       "source": "scraper",
       "status": "released"
@@ -4442,6 +4425,24 @@
       "status": "released"
     },
     {
+      "id": "it_9788852240478",
+      "issue_code": "it/WIT",
+      "title": "W.I.T.C.H. volume 4 - Da Il sigillo di Nerissa a Il soffio dell'odio",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Giunti Editore",
+      "date": "2022-10-19",
+      "formatted_date": "Wednesday, October 19, 2022",
+      "price": "13.90 €",
+      "pages": null,
+      "ean": "9788852240478",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/edb541a5dc5c494bbb755f603b28cf1d_de1796ff-55c2-4bd5-b6cd-7a9bebd5629a.jpg?v=1797126101",
+      "url": "https://www.giunti.it/products/w-i-t-c-h-volume-4-da-il-sigillo-di-nerissa-a-il-soffio-dellodio-disney-walt-9788852240478",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
       "id": "fr_9782344051108",
       "issue_code": null,
       "title": "Terror Island",
@@ -4456,24 +4457,6 @@
       "ean": "9782344051108",
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2022/9782344051108-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/terror-island-9782344051108",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
-      "id": "it_9788852240478",
-      "issue_code": "it/WIT",
-      "title": "W.I.T.C.H. volume 4 - Da Il sigillo di Nerissa a Il soffio dell'odio",
-      "country": "it",
-      "country_name": "Italy",
-      "country_flag": "🇮🇹",
-      "publisher": "Giunti Editore",
-      "date": "2022-10-19",
-      "formatted_date": "Wednesday, October 19, 2022",
-      "price": "13.90 €",
-      "pages": null,
-      "ean": "9788852240478",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/edb541a5dc5c494bbb755f603b28cf1d.jpg?v=1796954577",
-      "url": "https://www.giunti.it/products/w-i-t-c-h-volume-4-da-il-sigillo-di-nerissa-a-il-soffio-dellodio-disney-walt-9788852240478",
       "source": "scraper",
       "status": "released"
     },
@@ -4508,7 +4491,7 @@
       "price": "9.90 €",
       "pages": null,
       "ean": "9788852240492",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/efb66529bb7c4d53a4657e87cff9f7d7.jpg?v=1796954746",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/efb66529bb7c4d53a4657e87cff9f7d7_19d88725-e474-4292-93c7-d399113d9d52.jpg?v=1797126107",
       "url": "https://www.giunti.it/products/da-regalo-le-piu-belle-storie-pocket-disney-disney-walt-9788852240492",
       "source": "scraper",
       "status": "released"
@@ -4598,7 +4581,7 @@
       "price": "9.90 €",
       "pages": null,
       "ean": "9788852240324",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8cea3840f0ec4d2d85e63c0e656c1064.jpg?v=1796954738",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8cea3840f0ec4d2d85e63c0e656c1064_3ae1e71a-8dd7-4506-a830-1384b0fe8d3a.jpg?v=1797126085",
       "url": "https://www.giunti.it/products/u-f-o-le-piu-belle-storie-disney-pocket-disney-walt-9788852240324",
       "source": "scraper",
       "status": "released"
@@ -4748,6 +4731,24 @@
       "status": "released"
     },
     {
+      "id": "it_9788852243578",
+      "issue_code": "it/GIU",
+      "title": "Moby Dick Disney::Il racconto illustrato e a fumetti ispirato al romanzo di Herman Melville",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Giunti Editore",
+      "date": "2021-09-29",
+      "formatted_date": "Wednesday, September 29, 2021",
+      "price": "14.90 €",
+      "pages": null,
+      "ean": "9788852243578",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/7ba4d73548354d93bcbd49805c12fc1c_c7d23191-4e9d-4975-8a96-1bd2c40b6246.jpg?v=1797126057",
+      "url": "https://www.giunti.it/products/moby-dick-disney-disney-walt-9788852243578",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
       "id": "fr_9782344048870",
       "issue_code": null,
       "title": "Mickey et la cité engloutie",
@@ -4762,24 +4763,6 @@
       "ean": "9782344048870",
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2021/9782344048870-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/mickey-et-la-cite-engloutie-9782344048870",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
-      "id": "it_9788852243578",
-      "issue_code": "it/GIU",
-      "title": "Moby Dick Disney::Il racconto illustrato e a fumetti ispirato al romanzo di Herman Melville",
-      "country": "it",
-      "country_name": "Italy",
-      "country_flag": "🇮🇹",
-      "publisher": "Giunti Editore",
-      "date": "2021-09-29",
-      "formatted_date": "Wednesday, September 29, 2021",
-      "price": "14.90 €",
-      "pages": null,
-      "ean": "9788852243578",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/7ba4d73548354d93bcbd49805c12fc1c.jpg?v=1796954697",
-      "url": "https://www.giunti.it/products/moby-dick-disney-disney-walt-9788852243578",
       "source": "scraper",
       "status": "released"
     },
@@ -4814,7 +4797,7 @@
       "price": "13.90 €",
       "pages": null,
       "ean": "9788852238468",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8b9c712cdcc947fa8fe989d299677f6e_3dbf8271-e279-4e21-b1bb-095805ea09d7.jpg?v=1797038778",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8b9c712cdcc947fa8fe989d299677f6e.jpg?v=1797126036",
       "url": "https://www.giunti.it/products/w-i-t-c-h-volume-1-20-anni-di-magia-le-piu-belle-storie-special-disney-walt-9788852238468",
       "source": "scraper",
       "status": "released"
@@ -6602,24 +6585,6 @@
       "status": "upcoming"
     },
     {
-      "id": "tr_0002185494001",
-      "issue_code": null,
-      "title": "Disney En Güzel Maceralar - Orta Çağ",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002185494001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-en-guzel-maceralar-orta-cag/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002185494001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
       "id": "tr_0002180962001",
       "issue_code": null,
       "title": "Sıkı Dostlar - Disney En Güzel Maceralar",
@@ -6634,6 +6599,24 @@
       "ean": "0002180962001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/siki-dostlar-disney-en-guzel-maceralar/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002180962001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0002185494001",
+      "issue_code": null,
+      "title": "Disney En Güzel Maceralar - Orta Çağ",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002185494001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-en-guzel-maceralar-orta-cag/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002185494001",
       "source": "scraper",
       "status": "upcoming"
     },

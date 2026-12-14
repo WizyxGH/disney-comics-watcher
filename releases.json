@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T09:21:36.386716+01:00",
-  "total_count": 428,
+  "generated_at": "2026-12-14T01:23:32.021293+01:00",
+  "total_count": 427,
   "countries": [
     {
       "code": "fr",
@@ -30,7 +30,7 @@
       "code": "tr",
       "name": "Turkey",
       "flag": "🇹🇷",
-      "count": 29
+      "count": 28
     },
     {
       "code": "hr",
@@ -746,7 +746,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=C3671C5F2D04E47588514414CD81CF67",
       "source": "scraper",
       "status": "released"
     },
@@ -1068,7 +1068,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=C3671C5F2D04E47588514414CD81CF67",
       "source": "scraper",
       "status": "released"
     },
@@ -1086,7 +1086,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=C3671C5F2D04E47588514414CD81CF67",
       "source": "scraper",
       "status": "released"
     },
@@ -1441,7 +1441,7 @@
       "pages": null,
       "ean": "tidsam_0687_202612",
       "cover_url": "https://www.tidsam.se/covers/hq/cover_0687_202612.jpg",
-      "url": "https://www.tidsam.se/magazines/kalle-ankas-pocket-590-0687-sv/",
+      "url": "https://www.tidsam.se/magazines/kalle-ankas-pocket-586-0687-sv/",
       "source": "scraper",
       "status": "released"
     },
@@ -1547,7 +1547,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=C3671C5F2D04E47588514414CD81CF67",
       "source": "scraper",
       "status": "released"
     },
@@ -1606,24 +1606,6 @@
       "status": "released"
     },
     {
-      "id": "fr_15190_40",
-      "issue_code": null,
-      "title": "Les Chroniques de Fantomiald - N°40",
-      "country": "fr",
-      "country_name": "France",
-      "country_flag": "🇫🇷",
-      "publisher": "Kiosque Presse",
-      "date": "2026-11-10",
-      "formatted_date": "Tuesday, November 10, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "15190_40",
-      "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "de_ltb_nikolaus_band_5",
       "issue_code": null,
       "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
@@ -1638,6 +1620,24 @@
       "ean": "ltb_nikolaus_band_5",
       "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
       "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "fr_15190_40",
+      "issue_code": null,
+      "title": "Les Chroniques de Fantomiald - N°40",
+      "country": "fr",
+      "country_name": "France",
+      "country_flag": "🇫🇷",
+      "publisher": "Kiosque Presse",
+      "date": "2026-11-10",
+      "formatted_date": "Tuesday, November 10, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "15190_40",
+      "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
+      "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
       "source": "scraper",
       "status": "released"
     },
@@ -2420,7 +2420,7 @@
       "pages": null,
       "ean": "14068_76",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/a9/a944fd8df9bf4edf2ee81c41895ec88f.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_76;jsessionid=C3671C5F2D04E47588514414CD81CF67",
       "source": "scraper",
       "status": "released"
     },
@@ -2438,7 +2438,7 @@
       "pages": null,
       "ean": "15420_1",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f6/f61e2812c435ff4898d656cb6e28ba5d.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
+      "url": "https://direct-editeurs.fr/magazine/15420_picsou-hs-la-nouvelle-jeunesse-de-picsou_1;jsessionid=C3671C5F2D04E47588514414CD81CF67",
       "source": "scraper",
       "status": "released"
     },
@@ -2760,7 +2760,7 @@
       "pages": null,
       "ean": "18658_3",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e1/e1ab93323e556c5618ab556bcf721c01.jpg",
-      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=9C0E5DBBDD49402FD294BBDAE1B44183",
+      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=C3671C5F2D04E47588514414CD81CF67",
       "source": "scraper",
       "status": "released"
     },
@@ -6977,24 +6977,6 @@
       "ean": "0002185710001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-karlar-ulkesi-sihirli-saray/cocuk-ve-genclik/okul-oncesi-6-ay-5-yas/egitim-etkinlik-kitaplari/urunno=0002185710001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "tr_0002192863001",
-      "issue_code": null,
-      "title": "Disney Moana",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002192863001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-moana/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002192863001",
       "source": "scraper",
       "status": "upcoming"
     },

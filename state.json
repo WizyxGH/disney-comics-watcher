@@ -1056,11 +1056,23 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 58,
+      "empty_runs": 59,
       "alerted": true
     },
     "ES": {
-      "empty_runs": 4,
+      "empty_runs": 5,
+      "alerted": false
+    },
+    "Panini IT": {
+      "empty_runs": 1,
+      "alerted": false
+    },
+    "HR": {
+      "empty_runs": 1,
+      "alerted": false
+    },
+    "Beta Kids TR": {
+      "empty_runs": 1,
       "alerted": false
     }
   },
@@ -1691,5 +1703,10 @@
   "panini-it:347118": "announced",
   "panini-it:347026": "announced",
   "kathi-gr:564625603": "released",
-  "panini-it:353671": "announced"
+  "panini-it:353671": "announced",
+  "ltb-de:ltb_619": "released",
+  "ltb-de:LTB_Europareise_Band_8": "released",
+  "ltb-de:premium_band_52": "released",
+  "bg:5435": "announced",
+  "fi:fi-aa2026-51": "released"
 }

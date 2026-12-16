@@ -36,9 +36,21 @@ jobs:
         with:
           python-version: "3.12"
 
-      # 4. Dependencies
+      # 4. Dependencies (CPU-only PyTorch wheels first to avoid ~2GB CUDA download)
+      - name: Cache Vision & PyTorch models
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/torch
+            ~/.cache/inducks-dbi/models
+          key: vision-models-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            vision-models-
+
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          pip install --extra-index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install -r requirements.txt
 
       # 4b. Build local Inducks DB (saves 100% Turso quota and eliminates rate limits)
       # Tables are cached locally and updated daily/weekly to withstand Inducks server downtime.

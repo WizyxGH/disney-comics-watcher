@@ -2,14 +2,12 @@ import os
 import sys
 import re
 import urllib.request
-from bs4 import BeautifulSoup
 
 # Add the root directory to sys.path to import src modules
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
-from src.ltb_enricher import LTB_URL_PATTERNS, _parse_stories, _build_ltb_url
+from src.ltb_enricher import LTB_URL_PATTERNS, _parse_stories
 from src.dbi.generator import generate_dbi_skeleton
-from src.db import query_db
 
 LTB_BASE = "https://www.lustiges-taschenbuch.de/ausgaben/"
 

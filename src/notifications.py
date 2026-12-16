@@ -9,11 +9,10 @@ from src.config import (
     TELEGRAM_CHAT_ID, TELEGRAM_THREADS,
     NOTIFY_BACKENDS, OVERRIDES, SITE_BASE, SUPPORTED_COUNTRIES,
 )
-from src import db as _db
 from src.discord import send_discord, role_mention, build_link_line, html_to_markdown
 from src.telegram import download_cover, send_telegram, send_admin
 from src.inducks_links import (
-    INDUCKS_BUTTONS, inducks_button, build_cvsedit_url, _get_inputfilename_for_issue,
+    INDUCKS_BUTTONS, inducks_button, build_cvsedit_url,
 )
 from src.utils import (
     format_price_fr, get_session, truncate_summary,

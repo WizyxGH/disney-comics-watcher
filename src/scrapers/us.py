@@ -4,7 +4,7 @@ from datetime import datetime
 import http.client
 http.client._MAXHEADERS = 1000
 
-from src.config import FANTAGRAPHICS_DISNEY_URL, FANTAGRAPHICS_BASE, MARVEL_KEY_PREFIX
+from src.config import FANTAGRAPHICS_DISNEY_URL, FANTAGRAPHICS_BASE
 from src.utils import get_session
 
 

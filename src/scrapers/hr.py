@@ -1,5 +1,4 @@
 import re
-from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 from src.utils import get_session
 

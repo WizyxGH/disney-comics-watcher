@@ -39,13 +39,12 @@ PANINI_MONTHS = {
     # Portuguese
     "jan": 1, "janeiro": 1,
     "fev": 2, "fevereiro": 2,
-    "mar": 3, "março": 3,
+    "março": 3,
     "abr": 4, "abril": 4,
     "mai": 5, "maio": 5,
     "jun": 6, "junho": 6,
     "jul": 7, "julho": 7,
-    "ago": 8, "agosto": 8,
-    "set": 9, "setembro": 9,
+    "setembro": 9,
     "out": 10, "outubro": 10,
 }
 

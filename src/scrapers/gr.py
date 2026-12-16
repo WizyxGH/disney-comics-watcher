@@ -1,6 +1,4 @@
 import re
-import html as html_lib
-import json
 import requests
 from datetime import datetime
 from bs4 import BeautifulSoup

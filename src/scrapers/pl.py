@@ -1,5 +1,3 @@
-import re
-from bs4 import BeautifulSoup
 from src.utils import get_session
 
 def discover_pl():

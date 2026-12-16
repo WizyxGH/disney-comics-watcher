@@ -397,7 +397,7 @@
       if (todayStr.startsWith(ymPrefix)) {
         selectedDateStr = todayStr;
       } else {
-        const sortedDates = Object.keys(releasesByDate).sort();
+        const sortedDates = Object.keys(releasesByDate).toSorted();
         selectedDateStr = sortedDates.length > 0 ? sortedDates[0] : `${ymPrefix}-01`;
       }
     }
@@ -614,7 +614,7 @@
       monthGroups[mKey].push(item);
     });
 
-    const sortedMonthKeys = Object.keys(monthGroups).sort((a, b) => {
+    const sortedMonthKeys = Object.keys(monthGroups).toSorted((a, b) => {
       if (a === 'Undated') return 1;
       if (b === 'Undated') return -1;
       return b.localeCompare(a);
@@ -641,7 +641,7 @@
         dateGroups[dKey].push(item);
       });
 
-      const sortedDateKeys = Object.keys(dateGroups).sort((a, b) => {
+      const sortedDateKeys = Object.keys(dateGroups).toSorted((a, b) => {
         if (a === 'Undated') return 1;
         if (b === 'Undated') return -1;
         return b.localeCompare(a);

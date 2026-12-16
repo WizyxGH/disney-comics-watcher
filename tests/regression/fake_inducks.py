@@ -134,12 +134,10 @@ class FakeInducks:
     """Context manager routing every query_db call to the in-memory database."""
 
     def __enter__(self):
-        from src import gr_enricher
         from src.dbi import isv_search, story_rules
         self.conn = _build()
         query = lambda sql, params=(): self.conn.execute(sql, params).fetchall()
         self.patches = [mock.patch("src.db.query_db", query),
-                        mock.patch.object(gr_enricher, "query_db", query),
                         mock.patch.object(isv_search, "query_db", query),
                         mock.patch.object(story_rules, "query_db", query)]
         for p in self.patches:

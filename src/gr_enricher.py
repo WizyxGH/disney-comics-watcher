@@ -6,13 +6,11 @@ Kathimerini (Μίκυ Μάους, Κόμιξ, Ντόναλντ, Super Μίκυ, 
 announcements and PressReader CDN assets.
 """
 
-import os
 import re
 import unicodedata
 import urllib.parse
 from bs4 import BeautifulSoup
 
-from src.db import query_db
 
 PRESSREADER_CIDS = {
     "gr/MMB": "464B",  # Μίκυ Μάους

@@ -166,7 +166,7 @@ def enrich_ltb_metadata(info: dict) -> dict:
                 info['date'] = issue_date
             print(f"  [LTB] Found {len(stories)} stories.")
         else:
-            print(f"  [LTB] No stories found (page structure may have changed).")
+            print("  [LTB] No stories found (page structure may have changed).")
     except Exception as e:
         print(f"  [LTB] Could not fetch story list: {e}")
 

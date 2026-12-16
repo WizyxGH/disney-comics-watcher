@@ -3,6 +3,7 @@ import re
 from inducks_dbi.lines import code_and_pages as _code_and_pages
 
 from src.config import SUPPORTED_COUNTRIES
+from src.db import query_db
 from src.dbi.utils import _format_date_for_dbi, _format_price_for_dbi, sort_dbi_file
 from src.dbi.mappers import (
     resolve_magazine_metadata, resolve_us_metadata, resolve_de_metadata, 
@@ -123,7 +124,8 @@ def _get_preindexed_metadata(issue_path: str) -> dict | None:
 
 
 def _sanitize_bolderbast(text: str) -> str:
-    if not text: return ""
+    if not text:
+        return ""
     text = text.replace("–", "-").replace("—", "-")
     text = text.replace("’", "'").replace("‘", "'")
     text = text.replace("“", '"').replace("”", '"')

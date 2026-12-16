@@ -4,8 +4,7 @@ Fetches the official annual publishing schedules for Anders And & Co., Jumbobog,
 Temabog, Anders And Classic, and Anders And Junior via the WordPress REST API.
 """
 
-import re
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
 from email.utils import parsedate_to_datetime
 from bs4 import BeautifulSoup
 from src.config import ANDEBY_DK_API_BASE

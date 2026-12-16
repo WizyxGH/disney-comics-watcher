@@ -5,7 +5,6 @@ Uses the local inducks.db / Inducks database tables.
 Provides canonical series mappings and smart fuzzy lookup for new comic releases.
 """
 
-import os
 import re
 from collections import Counter
 import unicodedata
@@ -105,9 +104,6 @@ CANONICAL_SERIES: dict[str, dict[str, str]] = {
         "lustiges taschenbuch sonderband freizeit": "de/LTBBA",
         "lustiges taschenbuch camping": "de/LTBBA",
         "ltb camping": "de/LTBBA",
-        "lustiges taschenbuch sonderband weihnachten": "de/LTBSB",
-        "lustiges taschenbuch weihnachtsgeschichten": "de/LTBSB",
-        "ltb weihnachten": "de/LTBSB",
         "lustiges taschenbuch sonderband winter": "de/LTBW",
         "ltb winter": "de/LTBW",
         "lustiges taschenbuch nikolaus": "de/LTBNL",

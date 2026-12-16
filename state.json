@@ -1056,10 +1056,14 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 61,
+      "empty_runs": 62,
       "alerted": true
     },
     "ES": {
+      "empty_runs": 2,
+      "alerted": false
+    },
+    "Panini IT": {
       "empty_runs": 1,
       "alerted": false
     }
@@ -1137,7 +1141,7 @@
   "dk:udgivelse-aa_25_2026": "released",
   "dk:udgivelse-aa_50_2026": "released",
   "dk:udgivelse-aa_26_2026": "released",
-  "dk:udgivelse-aa_51+52_2026": "announced",
+  "dk:udgivelse-aa_51+52_2026": "released",
   "dk:udgivelse-aa_27_2026": "released",
   "dk:udgivelse-aa_53_2026": "announced",
   "dk:udgivelse-jumbo_1_2026": "released",
@@ -1701,5 +1705,11 @@
   "panini-it:347017": "announced",
   "panini-it:353365": "released",
   "kathi-gr:564627088": "announced",
-  "kathi-gr:564625648": "announced"
+  "kathi-gr:564625648": "announced",
+  "fantagraphics:10538941022454": "released",
+  "fantagraphics:10538941382902": "released",
+  "se:tidsam_0720_202651": "released",
+  "se:tidsam_4445_202606": "released",
+  "se:tidsam_0687_202613": "released",
+  "se:tidsam_0733_202607": "released"
 }

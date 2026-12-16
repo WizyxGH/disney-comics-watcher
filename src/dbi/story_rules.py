@@ -4,7 +4,7 @@ rules (serial parts, strips per page, codes an equivalent issue prints) and the 
 from collections import Counter
 import re
 import unicodedata
-from inducks_dbi.covers import (
+from inducks_dbi.vision.covers import (
     find_cover_code as _find_cover_code,
     find_cover_reprint_entry as _find_cover_reprint_entry,
     find_story_code as _find_story_code,
@@ -214,7 +214,7 @@ def _find_local_cover_reprint(cover: bytes, issue_path: str = "", covers_dir: st
     recorded in ``issues/*.dbi``, returning ``'<country>/<issue>a'`` for ``[re:...]``."""
     import glob
     import os
-    from inducks_dbi.covers import MAX_DISTANCE, MIN_MARGIN, dhash, distance
+    from inducks_dbi.vision.covers import MAX_DISTANCE, MIN_MARGIN, dhash, distance
     from inducks_dbi.lines import split_blocks
     from src.utils import cover_filename
 

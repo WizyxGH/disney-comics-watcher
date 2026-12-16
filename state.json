@@ -904,7 +904,7 @@
   "panini-it:338269": "released",
   "dynamite:61736": "announced",
   "dynamite:61733": "announced",
-  "dynamite:61732": "announced",
+  "dynamite:61732": "released",
   "dynamite:61731": "released",
   "panini-it:340466": "released",
   "fr_kiosk:15858_1": "released",
@@ -1056,24 +1056,8 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 59,
+      "empty_runs": 60,
       "alerted": true
-    },
-    "ES": {
-      "empty_runs": 5,
-      "alerted": false
-    },
-    "Panini IT": {
-      "empty_runs": 1,
-      "alerted": false
-    },
-    "HR": {
-      "empty_runs": 1,
-      "alerted": false
-    },
-    "Beta Kids TR": {
-      "empty_runs": 1,
-      "alerted": false
     }
   },
   "es:341708": "released",
@@ -1646,7 +1630,7 @@
   "nahdet_misr_eg:c040926211171p": "released",
   "dynamite:61951": "announced",
   "dynamite:61950": "released",
-  "dynamite:61948": "announced",
+  "dynamite:61948": "released",
   "ltb-de:LTB_Mystery_Band_6": "released",
   "panini-it:342516": "released",
   "fi:fi-aa2026-48": "released",
@@ -1694,19 +1678,22 @@
   "fi:fi-aa2026-50": "released",
   "egmont-de:200/03399": "released",
   "egmont-de:200/03435": "released",
-  "panini-it:347050": "announced",
+  "panini-it:347050": "released",
   "fr_kiosk:14067_3886-3887": "released",
   "kathi-gr:564625570": "released",
   "panini-it:347020": "released",
-  "panini-it:347014": "announced",
+  "panini-it:347014": "released",
   "no:269587": "announced",
   "panini-it:347118": "announced",
-  "panini-it:347026": "announced",
+  "panini-it:347026": "released",
   "kathi-gr:564625603": "released",
-  "panini-it:353671": "announced",
+  "panini-it:353671": "released",
   "ltb-de:ltb_619": "released",
   "ltb-de:LTB_Europareise_Band_8": "released",
   "ltb-de:premium_band_52": "released",
   "bg:5435": "announced",
-  "fi:fi-aa2026-51": "released"
+  "fi:fi-aa2026-51": "released",
+  "fr_kiosk:14068_77": "released",
+  "panini-it:347017": "announced",
+  "panini-it:353365": "released"
 }

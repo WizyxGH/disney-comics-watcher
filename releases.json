@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T05:05:14.207820+01:00",
-  "total_count": 437,
+  "generated_at": "2026-12-17T12:24:21.199744+01:00",
+  "total_count": 438,
   "countries": [
     {
       "code": "fr",
@@ -30,7 +30,7 @@
       "code": "tr",
       "name": "Turkey",
       "flag": "🇹🇷",
-      "count": 29
+      "count": 30
     },
     {
       "code": "hr",
@@ -518,7 +518,7 @@
       "pages": null,
       "ean": "14068_77",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/6f/6fff76d1880dde1c5a56ed097da24731.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=E73B1B13594F6BC2CA91A2FBA732E0AD",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=70478EB97B5DF77EE4424163C98BCBCE",
       "source": "scraper",
       "status": "released"
     },
@@ -1105,7 +1105,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=E73B1B13594F6BC2CA91A2FBA732E0AD",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=70478EB97B5DF77EE4424163C98BCBCE",
       "source": "scraper",
       "status": "released"
     },
@@ -1444,7 +1444,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=E73B1B13594F6BC2CA91A2FBA732E0AD",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=70478EB97B5DF77EE4424163C98BCBCE",
       "source": "scraper",
       "status": "released"
     },
@@ -1462,7 +1462,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=E73B1B13594F6BC2CA91A2FBA732E0AD",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=70478EB97B5DF77EE4424163C98BCBCE",
       "source": "scraper",
       "status": "released"
     },
@@ -1850,7 +1850,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=E73B1B13594F6BC2CA91A2FBA732E0AD",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=70478EB97B5DF77EE4424163C98BCBCE",
       "source": "scraper",
       "status": "released"
     },
@@ -1909,24 +1909,6 @@
       "status": "released"
     },
     {
-      "id": "de_ltb_nikolaus_band_5",
-      "issue_code": null,
-      "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
-      "country": "de",
-      "country_name": "Germany",
-      "country_flag": "🇩🇪",
-      "publisher": "Egmont LTB",
-      "date": "2026-11-10",
-      "formatted_date": "Tuesday, November 10, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "ltb_nikolaus_band_5",
-      "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
-      "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_15190_40",
       "issue_code": null,
       "title": "Les Chroniques de Fantomiald - N°40",
@@ -1941,6 +1923,24 @@
       "ean": "15190_40",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
       "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "de_ltb_nikolaus_band_5",
+      "issue_code": null,
+      "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
+      "country": "de",
+      "country_name": "Germany",
+      "country_flag": "🇩🇪",
+      "publisher": "Egmont LTB",
+      "date": "2026-11-10",
+      "formatted_date": "Tuesday, November 10, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "ltb_nikolaus_band_5",
+      "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
+      "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
       "source": "scraper",
       "status": "released"
     },
@@ -2937,7 +2937,7 @@
       "pages": null,
       "ean": "18658_3",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e1/e1ab93323e556c5618ab556bcf721c01.jpg",
-      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=E73B1B13594F6BC2CA91A2FBA732E0AD",
+      "url": "https://direct-editeurs.fr/magazine/18658_picsou-soir_3;jsessionid=70478EB97B5DF77EE4424163C98BCBCE",
       "source": "scraper",
       "status": "released"
     },
@@ -7010,6 +7010,24 @@
       "ean": "0002088535001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-sanat-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088535001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0002088532001",
+      "issue_code": null,
+      "title": "Disney Futbol En Güzel Maceralar Serisi",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002088532001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-futbol-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088532001",
       "source": "scraper",
       "status": "upcoming"
     },

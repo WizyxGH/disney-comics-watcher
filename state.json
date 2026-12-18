@@ -1056,12 +1056,8 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 68,
+      "empty_runs": 69,
       "alerted": true
-    },
-    "SE": {
-      "empty_runs": 1,
-      "alerted": false
     }
   },
   "es:341708": "released",
@@ -1708,5 +1704,7 @@
   "se:tidsam_4445_202606": "released",
   "se:tidsam_0687_202613": "released",
   "se:tidsam_0733_202607": "released",
-  "fr_kiosk:12011_3": "released"
+  "fr_kiosk:12011_3": "released",
+  "egmont-de:200/03436": "released",
+  "egmont-de:200/03393": "released"
 }

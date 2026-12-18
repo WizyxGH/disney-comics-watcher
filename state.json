@@ -1056,8 +1056,12 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 67,
+      "empty_runs": 68,
       "alerted": true
+    },
+    "SE": {
+      "empty_runs": 1,
+      "alerted": false
     }
   },
   "es:341708": "released",
@@ -1696,12 +1700,13 @@
   "fr_kiosk:14068_77": "released",
   "panini-it:347017": "announced",
   "panini-it:353365": "released",
-  "kathi-gr:564627088": "announced",
-  "kathi-gr:564625648": "announced",
+  "kathi-gr:564627088": "released",
+  "kathi-gr:564625648": "released",
   "fantagraphics:10538941022454": "released",
   "fantagraphics:10538941382902": "released",
   "se:tidsam_0720_202651": "released",
   "se:tidsam_4445_202606": "released",
   "se:tidsam_0687_202613": "released",
-  "se:tidsam_0733_202607": "released"
+  "se:tidsam_0733_202607": "released",
+  "fr_kiosk:12011_3": "released"
 }

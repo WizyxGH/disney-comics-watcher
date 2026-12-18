@@ -2,7 +2,7 @@ ATN  29      h3 Almanacco Topolino 29 [issdate:2026-12-01] [price:5.90 EUR] [inx
 ATN  29a    IC ATN  29     1 c                      CV
 
 DBIG225      h3 Disney Big 225 [issdate:2026-12-18] [price:6.90 EUR] [inx:-]
-DBIG225a    IC DBIG225     1 c                      CV
+DBIG225a    IC DBIG225     1 c                  DD  CV [xapp:DD,MM,DA,PK]
 
 DHA  53      h3 The Best of Paperopoli [issdate:2026-12-04] [price:6.50 EUR] [inx:-]
 DHA  53a    IC DHA  53     1 c                      CV

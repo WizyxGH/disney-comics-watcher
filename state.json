@@ -1056,11 +1056,19 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 75,
+      "empty_runs": 76,
       "alerted": true
     },
     "ES": {
-      "empty_runs": 5,
+      "empty_runs": 6,
+      "alerted": true
+    },
+    "HR": {
+      "empty_runs": 1,
+      "alerted": false
+    },
+    "Edda IS": {
+      "empty_runs": 1,
       "alerted": false
     }
   },

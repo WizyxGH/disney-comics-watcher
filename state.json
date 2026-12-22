@@ -1056,11 +1056,19 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 84,
+      "empty_runs": 85,
       "alerted": true
     },
     "ES": {
-      "empty_runs": 2,
+      "empty_runs": 3,
+      "alerted": false
+    },
+    "HR": {
+      "empty_runs": 1,
+      "alerted": false
+    },
+    "Edda IS": {
+      "empty_runs": 1,
       "alerted": false
     }
   },
@@ -1698,7 +1706,7 @@
   "bg:5435": "announced",
   "fi:fi-aa2026-51": "released",
   "fr_kiosk:14068_77": "released",
-  "panini-it:347017": "announced",
+  "panini-it:347017": "released",
   "panini-it:353365": "released",
   "kathi-gr:564627088": "released",
   "kathi-gr:564625648": "released",
@@ -1710,5 +1718,11 @@
   "se:tidsam_0733_202607": "released",
   "fr_kiosk:12011_3": "released",
   "egmont-de:200/03436": "released",
-  "egmont-de:200/03393": "released"
+  "egmont-de:200/03393": "released",
+  "dynamite:62044": "released",
+  "dynamite:62043": "released",
+  "dynamite:62039": "released",
+  "dynamite:62037": "released",
+  "dynamite:62032": "released",
+  "fi:fi-aa2026-52": "released"
 }

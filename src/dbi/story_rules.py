@@ -3,7 +3,7 @@ rules (serial parts, strips per page, codes an equivalent issue prints) and the 
 (reprinted cover, story from its first page)."""
 from collections import Counter
 import re
-import unicodedata
+from inducks_dbi.accents import plain as _plain
 from inducks_dbi.vision.covers import (
     find_cover_code as _find_cover_code,
     find_cover_reprint_entry as _find_cover_reprint_entry,
@@ -61,8 +61,7 @@ _CHAR_PREFIX_CACHE: dict[str, list[tuple[str, str]]] = {}
 
 def _fold_upper(text: str) -> str:
     """Uppercase + accent-folded string for case/diacritic-insensitive prefix matching."""
-    nfd = unicodedata.normalize("NFD", text or "")
-    return "".join(ch for ch in nfd if unicodedata.category(ch) != "Mn").upper()
+    return _plain(text or "").upper()
 
 
 def _load_character_prefixes(language_code: str | None) -> list[tuple[str, str]]:
@@ -232,13 +231,10 @@ def _find_local_cover_reprint(cover: bytes, issue_path: str = "", covers_dir: st
         country = os.path.splitext(os.path.basename(dbi_path))[0].lower()
         try:
             with open(dbi_path, encoding="utf-8", errors="replace") as f:
-                for blk in split_blocks(f.read()):
-                    first = blk.splitlines()[0] if blk.splitlines() else ""
-                    if not first:
+                for blk in split_blocks(f.read().splitlines()):
+                    if not blk.code:
                         continue
-                    dbi_code = first[:13].strip()
-                    if not dbi_code:
-                        continue
+                    dbi_code = blk.code
                     full_issue = f"{country}/{dbi_code}"
                     if issue_path and full_issue.lower() == issue_path.lower():
                         continue

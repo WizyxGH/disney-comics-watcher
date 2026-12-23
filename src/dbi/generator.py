@@ -1,47 +1,11 @@
 import os
 import re
-from inducks_dbi.lines import code_and_pages as _code_and_pages
+from inducks_dbi.lines import format_entry, page_suffix
 
 from src.config import SUPPORTED_COUNTRIES
 from src.db import query_db
 from src.dbi.utils import _format_date_for_dbi, _format_price_for_dbi, sort_dbi_file
-from src.dbi.mappers import (
-    resolve_magazine_metadata, resolve_us_metadata, resolve_de_metadata, 
-    resolve_gr_metadata, resolve_glenat_metadata, resolve_it_metadata, resolve_br_metadata,
-    resolve_eg_metadata, resolve_bg_metadata, resolve_hr_metadata, resolve_ee_metadata, resolve_lv_metadata, resolve_lt_metadata, resolve_pl_metadata, resolve_cz_metadata, resolve_rs_metadata, resolve_si_metadata, resolve_cn_metadata, resolve_dk_metadata, resolve_es_metadata, resolve_fi_metadata, resolve_is_metadata, resolve_no_metadata, resolve_nl_metadata, resolve_uk_metadata, resolve_se_metadata,
-    resolve_mx_metadata, resolve_tr_metadata
-)
-
-_RESOLVERS = {
-    "us":       resolve_us_metadata,
-    "de":       resolve_de_metadata,
-    "gr":       resolve_gr_metadata,
-    "it":       resolve_it_metadata,
-    "br":       resolve_br_metadata,
-    "eg":       resolve_eg_metadata,
-    "bg":       resolve_bg_metadata,
-    "hr":       resolve_hr_metadata,
-    "ee":       resolve_ee_metadata,
-    "lv":       resolve_lv_metadata,
-    "lt":       resolve_lt_metadata,
-    "pl":       resolve_pl_metadata,
-    "cz":       resolve_cz_metadata,
-    "rs":       resolve_rs_metadata,
-    "si":       resolve_si_metadata,
-    "cn":       resolve_cn_metadata,
-    "dk":       resolve_dk_metadata,
-    "es":       resolve_es_metadata,
-    "fi":       resolve_fi_metadata,
-    "is":       resolve_is_metadata,
-    "no":       resolve_no_metadata,
-    "nl":       resolve_nl_metadata,
-    "uk":       resolve_uk_metadata,
-    "se":       resolve_se_metadata,
-    "mx":       resolve_mx_metadata,
-    "tr":       resolve_tr_metadata,
-    "glenat":   resolve_glenat_metadata,
-    # magazine needs overrides -> handled separately
-}
+from src.dbi.mappers import resolve_metadata
 
 def _get_preindexed_metadata(issue_path: str) -> dict | None:
     from src.db import query_db
@@ -183,49 +147,35 @@ def _format_cover_line(info: dict, issue_path: str, dbi_issue_code: str, isslet_
     else:
         storycode = _inedit_cover_code(issue_path, dbi_issue_code) if is_inedit_cover else info["cover_code"]
 
-    storycode_field, pages_field, cover_overflow = _code_and_pages(storycode, "1")
-    brokpg = " "
-    pagel = "c"
+    hero_val = info.get("cover_hero") or next(
+        (c["code"] for c in info.get("characters", []) if c.get("code")), ""
+    )
+    writ_val = "FPt" if dbi_issue_code.startswith("JM ") else ""
+    art_val = "FPt" if dbi_issue_code.startswith("JM ") else ""
 
-    plot_val, writ_val, art_val, ink_val, hero_val = "", "", "", "", ""
-    if info.get("cover_hero"):
-        hero_val = info["cover_hero"]
-    else:
-        for c in info.get("characters", []):
-            if c.get("code"):
-                hero_val = c["code"]
-                break
-
-    if dbi_issue_code.startswith("JM "):
-        writ_val, art_val = "FPt", "FPt"
-
-    credits_field = f"  {plot_val[:4].ljust(4)}{writ_val[:4].ljust(4)}{art_val[:4].ljust(4)}{ink_val[:4].ljust(4)}{hero_val[:2].ljust(2)}  "
-    if len(cover_ec) <= 12:
-        prefix = f"{cover_ec.ljust(12)}{storycode_field}{pages_field}{brokpg}{pagel}{credits_field}"
-    else:
-        prefix = f"->          {storycode_field}{pages_field}{brokpg}{pagel}{credits_field}"
-
-    cover_title = info.get("cover_title") or ("CV" if cover_ec.endswith("a") else "")
-    suffixes = []
-    if cover_title:
-        suffixes.append(cover_title)
+    tags: dict[str, str] = {}
     if reprint_of:
-        suffixes.append(f"[re:{reprint_of}]")
-    suffixes += cover_overflow
-    if len(cover_ec) > 12:
-        suffixes.append(f"[entrycode:{cover_ec}]")
-
-    # Only emit [xapp:...] on unpublished (inédit) covers
-    characters = info.get("characters", [])
-    if is_inedit_cover and characters:
-        xapp_codes = [c["code"] for c in characters if c.get("code")]
+        tags["re"] = reprint_of
+    if is_inedit_cover:
+        xapp_codes = [c["code"] for c in info.get("characters", []) if c.get("code")]
         if xapp_codes:
-            suffixes.append(f"[xapp:{','.join(xapp_codes)}]")
-
+            tags["xapp"] = ",".join(xapp_codes)
     if isslet_val:
-        suffixes.append(f"[isslet:{isslet_val}]")
+        tags["isslet"] = isslet_val
 
-    return f"{prefix}{' '.join(suffixes)}".rstrip() + "\n"
+    entry: dict = {
+        "entrycode": cover_ec,
+        "storycode": storycode,
+        "pages": "1",
+        "pagel": "c",
+        "writ": writ_val,
+        "art": art_val,
+        "hero": hero_val[:2],
+        "title": info.get("cover_title") or ("CV" if cover_ec.endswith("a") else ""),
+    }
+    if tags:
+        entry["tags"] = tags
+    return format_entry(entry) + "\n"
 
 
 def _format_story_lines(stories: list[dict], dbi_issue_code: str, pages_val, positions_known: bool) -> list[str]:
@@ -246,120 +196,109 @@ def _format_story_lines(stories: list[dict], dbi_issue_code: str, pages_val, pos
 
         page_len_str = str(story.get("pages", "")).strip()
         if positions_known and (page_len_str.isdigit() or start_p is not None):
-            pad = 3 if (total_pages >= 100 or current_page >= 100) else 2
-            story_ec = f"{dbi_issue_code}p{str(current_page).zfill(pad)}"
+            story_ec = f"{dbi_issue_code}{page_suffix(current_page, max(total_pages, current_page))}"
             if page_len_str.isdigit():
                 current_page += int(page_len_str)
         else:
             story_ec = f"{dbi_issue_code}{chr(97 + i)}"
 
-        story_code = (story.get("story_code", "") or story.get("code", "")).strip() or "?"
-        pages_str = str(story.get("pages", "")).strip()
-        code_field, pages_field, overflow = _code_and_pages(story_code, pages_str)
-        pagel = str(story.get("pagel") or " ")[:1]
-
-        c_hero = ""
-        for c in story.get("characters") or []:
-            if c.get("code"):
-                c_hero = c["code"]
-                break
-        c_hero = (story.get("hero") or c_hero)[:2].ljust(2)
-        st_credits = (
-            f"  {str(story.get('plot', ''))[:4].ljust(4)}"
-            f"{str(story.get('writ', ''))[:4].ljust(4)}"
-            f"{str(story.get('art', ''))[:4].ljust(4)}"
-            f"{str(story.get('ink', ''))[:4].ljust(4)}"
-            f"{c_hero}  "
-        )
-        if len(story_ec) <= 12:
-            st_prefix = f"{story_ec.ljust(12)}{code_field}{pages_field} {pagel}{st_credits}"
-        else:
-            st_prefix = f"->          {code_field}{pages_field} {pagel}{st_credits}"
-
-        st_title = _sanitize_bolderbast(story.get("title", "").strip())
-        st_suffixes = list(overflow)
+        c_hero = next((c["code"] for c in (story.get("characters") or []) if c.get("code")), "")
+        tags: dict[str, str] = {}
         if story.get("part"):
-            st_suffixes.append(f"[part:{story['part']}]")
-        if len(story_ec) > 12:
-            st_suffixes.append(f"[entrycode:{story_ec}]")
+            tags["part"] = str(story["part"])
         if story.get("characters"):
             c_codes = [c["code"] for c in story["characters"] if c.get("code")]
             if c_codes:
-                st_suffixes.append(f"[xapp:{','.join(c_codes)}]")
+                tags["xapp"] = ",".join(c_codes)
 
-        lines.append(f"{st_prefix}{st_title} {' '.join(st_suffixes)}".rstrip() + "\n")
+        entry: dict = {
+            "entrycode": story_ec,
+            "storycode": (story.get("story_code", "") or story.get("code", "")).strip() or "?",
+            "pages": page_len_str,
+            "pagel": str(story.get("pagel") or "")[:1],
+            "plot": str(story.get("plot", ""))[:4],
+            "writ": str(story.get("writ", ""))[:4],
+            "art": str(story.get("art", ""))[:4],
+            "ink": str(story.get("ink", ""))[:4],
+            "hero": (story.get("hero") or c_hero)[:2],
+            "title": _sanitize_bolderbast(story.get("title", "").strip()),
+        }
+        if tags:
+            entry["tags"] = tags
+        lines.append(format_entry(entry) + "\n")
     return lines
+
+
+def _apply_preindexed_metadata(preindexed: dict | None, data: dict, info: dict, override_title: bool = False) -> None:
+    """Merges pre-indexed Inducks metadata into `data` and `info`."""
+    if not preindexed:
+        return
+    if preindexed.get("title"):
+        if override_title or not data.get("name") or data["name"].rstrip("!") == preindexed["title"].rstrip("!"):
+            data["name"] = preindexed["title"]
+    if preindexed.get("price"):
+        data["price"] = preindexed["price"]
+    if preindexed.get("pages") and preindexed["pages"] not in ("", "0"):
+        data["pages"] = preindexed["pages"]
+        info["pages_estimated"] = False
+    if preindexed.get("size") and not data.get("size"):
+        data["size"] = preindexed["size"]
+    if preindexed.get("isstrans"):
+        data["isstrans"] = preindexed["isstrans"]
+    if preindexed.get("oldestdate") and not data.get("date"):
+        data["date"] = preindexed["oldestdate"]
+    if preindexed.get("cover_code") and (not info.get("cover_code") or info.get("cover_code") == "?"):
+        info["cover_code"] = preindexed["cover_code"]
+    if preindexed.get("cover_hero") and not info.get("cover_hero"):
+        info["cover_hero"] = preindexed["cover_hero"]
+    if preindexed.get("cover_title") and not info.get("cover_title"):
+        info["cover_title"] = preindexed["cover_title"]
+
+
+def _detect_cover_chars_once(info: dict, cached: list[str] | None) -> list[str] | None:
+    """Runs vision character detection on info['cover_url'] at most once per issue."""
+    if cached is not None or info.get("characters") or info.get("_skip_vision") or not info.get("cover_url"):
+        return cached
+    try:
+        from inducks_dbi.vision import detect_cover_characters
+        from src.utils import fetch_image_bytes
+        fetched = fetch_image_bytes(info["cover_url"], timeout=10)
+        if fetched and fetched[0]:
+            return detect_cover_characters(fetched[0]) or []
+    except Exception as e:
+        print(f"  [warn] Cover vision xapp failed: {e}")
+    return cached
 
 
 def generate_dbi_skeleton(info: dict, publication_type: str, overrides: dict | None = None) -> str | None:
     overrides = overrides or {}
     try:
-        if publication_type == "magazine":
-            data = resolve_magazine_metadata(info, overrides)
-        else:
-            resolver = _RESOLVERS.get(publication_type, resolve_glenat_metadata)
-            data = resolver(info)
-
+        data = resolve_metadata(info, publication_type, overrides)
         issue_path = data["issue_path"]
 
         preindexed = _get_preindexed_metadata(issue_path)
-        if preindexed:
-            if preindexed.get("title"):
-                if not data.get("name") or data["name"].rstrip("!") == preindexed["title"].rstrip("!"):
-                    data["name"] = preindexed["title"]
-            if preindexed.get("price"):
-                data["price"] = preindexed["price"]
-            if preindexed.get("pages") and preindexed["pages"] not in ("", "0"):
-                data["pages"] = preindexed["pages"]
-                info["pages_estimated"] = False
-            if preindexed.get("size") and not data.get("size"):
-                data["size"] = preindexed["size"]
-            if preindexed.get("isstrans"):
-                data["isstrans"] = preindexed["isstrans"]
-            if preindexed.get("oldestdate") and not data.get("date"):
-                data["date"] = preindexed["oldestdate"]
-            if preindexed.get("cover_code") and (not info.get("cover_code") or info.get("cover_code") == "?"):
-                info["cover_code"] = preindexed["cover_code"]
-            if preindexed.get("cover_hero") and not info.get("cover_hero"):
-                info["cover_hero"] = preindexed["cover_hero"]
-            if preindexed.get("cover_title") and not info.get("cover_title"):
-                info["cover_title"] = preindexed["cover_title"]
-        
-        if publication_type == "de":
-            try:
-                from src.ltb_enricher import enrich_ltb_metadata
-                info["issue_path"] = issue_path
-                info = enrich_ltb_metadata(info)
-                if info.get("name"):
-                    data["name"] = info["name"]
-                if info.get("date"):
-                    data["date"] = info["date"]
-                if info.get("pages"):
-                    data["pages"] = info["pages"]
-                if info.get("price"):
-                    data["price"] = info["price"]
-                if info.get("stories"):
-                    from src.dbi.story_rules import apply_story_rules
-                    info["stories"] = apply_story_rules(info["stories"])
-            except Exception as e:
-                print(f"  [warn] Failed to enrich LTB: {e}")
+        _apply_preindexed_metadata(preindexed, data, info, override_title=False)
 
-        if publication_type == "gr":
+        if publication_type in ("de", "gr"):
             try:
-                from src.gr_enricher import enrich_gr_metadata
                 info["issue_path"] = issue_path
-                info = enrich_gr_metadata(info)
-                if info.get("date"):
-                    data["date"] = info["date"]
-                if info.get("pages"):
-                    data["pages"] = info["pages"]
-                if info.get("price"):
-                    data["price"] = info["price"]
+                if publication_type == "de":
+                    from src.ltb_enricher import enrich_ltb_metadata
+                    info = enrich_ltb_metadata(info)
+                    if info.get("name"):
+                        data["name"] = info["name"]
+                else:
+                    from src.gr_enricher import enrich_gr_metadata
+                    info = enrich_gr_metadata(info)
+                for key in ("date", "pages", "price"):
+                    if info.get(key):
+                        data[key] = info[key]
                 if info.get("stories"):
                     from src.dbi.story_rules import apply_story_rules
                     info["stories"] = apply_story_rules(info["stories"])
             except Exception as e:
-                print(f"  [warn] Failed to enrich Greek comic: {e}")
+                label = "LTB" if publication_type == "de" else "Greek comic"
+                print(f"  [warn] Failed to enrich {label}: {e}")
 
         if info.get("stories"):
             # Global story resolution across all countries: original-title match and first-page dHash.
@@ -374,15 +313,7 @@ def generate_dbi_skeleton(info: dict, publication_type: str, overrides: dict | N
         if not info.get("cover_code") and info.get("cover_url"):
             # Detect cover characters once when vision is enabled so cover lookup can use them
             # to disambiguate candidates, and reuse them for xapp if the cover remains inédit.
-            if not info.get("characters") and not info.get("_skip_vision"):
-                try:
-                    from inducks_dbi.vision import detect_cover_characters
-                    from src.utils import fetch_image_bytes
-                    fetched = fetch_image_bytes(info["cover_url"], timeout=10)
-                    if fetched and fetched[0]:
-                        detected_cover_chars = detect_cover_characters(fetched[0]) or []
-                except Exception as e:
-                    print(f"  [warn] Cover vision xapp failed: {e}")
+            detected_cover_chars = _detect_cover_chars_once(info, detected_cover_chars)
             # Check shared-story covers (dHash + character filter) and global cover embedding index.
             from src.dbi.story_rules import find_cover_code, find_cover_reprint_entry
             info["cover_code"] = find_cover_code(
@@ -394,39 +325,12 @@ def generate_dbi_skeleton(info: dict, publication_type: str, overrides: dict | N
                     info["cover_reprint_of"] = re_entry
 
         # If the cover is still unpublished (inédit), attach xapp characters detected via vision
-        if (not info.get("cover_code") or info.get("cover_code") == "?") and not info.get("characters") and info.get("cover_url") and not info.get("_skip_vision"):
-            if detected_cover_chars is None:
-                try:
-                    from inducks_dbi.vision import detect_cover_characters
-                    from src.utils import fetch_image_bytes
-                    fetched = fetch_image_bytes(info["cover_url"], timeout=10)
-                    if fetched and fetched[0]:
-                        detected_cover_chars = detect_cover_characters(fetched[0])
-                except Exception as e:
-                    print(f"  [warn] Cover vision xapp failed: {e}")
-            if detected_cover_chars:
+        if not info.get("cover_code") or info.get("cover_code") == "?":
+            detected_cover_chars = _detect_cover_chars_once(info, detected_cover_chars)
+            if detected_cover_chars and not info.get("characters"):
                 info["characters"] = [{"code": c} for c in detected_cover_chars]
-                
-        if preindexed:
-            if preindexed.get("title"):
-                data["name"] = preindexed["title"]
-            if preindexed.get("price"):
-                data["price"] = preindexed["price"]
-            if preindexed.get("pages") and preindexed["pages"] not in ("", "0"):
-                data["pages"] = preindexed["pages"]
-                info["pages_estimated"] = False
-            if preindexed.get("size") and not data.get("size"):
-                data["size"] = preindexed["size"]
-            if preindexed.get("isstrans"):
-                data["isstrans"] = preindexed["isstrans"]
-            if preindexed.get("oldestdate") and not data.get("date"):
-                data["date"] = preindexed["oldestdate"]
-            if preindexed.get("cover_code") and (not info.get("cover_code") or info.get("cover_code") == "?"):
-                info["cover_code"] = preindexed["cover_code"]
-            if preindexed.get("cover_hero") and not info.get("cover_hero"):
-                info["cover_hero"] = preindexed["cover_hero"]
-            if preindexed.get("cover_title") and not info.get("cover_title"):
-                info["cover_title"] = preindexed["cover_title"]
+
+        _apply_preindexed_metadata(preindexed, data, info, override_title=True)
 
         name = _sanitize_bolderbast(data["name"])
         prix_raw = data["price"]

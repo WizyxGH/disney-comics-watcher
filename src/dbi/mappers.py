@@ -1,5 +1,6 @@
 import re
-import unicodedata
+from inducks_dbi.accents import plain as _plain
+from src.config import SUPPORTED_COUNTRIES
 from src.dbi.isv_search import search_publication_code, _find_issue_by_title, issue_code
 
 def _build_metadata(issue_path: str | None, name: str, info: dict, ean: str | None = None) -> dict:
@@ -111,10 +112,7 @@ def build_inducks_path(inducks, numero: str) -> str | None:
 def _build_glenat_inducks_path(title: str, ean: str | None = None, collection_label: str | None = None, serie_label: str | None = None, tome_num: int | None = None) -> str:
     title_lower = title.lower() if title else ""
     def clean_str(s):
-        if not s: return ""
-        s = s.replace("’", "'").replace("‘", "'").lower()
-        s = unicodedata.normalize('NFKD', s)
-        return "".join(c for c in s if not unicodedata.combining(c))
+        return _plain((s or "").replace("’", "'").replace("‘", "'"))
 
     title_clean = clean_str(title)
     coll_clean = clean_str(collection_label)
@@ -157,32 +155,10 @@ def _build_glenat_inducks_path(title: str, ean: str | None = None, collection_la
 
     return "fr/UNK"
 
-# Mappeurs par pays (délégués directement au moteur universel pour éliminer toute duplication)
-resolve_us_metadata = lambda info: resolve_comic_metadata(info, "us")
-resolve_de_metadata = lambda info: resolve_comic_metadata(info, "de")
-resolve_gr_metadata = lambda info: resolve_comic_metadata(info, "gr")
-resolve_it_metadata = lambda info: resolve_comic_metadata(info, "it")
-resolve_br_metadata = lambda info: resolve_comic_metadata(info, "br")
-resolve_eg_metadata = lambda info: resolve_comic_metadata(info, "eg")
-resolve_bg_metadata = lambda info: resolve_comic_metadata(info, "bg")
-resolve_hr_metadata = lambda info: resolve_comic_metadata(info, "hr")
-resolve_ee_metadata = lambda info: resolve_comic_metadata(info, "ee")
-resolve_lv_metadata = lambda info: resolve_comic_metadata(info, "lv")
-resolve_lt_metadata = lambda info: resolve_comic_metadata(info, "lt")
-resolve_pl_metadata = lambda info: resolve_comic_metadata(info, "pl")
-resolve_cz_metadata = lambda info: resolve_comic_metadata(info, "cz")
-resolve_rs_metadata = lambda info: resolve_comic_metadata(info, "rs")
-resolve_si_metadata = lambda info: resolve_comic_metadata(info, "si")
-resolve_cn_metadata = lambda info: resolve_comic_metadata(info, "cn")
-resolve_dk_metadata = lambda info: resolve_comic_metadata(info, "dk")
-resolve_es_metadata = lambda info: resolve_comic_metadata(info, "es")
-resolve_fi_metadata = lambda info: resolve_comic_metadata(info, "fi")
-resolve_is_metadata = lambda info: resolve_comic_metadata(info, "is")
-resolve_no_metadata = lambda info: resolve_comic_metadata(info, "no")
-resolve_nl_metadata = lambda info: resolve_comic_metadata(info, "nl")
-resolve_uk_metadata = lambda info: resolve_comic_metadata(info, "uk")
-resolve_se_metadata = lambda info: resolve_comic_metadata(info, "se")
-resolve_mx_metadata = lambda info: resolve_comic_metadata(info, "mx")
-resolve_tr_metadata = lambda info: resolve_comic_metadata(info, "tr")
-
-_resolve_generic_metadata = resolve_comic_metadata
+def resolve_metadata(info: dict, publication_type: str, overrides: dict | None = None) -> dict:
+    """Dispatches metadata resolution to the magazine, Glénat, or country comic mapper."""
+    if publication_type in ("magazine", "fr_kiosk"):
+        return resolve_magazine_metadata(info, overrides or {})
+    if publication_type in SUPPORTED_COUNTRIES:
+        return resolve_comic_metadata(info, publication_type)
+    return resolve_glenat_metadata(info)

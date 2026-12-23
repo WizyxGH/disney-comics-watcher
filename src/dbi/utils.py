@@ -1,6 +1,7 @@
 import os
 import re
 from datetime import datetime
+from inducks_dbi.lines import natural_key, split_blocks
 from src.utils import is_fully_indexed_in_inducks
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -54,18 +55,13 @@ def _format_date_for_dbi(date_str: str | None) -> str | None:
 
 # ─────────────────────────────────────────────────────────────────────────────
 
-# An issue block starts on its h3 line. Inducks codes hold spaces ("PM  557",
-# "TL 3700"): the code is any run of words before " h3 ", not a single word,
-# or the whole file is read as one block and duplicates are never merged.
-_BLOCK_START = re.compile(r'(?=\n?(?:^(?:->|[A-Za-z0-9\-_/]+(?: +[A-Za-z0-9\-_/]+)*)\s+h3\s|^\^\^ Source:))', re.MULTILINE)
-
-
 def split_dbi_blocks(content: str) -> list[str]:
     """The issue blocks of a DBI file, without header comments nor legacy '^^ Source:' lines."""
-    content = re.sub(r'^\^\^\s*Pre-index.*?\n', '', content, flags=re.MULTILINE)
     blocks = []
-    for b in _BLOCK_START.split(content):
-        lines = [line.rstrip() for line in b.strip().split('\n') if not line.startswith('^^ Source:')]
+    for blk in split_blocks(content.splitlines(), strip_trailing_blanks=True):
+        if not blk.code:
+            continue
+        lines = [line.rstrip() for line in blk.lines if not line.startswith('^^ Source:') and not line.startswith('^^ Pre-index')]
         block = '\n'.join(lines).strip()
         if block and ' h3 ' in block:
             blocks.append(block)
@@ -109,13 +105,8 @@ def sort_dbi_file(dbi_path: str):
 
         cleaned_blocks = split_dbi_blocks(content)
 
-        def natural_sort_key(s: str):
-            s_clean = re.sub(r'\s+', ' ', s).strip()
-            return [int(text) if text.isdigit() else text.lower() for text in re.split(r'(\d+)', s_clean)]
-
         def block_sort_key(block: str):
-            code = parse_issue_code_from_block(block)
-            return natural_sort_key(code)
+            return natural_key(parse_issue_code_from_block(block))
 
         country_prefix = os.path.basename(dbi_path).split('.')[0] + "/"
         unique_blocks = {}

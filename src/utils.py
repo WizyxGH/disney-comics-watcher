@@ -100,29 +100,33 @@ def truncate_summary(text: str, max_len: int = 400) -> str:
         truncated = truncated[:last_space]
     return truncated.strip() + "…"
 
-@lru_cache(maxsize=2048)
-def is_fully_indexed_in_inducks(issue_code: str) -> bool:
-    """Check if an issue is fully indexed in Inducks."""
+def _query_inducks_issue(issue_code: str, select_col: str = "fullyindexed") -> list | None:
+    """Queries inducks_issue by normalized issuecode, falling back to the first part of double issues."""
     if not issue_code:
-        return False
-
+        return None
     try:
         from src.db import query_db
         clean_code = issue_code.replace(" ", "").lower()
-        res = query_db("SELECT fullyindexed FROM inducks_issue WHERE LOWER(REPLACE(issuecode, ' ', '')) IN (?, ?, ?) ORDER BY fullyindexed DESC", (clean_code, f"{clean_code}a", f"{clean_code}1"))
-        if res and len(res) > 0:
-            return res[0][0] == 'Y'
-            
-        # Fallback for double issues (e.g. fr/JM 3864-65 -> check fr/JM 3864)
+        order = " ORDER BY fullyindexed DESC" if select_col == "fullyindexed" else " LIMIT 1"
+        sql = f"SELECT {select_col} FROM inducks_issue WHERE LOWER(REPLACE(issuecode, ' ', '')) IN (?, ?, ?){order}"
+        res = query_db(sql, (clean_code, f"{clean_code}a", f"{clean_code}1"))
+        if res:
+            return res
         if '-' in clean_code:
             first_part = clean_code.split('-')[0]
-            res = query_db("SELECT fullyindexed FROM inducks_issue WHERE LOWER(REPLACE(issuecode, ' ', '')) IN (?, ?, ?) ORDER BY fullyindexed DESC", (first_part, f"{first_part}a", f"{first_part}1"))
-            if res and len(res) > 0:
-                return res[0][0] == 'Y'
+            res = query_db(sql, (first_part, f"{first_part}a", f"{first_part}1"))
+            if res:
+                return res
     except Exception as e:
-        print(f"  [warn] Failed to query fully indexed status from DB for {issue_code}: {e}")
-        
-    return False
+        print(f"  [warn] Failed to query DB for {issue_code}: {e}")
+    return None
+
+
+@lru_cache(maxsize=2048)
+def is_fully_indexed_in_inducks(issue_code: str) -> bool:
+    """Check if an issue is fully indexed in Inducks."""
+    res = _query_inducks_issue(issue_code, "fullyindexed")
+    return bool(res and res[0][0] == 'Y')
 
 def cover_filename(issue_code: str, country: str) -> str:
     """Name of an issue's cover in covers/, without extension: 'it_pm_0557a_001'.
@@ -132,6 +136,8 @@ def cover_filename(issue_code: str, country: str) -> str:
         prefix, rest = issue_code.split("/", 1)
         if prefix.strip().lower() == country.strip().lower():
             issue_code = rest
+    if issue_code.lower().startswith(f"{country.strip().lower()}_"):
+        issue_code = issue_code[len(country.strip()) + 1:]
     m = re.match(r'^([a-zA-Z]+)(?:[\s_]+(.*)|(\d+[A-Za-z]?))$', issue_code)
     if m:
         pub_code = m.group(1).lower()
@@ -145,25 +151,7 @@ def cover_filename(issue_code: str, country: str) -> str:
 @lru_cache(maxsize=2048)
 def does_issue_exist_in_inducks(issue_code: str) -> bool:
     """Check if an issue exists in Inducks."""
-    if not issue_code:
-        return False
-
-    try:
-        from src.db import query_db
-        clean_code = issue_code.replace(" ", "").lower()
-        res = query_db("SELECT 1 FROM inducks_issue WHERE LOWER(REPLACE(issuecode, ' ', '')) IN (?, ?, ?) LIMIT 1", (clean_code, f"{clean_code}a", f"{clean_code}1"))
-        if res and len(res) > 0:
-            return True
-            
-        if '-' in clean_code:
-            first_part = clean_code.split('-')[0]
-            res = query_db("SELECT 1 FROM inducks_issue WHERE LOWER(REPLACE(issuecode, ' ', '')) IN (?, ?, ?) LIMIT 1", (first_part, f"{first_part}a", f"{first_part}1"))
-            if res and len(res) > 0:
-                return True
-    except Exception as e:
-        print(f"  [warn] Failed to query issue existence from DB for {issue_code}: {e}")
-        
-    return False
+    return bool(_query_inducks_issue(issue_code, "1"))
 
 
 @lru_cache(maxsize=256)

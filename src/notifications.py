@@ -7,7 +7,7 @@ from urllib.parse import quote_plus
 
 from src.config import (
     TELEGRAM_CHAT_ID, TELEGRAM_THREADS,
-    NOTIFY_BACKENDS, OVERRIDES, SITE_BASE, SUPPORTED_COUNTRIES,
+    NOTIFY_BACKENDS, OVERRIDES, SITE_BASE,
 )
 from src.discord import send_discord, role_mention, build_link_line, html_to_markdown
 from src.telegram import download_cover, send_telegram, send_admin
@@ -19,7 +19,7 @@ from src.utils import (
     is_fully_indexed_in_inducks, cover_filename,
 )
 from src.dbi.generator import generate_dbi_skeleton
-from src.dbi.mappers import resolve_magazine_metadata, resolve_glenat_metadata, resolve_comic_metadata
+from src.dbi.mappers import resolve_metadata
 from src.gemini_analyzer import analyze_cover_with_gemini
 
 
@@ -62,16 +62,7 @@ def fetch_disneymagazines_cover(slug: str) -> str | None:
 
 def get_issue_path_from_info(info: dict, pub_type: str) -> str:
     try:
-        if pub_type in ("magazine", "fr_kiosk"):
-            data = resolve_magazine_metadata(info, OVERRIDES)
-        elif pub_type == "glenat":
-            data = resolve_glenat_metadata(info)
-        elif pub_type in SUPPORTED_COUNTRIES:
-            data = resolve_comic_metadata(info, pub_type)
-        else:
-            data = resolve_glenat_metadata(info)
-
-        return data.get("issue_path") or ""
+        return resolve_metadata(info, pub_type, OVERRIDES).get("issue_path") or ""
     except Exception:
         return "unknown"
 

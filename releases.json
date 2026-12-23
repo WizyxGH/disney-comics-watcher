@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:08:40.654819+01:00",
+  "generated_at": "2026-12-23T17:11:50.569468+01:00",
   "total_count": 440,
   "countries": [
     {
@@ -18,7 +18,7 @@
       "code": "it",
       "name": "Italy",
       "flag": "🇮🇹",
-      "count": 64
+      "count": 65
     },
     {
       "code": "de",
@@ -87,12 +87,6 @@
       "count": 2
     },
     {
-      "code": "rs",
-      "name": "Serbia",
-      "flag": "🇷🇸",
-      "count": 2
-    },
-    {
       "code": "br",
       "name": "Brazil",
       "flag": "🇧🇷",
@@ -108,6 +102,12 @@
       "code": "dk",
       "name": "Denmark",
       "flag": "🇩🇰",
+      "count": 1
+    },
+    {
+      "code": "rs",
+      "name": "Serbia",
+      "flag": "🇷🇸",
       "count": 1
     }
   ],
@@ -238,6 +238,24 @@
       "status": "upcoming"
     },
     {
+      "id": "fr_14067_3888-3889",
+      "issue_code": null,
+      "title": "Journal de Mickey - N°3888-3889",
+      "country": "fr",
+      "country_name": "France",
+      "country_flag": "🇫🇷",
+      "publisher": "Kiosque Presse",
+      "date": "2026-12-23",
+      "formatted_date": "Wednesday, December 23, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "14067_3888-3889",
+      "cover_url": "https://cdn.direct-editeurs.fr/parutions/78/78d7ca9a21ce546b7e6623418e665abb.jpg",
+      "url": "https://direct-editeurs.fr/magazine/14067_le-journal-de-mickey_3888-3889",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
       "id": "fr_15528_496",
       "issue_code": null,
       "title": "MICKEY JUNIOR - N°496",
@@ -252,24 +270,6 @@
       "ean": "15528_496",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/eb/eb21ae0fe84311dcb9375c8acf80df32.jpg",
       "url": "https://direct-editeurs.fr/magazine/15528_mickey-junior_496",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
-      "id": "fr_14067_3888-3889",
-      "issue_code": null,
-      "title": "Journal de Mickey - N°3888-3889",
-      "country": "fr",
-      "country_name": "France",
-      "country_flag": "🇫🇷",
-      "publisher": "Kiosque Presse",
-      "date": "2026-12-23",
-      "formatted_date": "Wednesday, December 23, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "14067_3888-3889",
-      "cover_url": "https://cdn.direct-editeurs.fr/parutions/78/78d7ca9a21ce546b7e6623418e665abb.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14067_le-journal-de-mickey_3888",
       "source": "scraper",
       "status": "released"
     },
@@ -607,7 +607,7 @@
       "pages": null,
       "ean": "14068_77",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/6f/6fff76d1880dde1c5a56ed097da24731.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=683A454EAB4A0140266B1B65296F7267",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=7873075D3A4704DF4B17FCB383D85C48",
       "source": "scraper",
       "status": "released"
     },
@@ -1178,7 +1178,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=683A454EAB4A0140266B1B65296F7267",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=7873075D3A4704DF4B17FCB383D85C48",
       "source": "scraper",
       "status": "released"
     },
@@ -1535,7 +1535,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=683A454EAB4A0140266B1B65296F7267",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=7873075D3A4704DF4B17FCB383D85C48",
       "source": "scraper",
       "status": "released"
     },
@@ -1553,7 +1553,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=683A454EAB4A0140266B1B65296F7267",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=7873075D3A4704DF4B17FCB383D85C48",
       "source": "scraper",
       "status": "released"
     },
@@ -1923,7 +1923,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=683A454EAB4A0140266B1B65296F7267",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=7873075D3A4704DF4B17FCB383D85C48",
       "source": "scraper",
       "status": "released"
     },
@@ -4639,24 +4639,6 @@
       "status": "released"
     },
     {
-      "id": "it_9788852240478",
-      "issue_code": "it/WIT",
-      "title": "W.I.T.C.H. volume 4 - Da Il sigillo di Nerissa a Il soffio dell'odio",
-      "country": "it",
-      "country_name": "Italy",
-      "country_flag": "🇮🇹",
-      "publisher": "Giunti Editore",
-      "date": "2022-10-19",
-      "formatted_date": "Wednesday, October 19, 2022",
-      "price": "13.90 €",
-      "pages": null,
-      "ean": "9788852240478",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/edb541a5dc5c494bbb755f603b28cf1d.jpg?v=1797388108",
-      "url": "https://www.giunti.it/products/w-i-t-c-h-volume-4-da-il-sigillo-di-nerissa-a-il-soffio-dellodio-disney-walt-9788852240478",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_9782344051108",
       "issue_code": null,
       "title": "Terror Island",
@@ -4671,6 +4653,24 @@
       "ean": "9782344051108",
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2022/9782344051108-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/terror-island-9782344051108",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "it_9788852240478",
+      "issue_code": "it/WIT",
+      "title": "W.I.T.C.H. volume 4 - Da Il sigillo di Nerissa a Il soffio dell'odio",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Giunti Editore",
+      "date": "2022-10-19",
+      "formatted_date": "Wednesday, October 19, 2022",
+      "price": "13.90 €",
+      "pages": null,
+      "ean": "9788852240478",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/edb541a5dc5c494bbb755f603b28cf1d.jpg?v=1797388108",
+      "url": "https://www.giunti.it/products/w-i-t-c-h-volume-4-da-il-sigillo-di-nerissa-a-il-soffio-dellodio-disney-walt-9788852240478",
       "source": "scraper",
       "status": "released"
     },
@@ -4797,6 +4797,24 @@
       "ean": "9788852240324",
       "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/8cea3840f0ec4d2d85e63c0e656c1064.jpg?v=1797388001",
       "url": "https://www.giunti.it/products/u-f-o-le-piu-belle-storie-disney-pocket-disney-walt-9788852240324",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "it_9788852240317",
+      "issue_code": "it/PBS",
+      "title": "Spy stories Le più belle storie Disney Pocket",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Giunti Editore",
+      "date": "2022-06-29",
+      "formatted_date": "Wednesday, June 29, 2022",
+      "price": "9.90 €",
+      "pages": null,
+      "ean": "9788852240317",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/f1dcd3404a6747c88d1858a99bcab800_44ebd073-282c-4391-a7fb-1600bd7f53e0.jpg?v=1797388042",
+      "url": "https://www.giunti.it/products/spy-stories-le-piu-belle-storie-disney-pocket-disney-walt-9788852240317",
       "source": "scraper",
       "status": "released"
     },
@@ -4945,24 +4963,6 @@
       "status": "released"
     },
     {
-      "id": "it_9788852243578",
-      "issue_code": "it/GIU",
-      "title": "Moby Dick Disney::Il racconto illustrato e a fumetti ispirato al romanzo di Herman Melville",
-      "country": "it",
-      "country_name": "Italy",
-      "country_flag": "🇮🇹",
-      "publisher": "Giunti Editore",
-      "date": "2021-09-29",
-      "formatted_date": "Wednesday, September 29, 2021",
-      "price": "14.90 €",
-      "pages": null,
-      "ean": "9788852243578",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/7ba4d73548354d93bcbd49805c12fc1c.jpg?v=1797387963",
-      "url": "https://www.giunti.it/products/moby-dick-disney-disney-walt-9788852243578",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_9782344048870",
       "issue_code": null,
       "title": "Mickey et la cité engloutie",
@@ -4977,6 +4977,24 @@
       "ean": "9782344048870",
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2021/9782344048870-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/mickey-et-la-cite-engloutie-9782344048870",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "it_9788852243578",
+      "issue_code": "it/GIU",
+      "title": "Moby Dick Disney::Il racconto illustrato e a fumetti ispirato al romanzo di Herman Melville",
+      "country": "it",
+      "country_name": "Italy",
+      "country_flag": "🇮🇹",
+      "publisher": "Giunti Editore",
+      "date": "2021-09-29",
+      "formatted_date": "Wednesday, September 29, 2021",
+      "price": "14.90 €",
+      "pages": null,
+      "ean": "9788852243578",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/7ba4d73548354d93bcbd49805c12fc1c.jpg?v=1797387963",
+      "url": "https://www.giunti.it/products/moby-dick-disney-disney-walt-9788852243578",
       "source": "scraper",
       "status": "released"
     },
@@ -7389,24 +7407,6 @@
       "ean": "0011364743",
       "cover_url": "https://www.trafika.online/images/product/medium/20261208_155641-s3yB.webp",
       "url": "https://www.trafika.online/proizvod/70212/miki-maus-12-26",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "rs_0011364603",
-      "issue_code": "rs/DPP  24",
-      "title": "Paja Patak- džepni 24",
-      "country": "rs",
-      "country_name": "Serbia",
-      "country_flag": "🇷🇸",
-      "publisher": "Egmont Srbija",
-      "date": null,
-      "formatted_date": null,
-      "price": "630,00 din. /kom",
-      "pages": null,
-      "ean": "0011364603",
-      "cover_url": "https://www.trafika.online/images/product/medium/20261102_163442-kMyb.webp",
-      "url": "https://www.trafika.online/proizvod/70086/paja-patak-dzepni-24",
       "source": "scraper",
       "status": "upcoming"
     },

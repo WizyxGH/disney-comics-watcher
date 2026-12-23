@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T02:58:11.506620+01:00",
+  "generated_at": "2026-12-23T09:08:40.654819+01:00",
   "total_count": 440,
   "countries": [
     {
       "code": "fr",
       "name": "France",
       "flag": "🇫🇷",
-      "count": 155
+      "count": 156
     },
     {
       "code": "us",
@@ -24,7 +24,7 @@
       "code": "de",
       "name": "Germany",
       "flag": "🇩🇪",
-      "count": 37
+      "count": 36
     },
     {
       "code": "tr",
@@ -238,6 +238,42 @@
       "status": "upcoming"
     },
     {
+      "id": "fr_15528_496",
+      "issue_code": null,
+      "title": "MICKEY JUNIOR - N°496",
+      "country": "fr",
+      "country_name": "France",
+      "country_flag": "🇫🇷",
+      "publisher": "Kiosque Presse",
+      "date": "2026-12-23",
+      "formatted_date": "Wednesday, December 23, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "15528_496",
+      "cover_url": "https://cdn.direct-editeurs.fr/parutions/eb/eb21ae0fe84311dcb9375c8acf80df32.jpg",
+      "url": "https://direct-editeurs.fr/magazine/15528_mickey-junior_496",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "fr_14067_3888-3889",
+      "issue_code": null,
+      "title": "Journal de Mickey - N°3888-3889",
+      "country": "fr",
+      "country_name": "France",
+      "country_flag": "🇫🇷",
+      "publisher": "Kiosque Presse",
+      "date": "2026-12-23",
+      "formatted_date": "Wednesday, December 23, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "14067_3888-3889",
+      "cover_url": "https://cdn.direct-editeurs.fr/parutions/78/78d7ca9a21ce546b7e6623418e665abb.jpg",
+      "url": "https://direct-editeurs.fr/magazine/14067_le-journal-de-mickey_3888",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
       "id": "us_61951",
       "issue_code": null,
       "title": "Aladdin #8",
@@ -307,6 +343,23 @@
       "cover_url": "https://cdn11.bigcommerce.com/s-fle6qzf7oq/images/stencil/original/products/61733/61121/TNAladdin06ABALDARI__97024.1789749257.jpg?c=1",
       "url": "https://disney.dynamite.com/products.php?productId=61733",
       "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "fr_JM_3888-89",
+      "issue_code": "JM 3888-89",
+      "title": "Journal de Mickey",
+      "country": "fr",
+      "country_name": "France",
+      "country_flag": "🇫🇷",
+      "date": "2026-12-23",
+      "formatted_date": "Wednesday, December 23, 2026",
+      "price": "4.90 EUR",
+      "pages": "116",
+      "ean": null,
+      "cover_url": "https://raw.githubusercontent.com/WizyxGH/disney-comics-watcher/datas/covers/fr_jm_3888_89a_001.jpg",
+      "url": "https://inducks.org/issue.php?c=fr%2FJM+3888-89",
+      "source": "dbi",
       "status": "released"
     },
     {
@@ -554,7 +607,7 @@
       "pages": null,
       "ean": "14068_77",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/6f/6fff76d1880dde1c5a56ed097da24731.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=A6457CB7883A3FC983F180B119B6548D",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=683A454EAB4A0140266B1B65296F7267",
       "source": "scraper",
       "status": "released"
     },
@@ -773,23 +826,6 @@
       "status": "released"
     },
     {
-      "id": "de_LTBPR_52",
-      "issue_code": "LTBPR 52",
-      "title": "Frische Spuren für O.M.A.",
-      "country": "de",
-      "country_name": "Germany",
-      "country_flag": "🇩🇪",
-      "date": "2026-12-15",
-      "formatted_date": "Tuesday, December 15, 2026",
-      "price": null,
-      "pages": null,
-      "ean": null,
-      "cover_url": "https://raw.githubusercontent.com/WizyxGH/disney-comics-watcher/datas/covers/de_ltbpr_0052a_001.jpg",
-      "url": "https://inducks.org/issue.php?c=de%2FLTBPR+52",
-      "source": "dbi",
-      "status": "released"
-    },
-    {
       "id": "se_KA2026-51",
       "issue_code": "KA2026-51",
       "title": "Kalle Anka & C:o nr 51/2026",
@@ -946,24 +982,6 @@
       "ean": "347020",
       "cover_url": "https://www.panini.it/media/catalog/product/1/w/1wtopo3707v_0.jpg",
       "url": "https://www.panini.it/shp_ita_it/topolino-3707-con-statuina-3d-topolino-babbo-natale-1wtopo3707v-it08.html",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
-      "id": "fr_14067_3886-3887",
-      "issue_code": null,
-      "title": "Journal de Mickey - N°3886-3887",
-      "country": "fr",
-      "country_name": "France",
-      "country_flag": "🇫🇷",
-      "publisher": "Kiosque Presse",
-      "date": "2026-12-09",
-      "formatted_date": "Wednesday, December 9, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "14067_3886-3887",
-      "cover_url": "https://cdn.direct-editeurs.fr/parutions/0d/0d295ad569ac9afe79a9c5d1cfc0bbc7.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14067_le-journal-de-mickey_3886",
       "source": "scraper",
       "status": "released"
     },
@@ -1160,7 +1178,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=A6457CB7883A3FC983F180B119B6548D",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=683A454EAB4A0140266B1B65296F7267",
       "source": "scraper",
       "status": "released"
     },
@@ -1517,7 +1535,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=A6457CB7883A3FC983F180B119B6548D",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=683A454EAB4A0140266B1B65296F7267",
       "source": "scraper",
       "status": "released"
     },
@@ -1535,25 +1553,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=A6457CB7883A3FC983F180B119B6548D",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
-      "id": "fr_15528_495",
-      "issue_code": null,
-      "title": "MICKEY JUNIOR - N°495",
-      "country": "fr",
-      "country_name": "France",
-      "country_flag": "🇫🇷",
-      "publisher": "Kiosque Presse",
-      "date": "2026-11-25",
-      "formatted_date": "Wednesday, November 25, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "15528_495",
-      "cover_url": "https://cdn.direct-editeurs.fr/parutions/0d/0d967dbf50b41045c9568d54c63df052.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15528_mickey-junior_495",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=683A454EAB4A0140266B1B65296F7267",
       "source": "scraper",
       "status": "released"
     },
@@ -1923,7 +1923,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=A6457CB7883A3FC983F180B119B6548D",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=683A454EAB4A0140266B1B65296F7267",
       "source": "scraper",
       "status": "released"
     },
@@ -5287,24 +5287,6 @@
       "status": "released"
     },
     {
-      "id": "fr_9782344035573",
-      "issue_code": null,
-      "title": "La Bande à Picsou - Tome 02",
-      "country": "fr",
-      "country_name": "France",
-      "country_flag": "🇫🇷",
-      "publisher": "Glénat",
-      "date": "2019-08-21",
-      "formatted_date": "Wednesday, August 21, 2019",
-      "price": null,
-      "pages": null,
-      "ean": "9782344035573",
-      "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2019/9782344035573-001-X.jpeg",
-      "url": "https://www.glenat.com/glenat-disney/la-bande-picsou-tome-02-9782344035573",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "fr_9782344032152",
       "issue_code": null,
       "title": "Le Guide des Castors Juniors - Tome 02",
@@ -5319,6 +5301,24 @@
       "ean": "9782344032152",
       "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2019/9782344032152-001-X.jpeg",
       "url": "https://www.glenat.com/glenat-disney/le-guide-des-castors-juniors-tome-02-9782344032152",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "fr_9782344035573",
+      "issue_code": null,
+      "title": "La Bande à Picsou - Tome 02",
+      "country": "fr",
+      "country_name": "France",
+      "country_flag": "🇫🇷",
+      "publisher": "Glénat",
+      "date": "2019-08-21",
+      "formatted_date": "Wednesday, August 21, 2019",
+      "price": null,
+      "pages": null,
+      "ean": "9782344035573",
+      "cover_url": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2019/9782344035573-001-X.jpeg",
+      "url": "https://www.glenat.com/glenat-disney/la-bande-picsou-tome-02-9782344035573",
       "source": "scraper",
       "status": "released"
     },

@@ -902,8 +902,8 @@
   "dynamite:61715": "released",
   "panini-it:338266": "released",
   "panini-it:338269": "released",
-  "dynamite:61736": "announced",
-  "dynamite:61733": "announced",
+  "dynamite:61736": "released",
+  "dynamite:61733": "released",
   "dynamite:61732": "released",
   "dynamite:61731": "released",
   "panini-it:340466": "released",
@@ -1056,8 +1056,12 @@
   "panini-it:340073": "released",
   "_health": {
     "Nahdet Misr EG": {
-      "empty_runs": 88,
+      "empty_runs": 89,
       "alerted": true
+    },
+    "ES": {
+      "empty_runs": 1,
+      "alerted": false
     }
   },
   "es:341708": "released",
@@ -1628,7 +1632,7 @@
   "nahdet_misr_eg:c040921210579p": "released",
   "nahdet_misr_eg:c040817220012p": "released",
   "nahdet_misr_eg:c040926211171p": "released",
-  "dynamite:61951": "announced",
+  "dynamite:61951": "released",
   "dynamite:61950": "released",
   "dynamite:61948": "released",
   "ltb-de:LTB_Mystery_Band_6": "released",

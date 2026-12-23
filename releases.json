@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:48:06.398885+01:00",
+  "generated_at": "2026-12-23T02:58:11.506620+01:00",
   "total_count": 440,
   "countries": [
     {
@@ -253,7 +253,7 @@
       "cover_url": "https://cdn11.bigcommerce.com/s-fle6qzf7oq/images/stencil/original/products/61951/61356/14502_source_1795243680__76143.1795296054.jpg?c=1",
       "url": "https://disney.dynamite.com/products.php?productId=61951",
       "source": "scraper",
-      "status": "upcoming"
+      "status": "released"
     },
     {
       "id": "us_61880",
@@ -271,7 +271,7 @@
       "cover_url": "https://cdn11.bigcommerce.com/s-fle6qzf7oq/images/stencil/original/products/61880/61284/14334_source_1792734592__46677.1792768009.jpg?c=1",
       "url": "https://disney.dynamite.com/products.php?productId=61880",
       "source": "scraper",
-      "status": "upcoming"
+      "status": "released"
     },
     {
       "id": "us_61736",
@@ -289,7 +289,7 @@
       "cover_url": "https://cdn11.bigcommerce.com/s-fle6qzf7oq/images/stencil/original/products/61736/61124/TNLionKing09AGALMON__36787.1789749267.jpg?c=1",
       "url": "https://disney.dynamite.com/products.php?productId=61736",
       "source": "scraper",
-      "status": "upcoming"
+      "status": "released"
     },
     {
       "id": "us_61733",
@@ -307,7 +307,7 @@
       "cover_url": "https://cdn11.bigcommerce.com/s-fle6qzf7oq/images/stencil/original/products/61733/61121/TNAladdin06ABALDARI__97024.1789749257.jpg?c=1",
       "url": "https://disney.dynamite.com/products.php?productId=61733",
       "source": "scraper",
-      "status": "upcoming"
+      "status": "released"
     },
     {
       "id": "it_347017",
@@ -554,7 +554,7 @@
       "pages": null,
       "ean": "14068_77",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/6f/6fff76d1880dde1c5a56ed097da24731.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=3A2495FB4D2E3CFAC21ADFCF27C5A749",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=A6457CB7883A3FC983F180B119B6548D",
       "source": "scraper",
       "status": "released"
     },
@@ -1160,7 +1160,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=3A2495FB4D2E3CFAC21ADFCF27C5A749",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=A6457CB7883A3FC983F180B119B6548D",
       "source": "scraper",
       "status": "released"
     },
@@ -1517,7 +1517,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=3A2495FB4D2E3CFAC21ADFCF27C5A749",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=A6457CB7883A3FC983F180B119B6548D",
       "source": "scraper",
       "status": "released"
     },
@@ -1535,7 +1535,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=3A2495FB4D2E3CFAC21ADFCF27C5A749",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=A6457CB7883A3FC983F180B119B6548D",
       "source": "scraper",
       "status": "released"
     },
@@ -1923,7 +1923,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=3A2495FB4D2E3CFAC21ADFCF27C5A749",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=A6457CB7883A3FC983F180B119B6548D",
       "source": "scraper",
       "status": "released"
     },
@@ -1982,24 +1982,6 @@
       "status": "released"
     },
     {
-      "id": "fr_15190_40",
-      "issue_code": null,
-      "title": "Les Chroniques de Fantomiald - N°40",
-      "country": "fr",
-      "country_name": "France",
-      "country_flag": "🇫🇷",
-      "publisher": "Kiosque Presse",
-      "date": "2026-11-10",
-      "formatted_date": "Tuesday, November 10, 2026",
-      "price": null,
-      "pages": null,
-      "ean": "15190_40",
-      "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
-      "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
-      "source": "scraper",
-      "status": "released"
-    },
-    {
       "id": "de_ltb_nikolaus_band_5",
       "issue_code": null,
       "title": "ltb-nikolaus - Nr.\n  5 Nikolausgeschichten 5",
@@ -2014,6 +1996,24 @@
       "ean": "ltb_nikolaus_band_5",
       "cover_url": "https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-Nikolaus-5.jpg",
       "url": "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/ltb-nikolaus/band-5",
+      "source": "scraper",
+      "status": "released"
+    },
+    {
+      "id": "fr_15190_40",
+      "issue_code": null,
+      "title": "Les Chroniques de Fantomiald - N°40",
+      "country": "fr",
+      "country_name": "France",
+      "country_flag": "🇫🇷",
+      "publisher": "Kiosque Presse",
+      "date": "2026-11-10",
+      "formatted_date": "Tuesday, November 10, 2026",
+      "price": null,
+      "pages": null,
+      "ean": "15190_40",
+      "cover_url": "https://cdn.direct-editeurs.fr/parutions/62/625ff385f56e76ff4fcb4ab1ed220254.jpg",
+      "url": "https://direct-editeurs.fr/magazine/15190_les-chroniques-de-fantomiald_40",
       "source": "scraper",
       "status": "released"
     },
@@ -3969,7 +3969,7 @@
       "price": "12.00 €",
       "pages": null,
       "ean": "9788852250989",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/c4d0a33aec2945e1bea8eb6df336b3c4.jpg?v=1797126391",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/c4d0a33aec2945e1bea8eb6df336b3c4_268d7c00-5f0b-47ab-b1af-7b4c9c8d6b8c.jpg?v=1797989271",
       "url": "https://www.giunti.it/products/scrugulus-in-re-vere-mirabili-zio-paperone-in-un-caso-davvero-imprevedibile-disney-walt-9788852250989",
       "source": "scraper",
       "status": "released"
@@ -4023,7 +4023,7 @@
       "price": "4.90 €",
       "pages": null,
       "ean": "9788852250972",
-      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/fb5734a313ec4aafbeb36aebb0742096_4bb4a6fc-bab2-4daa-84e2-d48948ab53c6.jpg?v=1797126247",
+      "cover_url": "https://cdn.shopify.com/s/files/1/0729/8357/6897/files/fb5734a313ec4aafbeb36aebb0742096.jpg?v=1797989317",
       "url": "https://www.giunti.it/products/principesse-prime-letture-a-fumetti-disney-princess-disney-walt-9788852250972",
       "source": "scraper",
       "status": "released"
@@ -6691,6 +6691,24 @@
       "status": "released"
     },
     {
+      "id": "tr_0001787710001",
+      "issue_code": null,
+      "title": "Yıldızlararası-Disney En Güzel Maceralar",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0001787710001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/yildizlararasi-disney-en-guzel-maceralar/cocuk-ve-genclik/genclik-10-yas/romanoyku/urunno=0001787710001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
       "id": "tr_0002185492001",
       "issue_code": null,
       "title": "Disney En Güzel Maceralar  Ekoloji",
@@ -6723,24 +6741,6 @@
       "ean": "0002180961001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-en-guzel-maceralar-korsanlar/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002180961001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "tr_0001787710001",
-      "issue_code": null,
-      "title": "Yıldızlararası-Disney En Güzel Maceralar",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0001787710001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/yildizlararasi-disney-en-guzel-maceralar/cocuk-ve-genclik/genclik-10-yas/romanoyku/urunno=0001787710001",
       "source": "scraper",
       "status": "upcoming"
     },
@@ -6817,24 +6817,6 @@
       "status": "upcoming"
     },
     {
-      "id": "tr_0001787711001",
-      "issue_code": null,
-      "title": "Tarih Öncesi-Disney En Güzel Maceralar",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0001787711001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/tarih-oncesi-disney-en-guzel-maceralar/cocuk-ve-genclik/genclik-10-yas/romanoyku/urunno=0001787711001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
       "id": "tr_0002185494001",
       "issue_code": null,
       "title": "Disney En Güzel Maceralar - Orta Çağ",
@@ -6849,6 +6831,24 @@
       "ean": "0002185494001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-en-guzel-maceralar-orta-cag/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002185494001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0001787711001",
+      "issue_code": null,
+      "title": "Tarih Öncesi-Disney En Güzel Maceralar",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0001787711001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/tarih-oncesi-disney-en-guzel-maceralar/cocuk-ve-genclik/genclik-10-yas/romanoyku/urunno=0001787711001",
       "source": "scraper",
       "status": "upcoming"
     },
@@ -6943,6 +6943,42 @@
       "status": "upcoming"
     },
     {
+      "id": "tr_0002088532001",
+      "issue_code": null,
+      "title": "Disney Futbol En Güzel Maceralar Serisi",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002088532001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-futbol-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088532001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0002088531001",
+      "issue_code": null,
+      "title": "Disney Dedektif En Güzel Maceralar Serisi",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002088531001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-dedektif-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088531001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
       "id": "tr_0002088530001",
       "issue_code": null,
       "title": "Disney Canavarlar En Güzel Maceralar Serisi",
@@ -6997,24 +7033,6 @@
       "status": "upcoming"
     },
     {
-      "id": "tr_0002088532001",
-      "issue_code": null,
-      "title": "Disney Futbol En Güzel Maceralar Serisi",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002088532001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-futbol-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088532001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
       "id": "tr_0002088534001",
       "issue_code": null,
       "title": "Disney Müzik En Güzel Maceralar Serisi",
@@ -7029,42 +7047,6 @@
       "ean": "0002088534001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-muzik-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088534001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "tr_0002088535001",
-      "issue_code": null,
-      "title": "Disney Sanat En Güzel Maceralar Serisi",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002088535001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-sanat-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088535001",
-      "source": "scraper",
-      "status": "upcoming"
-    },
-    {
-      "id": "tr_0002088531001",
-      "issue_code": null,
-      "title": "Disney Dedektif En Güzel Maceralar Serisi",
-      "country": "tr",
-      "country_name": "Turkey",
-      "country_flag": "🇹🇷",
-      "publisher": "Beta Kids",
-      "date": null,
-      "formatted_date": null,
-      "price": null,
-      "pages": null,
-      "ean": "0002088531001",
-      "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-dedektif-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088531001",
       "source": "scraper",
       "status": "upcoming"
     },
@@ -7087,9 +7069,9 @@
       "status": "upcoming"
     },
     {
-      "id": "tr_0002088537001",
+      "id": "tr_0002088535001",
       "issue_code": null,
-      "title": "Disney Süper Kahraman En Güzel Maceralar Serisi",
+      "title": "Disney Sanat En Güzel Maceralar Serisi",
       "country": "tr",
       "country_name": "Turkey",
       "country_flag": "🇹🇷",
@@ -7098,9 +7080,9 @@
       "formatted_date": null,
       "price": null,
       "pages": null,
-      "ean": "0002088537001",
+      "ean": "0002088535001",
       "cover_url": null,
-      "url": "https://www.dr.com.tr/kitap/disney-super-kahraman-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088537001",
+      "url": "https://www.dr.com.tr/kitap/disney-sanat-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088535001",
       "source": "scraper",
       "status": "upcoming"
     },
@@ -7137,6 +7119,24 @@
       "ean": "0002088538001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-vahsi-bati-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088538001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0002088537001",
+      "issue_code": null,
+      "title": "Disney Süper Kahraman En Güzel Maceralar Serisi",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0002088537001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-super-kahraman-en-guzel-maceralar-serisi/cocuk-ve-genclik/genclik-10-yas/roman-oyku/urunno=0002088537001",
       "source": "scraper",
       "status": "upcoming"
     },

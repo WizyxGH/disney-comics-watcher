@@ -4,9 +4,6 @@ ATN  29a    IC ATN  29     1 c                      CV
 DBIG225      h3 Disney Big 225 [issdate:2026-12-18] [price:6.90 EUR] [inx:-]
 DBIG225a    IC DBIG225     1 c                  DD  CV [xapp:DD,MM,DA,PK]
 
-DHA  53      h3 The Best of Paperopoli [issdate:2026-12-04] [price:6.50 EUR] [inx:-]
-DHA  53a    IC DHA  53     1 c                      CV
-
 DMIX 41SP3   h3 Disney Mix Speciale 43 [issdate:2026-11-03] [price:6.50 EUR] [inx:-]
 DMIX 41SP3a ?              1 c
 
@@ -21,6 +18,9 @@ DSE  63a    IC DSE  63     1 c                      CV
 
 PM  558      h3 Paperino 558 [issdate:2026-11-30] [price:3.90 EUR] [inx:-]
 PM  558a    IC PM  558     1 c                      CV
+
+PM  559      h3 Paperino 559 [issdate:2026-12-30] [price:3.90 EUR] [inx:-]
+PM  559a    IC PM  559     1 c                  DD  CV [xapp:DD,MM,JW]
 
 PPK 119      h3 Paperinik 119 [issdate:2026-11-05] [price:4.50 EUR] [inx:-]
 PPK 119a    ?              1 c                      CV
@@ -54,4 +54,7 @@ TL 3708Ba   IC TL 3708B    1 c                      CV
 
 TL 3709      h3 Topolino 3709 [issdate:2026-12-22] [price:3.50 EUR] [inx:-]
 TL 3709a    IC TL 3709     1 c                  PK  CV [xapp:PK,DD,HDL]
+
+TL 3710B     h3 Topolino 3710 Con Prima Uscita "I Classici di Walt Disney" [issdate:2026-12-30] [price:5.90 EUR] [inx:-]
+TL 3710Ba   IC TL 3710B    1 c                  HD  CV [xapp:HDL,DD,PK,DA,BB]
 

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:50:56.629885+01:00",
-  "total_count": 441,
+  "generated_at": "2026-12-25T03:02:31.835186+01:00",
+  "total_count": 442,
   "countries": [
     {
       "code": "fr",
@@ -30,7 +30,7 @@
       "code": "tr",
       "name": "Turkey",
       "flag": "🇹🇷",
-      "count": 31
+      "count": 32
     },
     {
       "code": "hr",
@@ -643,7 +643,7 @@
       "pages": null,
       "ean": "14068_77",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/6f/6fff76d1880dde1c5a56ed097da24731.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=AC13B47940C3044814B1B1DA321B6D2E",
+      "url": "https://direct-editeurs.fr/magazine/14068_picsou-magazine-hs-les-tresors-de-picsou_77;jsessionid=6081FE1B0D39AD76229AD3DC2372DE09",
       "source": "scraper",
       "status": "released"
     },
@@ -839,7 +839,7 @@
       "pages": null,
       "ean": "tidsam_0687_202613",
       "cover_url": "https://www.tidsam.se/covers/hq/cover_0687_202613.jpg",
-      "url": "https://www.tidsam.se/magazines/kalle-ankas-pocket-586-0687-sv/",
+      "url": "https://www.tidsam.se/magazines/kalle-ankas-pocket-591-0687-sv/",
       "source": "scraper",
       "status": "released"
     },
@@ -1196,7 +1196,7 @@
       "pages": null,
       "ean": "12228_4",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/f4/f44302ddf277994b35c67b40186b47bf.jpg",
-      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=AC13B47940C3044814B1B1DA321B6D2E",
+      "url": "https://direct-editeurs.fr/magazine/12228_super-picsou-geant-hs-double-duck_4;jsessionid=6081FE1B0D39AD76229AD3DC2372DE09",
       "source": "scraper",
       "status": "released"
     },
@@ -1553,7 +1553,7 @@
       "pages": null,
       "ean": "13459_9",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/64/6466c30b1132f19046e7c3d5939984d4.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=AC13B47940C3044814B1B1DA321B6D2E",
+      "url": "https://direct-editeurs.fr/magazine/13459_super-picsou-geant-hs-jeux_9;jsessionid=6081FE1B0D39AD76229AD3DC2372DE09",
       "source": "scraper",
       "status": "released"
     },
@@ -1571,7 +1571,7 @@
       "pages": null,
       "ean": "13159_598",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/e8/e8062287abc91b5c9807b6150fd7c998.jpg",
-      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=AC13B47940C3044814B1B1DA321B6D2E",
+      "url": "https://direct-editeurs.fr/magazine/13159_picsou-magazine_598;jsessionid=6081FE1B0D39AD76229AD3DC2372DE09",
       "source": "scraper",
       "status": "released"
     },
@@ -1923,7 +1923,7 @@
       "pages": null,
       "ean": "14016_257",
       "cover_url": "https://cdn.direct-editeurs.fr/parutions/af/af35e5b41d0bd4be8d89f9c7bd1454f3.jpg",
-      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=AC13B47940C3044814B1B1DA321B6D2E",
+      "url": "https://direct-editeurs.fr/magazine/14016_super-picsou-geant_257;jsessionid=6081FE1B0D39AD76229AD3DC2372DE09",
       "source": "scraper",
       "status": "released"
     },
@@ -7263,6 +7263,24 @@
       "ean": "0002217307001",
       "cover_url": null,
       "url": "https://www.dr.com.tr/kitap/disney-encanto-mirabelin-kesfi-disney-okuma-adimlarim-3/vicky-weber/cocuk-ve-genclik/okul-cagi-6-10-yas/cocuk-kitaplari/urunno=0002217307001",
+      "source": "scraper",
+      "status": "upcoming"
+    },
+    {
+      "id": "tr_0001996393001",
+      "issue_code": null,
+      "title": "Disney Manga Karmakarışık",
+      "country": "tr",
+      "country_name": "Turkey",
+      "country_flag": "🇹🇷",
+      "publisher": "Beta Kids",
+      "date": null,
+      "formatted_date": null,
+      "price": null,
+      "pages": null,
+      "ean": "0001996393001",
+      "cover_url": null,
+      "url": "https://www.dr.com.tr/kitap/disney-manga-karmakarisik/shiori-kanaki/manga/urunno=0001996393001",
       "source": "scraper",
       "status": "upcoming"
     },

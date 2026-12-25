@@ -114,10 +114,10 @@ def discover_se() -> list[dict]:
                     year = utg[:4]
                     num = int(utg[4:])
                     title = f"Kalle Anka Klassiker nr {num}/{year}"
-                    issue_path = f"se/KAE{year}-{num:02d}"
+                    issue_path = f"se/KAKL{year}-{num:02d}"
                 else:
                     title = "Kalle Anka Klassiker"
-                    issue_path = "se/KAE"
+                    issue_path = "se/KAKL"
             elif "pocket-spec" in mag_url or art_nr == "0778":
                 if utg and len(utg) >= 6:
                     year = utg[:4]
@@ -132,10 +132,10 @@ def discover_se() -> list[dict]:
                     year = utg[:4]
                     num = int(utg[4:])
                     title = f"Kalle Anka Junior nr {num}/{year}"
-                    issue_path = f"se/KAJ{year}-{num:02d}"
+                    issue_path = f"se/KJ{year}-{num:02d}"
                 else:
                     title = "Kalle Anka Junior"
-                    issue_path = "se/KAJ"
+                    issue_path = "se/KJ"
             elif "resor" in mag_url or art_nr == "5398":
                 title = "Kalle Ankas Pocket Resor: Storbritannien"
                 issue_path = "se/KAP"

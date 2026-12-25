@@ -153,6 +153,15 @@ class IssueCodeDetection(unittest.TestCase):
 
     def test_running_panini_series_beats_dead_parenthetical_series(self):
         self.assertEqual(self.resolve("Almanacco Topolino 28", "it"), "it/ATP 28")
+        self.assertEqual(self.resolve("Almanacco Topolino 29", "it", publisher="Panini"), "it/ATP 29")
+
+    def test_dutch_ddsa_beats_dead_kruidvat(self):
+        self.assertEqual(self.resolve("Donald Duck Spannendste Avonturen 60", "nl"), "nl/DDSA 60")
+
+    def test_swedish_tidsam_titles_resolve_without_hardcoding(self):
+        self.assertEqual(self.resolve("Kalle Anka Klassiker nr 6/2026", "se", publisher="Story House Egmont"), "se/KAKL 2026-06")
+        self.assertEqual(self.resolve("Kalle Anka Junior nr 11/2026", "se", publisher="Story House Egmont"), "se/KJ 2026-11")
+        self.assertEqual(self.resolve("Kalle Ankas Pocket Special nr 1/2026", "se", publisher="Story House Egmont"), "se/KAPS 2026-01")
 
     def test_panini_dha_sku(self):
         self.assertEqual(

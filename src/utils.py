@@ -2,11 +2,38 @@ from functools import lru_cache
 import os
 import re
 import json
+import unicodedata
 import requests
 from datetime import datetime
 from src.config import HEADERS, SEARCH_URL, STATE_FILE
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+
+_MONTH_PREFIXES: tuple[tuple[str, ...], ...] = (
+    ("jan", "gen"),                    # 1
+    ("feb", "fev"),                    # 2
+    ("mar", "mär"),                    # 3
+    ("apr", "abr", "avr"),             # 4
+    ("may", "mag", "mai"),             # 5
+    ("jun", "giu", "jui"),             # 6
+    ("jul", "lug"),                    # 7
+    ("aug", "ago", "aoû"),             # 8
+    ("sep", "set"),                    # 9
+    ("oct", "ott", "out", "okt"),      # 10
+    ("nov",),                          # 11
+    ("dec", "dic", "dez", "des", "déc"),  # 12
+)
+
+
+def parse_month_name(name: str) -> int | None:
+    """Parses a localized month name or abbreviation (IT/PT/NO/FR/DE/ES/EN) into 1..12."""
+    token = unicodedata.normalize("NFKC", str(name or "")).strip().rstrip(".").lower()
+    if len(token) < 3:
+        return None
+    for idx, prefixes in enumerate(_MONTH_PREFIXES, start=1):
+        if any(token.startswith(p) for p in prefixes):
+            return idx
+    return None
 
 _session = None
 

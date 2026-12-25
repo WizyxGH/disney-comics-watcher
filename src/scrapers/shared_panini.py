@@ -1,6 +1,6 @@
 import re
 from bs4 import BeautifulSoup
-from src.utils import get_session
+from src.utils import get_session, parse_month_name
 
 _PANINI_PLACEHOLDER_PATTERNS = (
     'placeholder/default/',
@@ -21,32 +21,6 @@ def _is_panini_placeholder(url: str) -> bool:
         return True
     url_lower = url.lower()
     return any(pattern in url_lower for pattern in _PANINI_PLACEHOLDER_PATTERNS)
-
-PANINI_MONTHS = {
-    # Italian
-    "gen": 1, "gennaio": 1,
-    "feb": 2, "febbraio": 2,
-    "mar": 3, "marzo": 3,
-    "apr": 4, "aprile": 4,
-    "mag": 5, "maggio": 5,
-    "giu": 6, "giugno": 6,
-    "lug": 7, "luglio": 7,
-    "ago": 8, "agosto": 8,
-    "set": 9, "settembre": 9,
-    "ott": 10, "ottobre": 10,
-    "nov": 11, "novembre": 11, "novembro": 11,
-    "dic": 12, "dicembre": 12, "dez": 12, "dezembro": 12,
-    # Portuguese
-    "jan": 1, "janeiro": 1,
-    "fev": 2, "fevereiro": 2,
-    "março": 3,
-    "abr": 4, "abril": 4,
-    "mai": 5, "maio": 5,
-    "jun": 6, "junho": 6,
-    "jul": 7, "julho": 7,
-    "setembro": 9,
-    "out": 10, "outubro": 10,
-}
 
 def parse_panini_date(date_str: str, country_code: str) -> str | None:
     """Parses Panini's date format into YYYY-MM-DD."""
@@ -70,11 +44,7 @@ def parse_panini_date(date_str: str, country_code: str) -> str | None:
         month_str = parts[1]
         y = parts[2]
         
-        m_num = None
-        for k, v in PANINI_MONTHS.items():
-            if month_str.startswith(k):
-                m_num = v
-                break
+        m_num = parse_month_name(month_str)
                 
         if m_num and d.isdigit() and y.isdigit():
             if len(y) == 2:

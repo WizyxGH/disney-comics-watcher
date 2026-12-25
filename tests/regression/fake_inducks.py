@@ -58,6 +58,13 @@ PUBLICATIONS = [
     # Egypt: Mickey and Mickey Geib (Nahdet Misr).
     ("eg/MNM",   "ميكي",                         [("1183", "2026-10-01"), ("1184", "2026-10-08", "eg/MNM1184")], []),
     ("eg/MMP",   "ميكي جيب",                     [("78", "2026-05-01"), ("79", "2026-06-01", "eg/MMP  79")], []),
+    # Netherlands: DDSA vs dead KRUID.
+    ("nl/KRUID", "Donald Duck (Kruidvat)",       [("4", "2022-11-01")], []),
+    ("nl/DDSA",  "De spannendste avonturen van Donald Duck", [("57", "2026-09-01")], []),
+    # Sweden: Klassiker, Junior, Pocket Special.
+    ("se/KAKL",  "Kalle Anka Klassiker",         [("2026-05", "2026-10-01")], []),
+    ("se/KJ",    "Kalle Anka Junior",            [("2026-10", "2026-10-01")], []),
+    ("se/KAPS",  "Kalle Ankas Pocket Special",   [("2026-01", "2026-02-01")], []),
 ]
 
 STORIES = [

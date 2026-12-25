@@ -88,7 +88,6 @@ def discover_se() -> list[dict]:
             # Art 0778: Kalle Anka Pocket Special
             # Art 4810: Kalle Anka Junior
             title = raw_title
-            issue_path = "se/KA"
 
             if "kalle-anka-co" in mag_url or art_nr == "0720":
                 # utg e.g. 202643 -> Year 2026, issue 43
@@ -96,55 +95,41 @@ def discover_se() -> list[dict]:
                     year = utg[:4]
                     num = int(utg[4:])
                     title = f"Kalle Anka & C:o nr {num}/{year}"
-                    issue_path = f"se/KA{year}-{num:02d}"
                 else:
                     title = "Kalle Anka & C:o"
-                    issue_path = "se/KA"
             elif "kalle-ankas-pocket" in mag_url or art_nr == "0687":
-                # Find pocket number in raw_title or utg e.g. "Kalle Ankas Pocket 589"
                 if m_pnum := re.search(r'pocket\s*(\d+)', raw_title, re.I):
                     p_num = int(m_pnum.group(1))
                     title = f"Kalle Ankas Pocket nr {p_num}"
-                    issue_path = f"se/KAP  {p_num}"
                 else:
                     title = "Kalle Ankas Pocket"
-                    issue_path = "se/KAP"
             elif "klassiker" in mag_url or art_nr == "4445":
                 if utg and len(utg) >= 6:
                     year = utg[:4]
                     num = int(utg[4:])
                     title = f"Kalle Anka Klassiker nr {num}/{year}"
-                    issue_path = f"se/KAKL{year}-{num:02d}"
                 else:
                     title = "Kalle Anka Klassiker"
-                    issue_path = "se/KAKL"
             elif "pocket-spec" in mag_url or art_nr == "0778":
                 if utg and len(utg) >= 6:
                     year = utg[:4]
                     num = int(utg[4:])
-                    title = f"Kalle Anka Pocket Special nr {num}/{year}"
-                    issue_path = f"se/KAPS{year}-{num:02d}"
+                    title = f"Kalle Ankas Pocket Special nr {num}/{year}"
                 else:
-                    title = "Kalle Anka Pocket Special"
-                    issue_path = "se/KAPS"
+                    title = "Kalle Ankas Pocket Special"
             elif "junior" in mag_url or art_nr == "4810":
                 if utg and len(utg) >= 6:
                     year = utg[:4]
                     num = int(utg[4:])
                     title = f"Kalle Anka Junior nr {num}/{year}"
-                    issue_path = f"se/KJ{year}-{num:02d}"
                 else:
                     title = "Kalle Anka Junior"
-                    issue_path = "se/KJ"
             elif "resor" in mag_url or art_nr == "5398":
                 title = "Kalle Ankas Pocket Resor: Storbritannien"
-                issue_path = "se/KAP"
             elif "megapase" in mag_url or art_nr == "0733":
                 title = "Disney Special: Kalle Megapåse"
-                issue_path = "se/KA"
             elif "prinsessor" in mag_url or art_nr == "0661":
                 title = "Disney Prinsessor"
-                issue_path = "se/DP"
 
             book_id = f"tidsam_{art_nr}_{utg}" if art_nr and utg else mag_url.rstrip('/').split('/')[-1]
             if book_id in seen:
@@ -160,7 +145,6 @@ def discover_se() -> list[dict]:
                 "date": rel_date,
                 "released": True,
                 "publisher": "Story House Egmont",
-                "issue_path": issue_path
             })
 
         except Exception as e:

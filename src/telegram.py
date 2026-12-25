@@ -5,9 +5,8 @@ import requests
 
 from src.config import (
     TELEGRAM_API, TELEGRAM_CHAT_ID,
-    DISCORD_ADMIN_WEBHOOK_URL, NOTIFY_BACKENDS,
+    NOTIFY_BACKENDS,
 )
-from src.discord import send_discord, build_link_line, html_to_markdown
 from src.utils import fetch_image_bytes
 
 # One pooled connection to api.telegram.org, mirroring the one in src/discord.py.
@@ -116,8 +115,7 @@ def send_telegram(
 
 
 def send_admin(text_html: str, photo_url: str | None = None, buttons: list | None = None):
-    """Sends a message to the admin DM (Telegram) and admin channel (Discord):
-    DBI skeletons, and the watcher's own alerts about sources gone silent."""
+    """Sends a message to the admin DM (Telegram) for DBI skeletons and source alerts."""
     admin_id = os.environ.get("TELEGRAM_ADMIN_ID")
     if "telegram" in NOTIFY_BACKENDS and admin_id:
         send_telegram(
@@ -126,10 +124,3 @@ def send_admin(text_html: str, photo_url: str | None = None, buttons: list | Non
             chat_id=admin_id,
             buttons=buttons,
         )
-
-    if "discord" in NOTIFY_BACKENDS and DISCORD_ADMIN_WEBHOOK_URL:
-        description = html_to_markdown(text_html)
-        links = build_link_line(buttons)
-        if links:
-            description += f"\n\n{links}"
-        send_discord(text=description, image_url=photo_url, webhook_url=DISCORD_ADMIN_WEBHOOK_URL)

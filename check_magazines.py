@@ -1,6 +1,8 @@
 import sys
 sys.stdout.reconfigure(encoding='utf-8')
 import html as html_lib
+import json
+import os
 import time
 from datetime import datetime
 from src.config import (
@@ -14,7 +16,7 @@ from src.config import (
     HEALTH_ALERT_RUNS, EMPTY_RETRY_DELAY_S,
 )
 from src.health import has_history, update_provider_health
-from src.utils import load_state, save_state, parse_date_fr, is_fully_indexed_in_inducks
+from src.utils import load_state, save_state, parse_date_fr, is_fully_indexed_in_inducks, is_bundle_or_gadget
 from src.notifications import notify_magazine, notify_glenat_announce, notify_glenat_release, notify_international_comic, get_issue_path_from_info, send_admin
 
 from src.scrapers.fr import discover_fr_kiosk, fetch_fr_kiosk_details, discover_glenat, fetch_glenat_details
@@ -84,6 +86,8 @@ def _process_provider_books(
 
     for book in books:
         try:
+            if is_bundle_or_gadget(book.get("title", "")):
+                continue
             book_id = book.get("id") or book.get("sku") or book.get("ean")
             if not book_id: continue
 
@@ -106,6 +110,8 @@ def _process_provider_books(
                 # Identify path and check indexing to skip heavy fetching
                 issue_path = get_issue_path_from_info(book, country)
                 if issue_path and issue_path != "unknown":
+                    if book.get("url") and str(book["url"]).startswith("http"):
+                        _record_issue_url(issue_path, str(book["url"]))
                     is_indexed = is_fully_indexed_in_inducks(issue_path)
 
                 if fetch_details_func and not is_indexed:
@@ -154,6 +160,26 @@ def _process_provider_books(
             print(f"  [error] Failed to process book {book.get('title')}: {e}")
 
     return notif_count
+
+_URLS_FILE = "urls.json"
+
+
+def _record_issue_url(issue_path: str, url: str) -> None:
+    try:
+        data = {}
+        if os.path.exists(_URLS_FILE):
+            with open(_URLS_FILE, "r", encoding="utf-8") as f:
+                loaded = json.load(f)
+                if isinstance(loaded, dict):
+                    data = loaded
+        key = " ".join(str(issue_path).split())
+        if key and data.get(key) != url:
+            data[key] = url
+            with open(_URLS_FILE, "w", encoding="utf-8") as f:
+                json.dump(data, f, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+
 
 def check_delivery_config():
     """Aborts unless every enabled backend can actually deliver.

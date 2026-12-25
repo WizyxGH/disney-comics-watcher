@@ -35,6 +35,33 @@ def parse_month_name(name: str) -> int | None:
             return idx
     return None
 
+
+_BUNDLE_KEYWORDS_RE = re.compile(
+    r"\b(?:"
+    r"abbonamento|abonnement|abonemang|prenumeration|tilaus|assinatura|suscripci[oó]n|"
+    r"cofanetto|coffret|sammelschuber|schuber|pacote|pakket|bundle|pack|kit|combo|"
+    r"gift\s+box|box\s*set|collector(?:'s)?\s+box|lote|blister|"
+    r"collezione\s+completa|cole[cç][aã]o\s+completa|collection\s+compl[eè]te|lot\s+de"
+    r")\b",
+    re.IGNORECASE,
+)
+_MULTI_ISSUE_RANGE_RE = re.compile(
+    r"\b(?:vol\.|vols\.|volumes?|n\.|nr\.|tomes?|bd\.)\s*\d+\s*(?:,|e|y|et|und|and|al|ao|a|\+|&|-)\s*\d+\b",
+    re.IGNORECASE,
+)
+_ISSUE_WITH_GADGET_RE = re.compile(r"\b\d+\s+(?:con|com|\+)\s+", re.IGNORECASE)
+
+
+def is_bundle_or_gadget(title: str) -> bool:
+    """Returns True for multi-issue packs, kits, subscriptions, or gadget bundles across countries."""
+    if not title:
+        return False
+    if _BUNDLE_KEYWORDS_RE.search(title) or _MULTI_ISSUE_RANGE_RE.search(title):
+        return True
+    if not re.search(r"\bvariant\b", title, re.IGNORECASE) and _ISSUE_WITH_GADGET_RE.search(title):
+        return True
+    return False
+
 _session = None
 
 def get_session():

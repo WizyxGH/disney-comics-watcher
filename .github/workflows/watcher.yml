@@ -26,6 +26,7 @@ jobs:
         run: |
           git fetch origin datas 2>/dev/null || true
           git checkout origin/datas -- state.json 2>/dev/null || echo '{}' > state.json
+          git checkout origin/datas -- urls.json 2>/dev/null || echo '{}' > urls.json
           git checkout origin/datas -- issues/ 2>/dev/null || true
           git checkout origin/datas -- covers/ 2>/dev/null || true
           echo "State loaded: $(wc -c < state.json) bytes"
@@ -111,7 +112,6 @@ jobs:
           # Notification backends: "discord", "telegram", or "discord,telegram"
           NOTIFY_BACKENDS: ${{ vars.NOTIFY_BACKENDS || 'discord' }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          DISCORD_ADMIN_WEBHOOK_URL: ${{ secrets.DISCORD_ADMIN_WEBHOOK_URL }}
           # Country role ids, e.g. "fr:123456789,us:987654321"
           DISCORD_ROLE_IDS: ${{ secrets.DISCORD_ROLE_IDS }}
         run: python check_magazines.py
@@ -125,6 +125,11 @@ jobs:
             cp state.json /tmp/state_updated.json
           else
             echo '{}' > /tmp/state_updated.json
+          fi
+          if [ -f urls.json ]; then
+            cp urls.json /tmp/urls_updated.json
+          else
+            echo '{}' > /tmp/urls_updated.json
           fi
           mkdir -p /tmp/issues_updated /tmp/covers_updated
           cp -r issues/* /tmp/issues_updated/ 2>/dev/null || true
@@ -149,6 +154,7 @@ jobs:
 
           # Restore files
           cp /tmp/state_updated.json state.json
+          cp /tmp/urls_updated.json urls.json
           rm -rf issues covers web releases.json
           mkdir -p issues covers
           cp -r /tmp/issues_updated/* issues/ 2>/dev/null || true
@@ -156,7 +162,7 @@ jobs:
           
           # Write state and cache, and commit if there are changes
           # Use -A so deleted files in issues/ and covers/ (and removed web/) are tracked and committed
-          git add -A state.json
+          git add -A state.json urls.json
           if [ -d "issues" ]; then git add -A issues/; fi
           if [ -d "covers" ]; then git add -A covers/; fi
           git add -A web/ releases.json 2>/dev/null || true

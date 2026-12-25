@@ -163,6 +163,20 @@ class IssueCodeDetection(unittest.TestCase):
         self.assertEqual(self.resolve("Kalle Anka Junior nr 11/2026", "se", publisher="Story House Egmont"), "se/KJ 2026-11")
         self.assertEqual(self.resolve("Kalle Ankas Pocket Special nr 1/2026", "se", publisher="Story House Egmont"), "se/KAPS 2026-01")
 
+    def test_panini_bundle_and_gadget_filtering(self):
+        from src.scrapers.shared_panini import is_panini_bundle_or_gadget
+        self.assertTrue(is_panini_bundle_or_gadget('Topolino 3708 con Topolibro "Il Natale tra le Pagine di Topolino"'))
+        self.assertTrue(is_panini_bundle_or_gadget("Topolino 3706 con Francobollo Amelia"))
+        self.assertTrue(is_panini_bundle_or_gadget("Kit Donald Duck Vol. 1 e 2"))
+        self.assertTrue(is_panini_bundle_or_gadget("Combo Tio Patinhas Box"))
+        self.assertFalse(is_panini_bundle_or_gadget("Topolino 3706"))
+        self.assertFalse(is_panini_bundle_or_gadget("Topolino 3701 Variant Lucca Comics"))
+        self.assertEqual(
+            self.resolve("Topolino 3706 con Francobollo Amelia", "it",
+                         page_url=self.PANINI.format("topolino-3706-con-francobollo-amelia-1wtopo3706v")),
+            "it/TL 3706",
+        )
+
     def test_panini_dha_sku(self):
         self.assertEqual(
             self.resolve(

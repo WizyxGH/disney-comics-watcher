@@ -1,6 +1,6 @@
 import re
 from bs4 import BeautifulSoup
-from src.utils import get_session, parse_month_name
+from src.utils import get_session, is_bundle_or_gadget, parse_month_name
 
 _PANINI_PLACEHOLDER_PATTERNS = (
     'placeholder/default/',
@@ -21,6 +21,10 @@ def _is_panini_placeholder(url: str) -> bool:
         return True
     url_lower = url.lower()
     return any(pattern in url_lower for pattern in _PANINI_PLACEHOLDER_PATTERNS)
+
+def is_panini_bundle_or_gadget(title: str) -> bool:
+    return is_bundle_or_gadget(title) or bool(title and re.search(r'\bbox\b', title, re.IGNORECASE))
+
 
 def parse_panini_date(date_str: str, country_code: str) -> str | None:
     """Parses Panini's date format into YYYY-MM-DD."""
@@ -71,12 +75,7 @@ def discover_panini_magento(url: str, country_code: str) -> list[dict]:
                 continue
                 
             title = title_elem.get_text(strip=True)
-            title_lower = title.lower()
-            if "abbonamento" in title_lower or "cofanetto" in title_lower or "pacote" in title_lower or "bundle" in title_lower or "pack" in title_lower:
-                continue
-                
-            # Exclude bundles like "Vol. 1, 2 e 3", "Vol. 1 ao 3", etc.
-            if re.search(r'\b(?:vol\.|vols\.|volumes?|n\.|nr\.)\s*\d+\s*(?:,|e|y|and|al|ao|a|-)\s*\d+\b', title, re.IGNORECASE):
+            if is_panini_bundle_or_gadget(title):
                 continue
                 
             link = title_elem.get('href')

@@ -631,8 +631,11 @@ _CODE_WIDTH = 10
 _PANINI_VARIANT_SKU = re.compile(r"-1w[a-z]+\d+[a-z]*v-[a-z]{2}\d+\.html")
 
 def _is_variant(raw_title: str, page_url: str | None) -> bool:
-    return bool(re.search(r"\bvariant\b", raw_title, re.IGNORECASE)
-                or (page_url and _PANINI_VARIANT_SKU.search(page_url.lower())))
+    if re.search(r"\bvariant\b", raw_title, re.IGNORECASE):
+        return True
+    if re.search(r"\b\d+\s+(?:con|com)\s+", raw_title, re.IGNORECASE):
+        return False
+    return bool(page_url and _PANINI_VARIANT_SKU.search(page_url.lower()))
 
 
 def _variant_path(path: str) -> str:

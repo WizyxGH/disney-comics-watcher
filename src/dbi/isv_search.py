@@ -770,7 +770,9 @@ def _search_issue_path(raw_title: str, country: str, page_url: str | None, publi
                     score = 90
                 elif len(term_words) >= 2 and term_words <= set(norm_title.split()):
                     score = 80
-                elif term.startswith(clean_title + " ") or clean_title.startswith(term + " "):
+                elif clean_title.startswith(term + " "):
+                    score = 75
+                elif term.startswith(clean_title + " "):
                     score = 70
                 elif _contains_words(term, clean_title) or _contains_words(clean_title, term):
                     score = 40
@@ -786,15 +788,24 @@ def _search_issue_path(raw_title: str, country: str, page_url: str | None, publi
             if scores:
                 # Never pick a series that already printed this number long ago (even on
                 # an exact title match like 1957 it/AT #28 vs 2026 it/ATP #28).
+                had_exact = max(scores.values()) >= 100
                 scores = {p: sc for p, sc in scores.items() if _not_an_old_number(p, num)}
+                if had_exact:
+                    # If an exact title match was rejected as an old issue, don't
+                    # fall back to a shorter-prefix or loose match (< 75) on another series,
+                    # nor to canonical word fallback.
+                    scores = {p: sc for p, sc in scores.items() if sc >= 75}
+                    if not scores:
+                        return None
             if scores and newest:
                 # A match to a series that stopped years ago must not beat a
-                # running series (e.g. dead it/ATN score 100 vs running it/ATP score 90).
+                # running series (e.g. dead it/ATN score 100 vs running it/ATP score 90),
+                # and a loose match (< 100) must never land on a dead series.
                 running_scores = {
                     p: sc for p, sc in scores.items()
                     if _pub_stats(p)["last_year"] >= newest - _RUNNING_YEARS
                 }
-                if running_scores:
+                if running_scores or max(scores.values()) < 100:
                     scores = running_scores
             if scores and max(scores.values()) > best_score:
                 best_score = max(scores.values())

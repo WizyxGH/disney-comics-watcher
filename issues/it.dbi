@@ -1,11 +1,11 @@
-ATN  29      h3 Almanacco Topolino 29 [issdate:2026-12-01] [price:5.90 EUR] [inx:-]
-ATN  29a    IC ATN  29     1 c                      CV
+ATP  29      h3 Almanacco Topolino 29 [issdate:2026-12-01] [price:5.90 EUR] [inx:-]
+ATP  29a    IC ATN  29     1 c                      CV
 
 DBIG225      h3 Disney Big 225 [issdate:2026-12-18] [price:6.90 EUR] [inx:-]
 DBIG225a    IC DBIG225     1 c                  DD  CV [xapp:DD,MM,DA,PK]
 
-DMIX 41SP3   h3 Disney Mix Speciale 43 [issdate:2026-11-03] [price:6.50 EUR] [inx:-]
-DMIX 41SP3a ?              1 c
+DMIX 43      h3 Disney Mix Speciale 43 [issdate:2026-11-03] [price:6.50 EUR] [inx:-]
+DMIX 43a    ?              1 c
 
 DSE  61B     h3 PK: Meno Due all'Alba - Variant Fabio Celoni [issdate:2026-09-10] [price:8.90 EUR] [inx:-]
 DSE  61Ba   ?              1 c

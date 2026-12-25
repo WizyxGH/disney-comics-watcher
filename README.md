@@ -12,7 +12,7 @@
 
 **Disney Comics Watcher** is an open-source, automated platform designed to monitor new releases and announcements of Disney magazines and comic books across **27 countries worldwide** (France, USA, Germany, Italy, Brazil, Mexico, Turkey, Greece, Spain, Netherlands, United Kingdom, Denmark, Norway, Sweden, Finland, Iceland, Egypt, Poland, Czech Republic, Bulgaria, Croatia, Estonia, Latvia, Lithuania, Serbia, Slovenia, and China).
 
-It combines real-time notification dispatch (Telegram, Discord), automated Inducks `.dbi` skeleton generation, and an interactive **web agenda** application.
+It combines real-time notification dispatch (Telegram, Discord) and automated Inducks `.dbi` skeleton generation.
 
 > ⭐️ **If you like this project, please consider giving it a star on GitHub! It helps a lot!** ⭐️
 
@@ -21,7 +21,6 @@ It combines real-time notification dispatch (Telegram, Discord), automated Induc
 ## 🎯 Features
 
 - **Worldwide Coverage (27 Countries)** — Monitors publishers across Europe, North & South America, the Middle East, and Asia.
-- **Interactive Web Agenda** — Clean, responsive web app with monthly calendar and chronological list views, instant search, country filtering, cover previews, and dark/light themes.
 - **New Magazine Issues & Announcements** — Extracts cover art, issue numbers, retail prices, barcodes (EAN), and precise publication dates.
 - **Multi-Platform Notifications** — Real-time alerts dispatched to Telegram channels/topics and Discord servers with country-role pings.
 - **Inducks Pre-Indexing** — Automatically generates and maintains `.dbi` skeleton files for seamless integration into the [Inducks database](https://inducks.org/), with global story/cover resolution (`inducks_story.title`, `inducks_charactername` hero-prefix stripping, and `inducks-dbi` first-page/cover dHash & length matching) and automatic cleanup when issues get indexed.
@@ -61,30 +60,6 @@ It combines real-time notification dispatch (Telegram, Discord), automated Induc
 | 🇷🇸 Serbia | `rs` | Egmont Serbia | Serbian Disney releases |
 | 🇸🇮 Slovenia | `si` | Egmont Slovenia | Slovenian Disney releases |
 | 🇨🇳 China | `cn` | DRP / Disney China | Chinese translations and local editions |
-
----
-
-## 🌐 Web Agenda Application
-
-The project features a lightweight, standalone responsive web app located in `web/`:
-
-- **Monthly Calendar Grid** — Displays all issues day by day with real-time badges and day inspection.
-- **Chronological List View** — Browse upcoming and recently released issues in order.
-- **Dynamic Filters** — Filter by country (simple clean dropdown menu) and release status (*All*, *Upcoming*, *Released*).
-- **Fast Search** — Real-time filter across titles, publishers, series names, and EAN numbers.
-- **Light & Dark Themes** — Automatic system preference detection with manual toggle.
-- **Mobile Responsive** — Optimized for both desktop displays and mobile touch devices.
-
-### Launching the Web App locally:
-
-```bash
-# 1. Export fresh releases data (merges local DBI issues + live scraper catalogs)
-python export_agenda.py web/data/releases.json
-
-# 2. Start a local HTTP server
-python -m http.server 8000 --directory web
-```
-Then navigate to `http://localhost:8000` in your browser.
 
 ---
 

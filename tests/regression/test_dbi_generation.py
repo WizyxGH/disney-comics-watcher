@@ -88,7 +88,7 @@ class AkuankkaStoryCodes(unittest.TestCase):
 
 class GreekEnricherTests(unittest.TestCase):
     def test_parse_kathimerini_stories_komix(self):
-        from src.gr_enricher import parse_kathimerini_stories
+        from src.dbi.gr_enricher import parse_kathimerini_stories
         sample_html = """
         <p>Η περιπέτεια και το γέλιο συνεχίζονται στις νέες ιστορίες Κόμιξ που κυκλοφορούν στα περίπτερα.</p>
         <p>ΕΝΑ ΜΩΡΟ ΓΙΑ ΔΥΟ Two Men and a Baby: Μια ιστορία του David Gerstein, από το πενάκι του Vicar</p>
@@ -105,7 +105,7 @@ class GreekEnricherTests(unittest.TestCase):
         self.assertEqual(stories[2]["orig_title"], "Well Enough")
 
     def test_parse_kathimerini_stories_numbered(self):
-        from src.gr_enricher import parse_kathimerini_stories
+        from src.dbi.gr_enricher import parse_kathimerini_stories
         sample_html = """
         <p>07 ΤΖΩΝ ΡΟΜΠΑΞ Η ΜΠΑΛΑΝΤΑ ΤΟΥ ΤΖΩΝ ΡΟΜΠΑΞ</p>
         <p>47 ΜΙΚΡΟΙ ΕΞΕΡΕΥΝΗΤΕΣ ΤΟ ΑΡΧΙΠΕΛΑΓΟΣ ΤΩΝ ΧΕΛΩΝΩΝ Α ‘ μέρος</p>
@@ -121,7 +121,7 @@ class GreekEnricherTests(unittest.TestCase):
 
     def test_fetch_pressreader_manifest_fast_mocked(self):
         from unittest.mock import MagicMock
-        from src.gr_enricher import fetch_pressreader_issue_manifest
+        from src.dbi.gr_enricher import fetch_pressreader_issue_manifest
 
         mock_session = MagicMock()
         mock_auth_resp = MagicMock()
@@ -205,7 +205,7 @@ class GreekEnricherTests(unittest.TestCase):
                 os.chdir(old_cwd)
 
     def test_match_komix_story_resolves_english_title_and_pages(self):
-        from src.gr_enricher import match_komix_story
+        from src.dbi.gr_enricher import match_komix_story
         from tests.regression.fake_inducks import FakeInducks
         with FakeInducks():
             match = match_komix_story({"title": "Duck of Thunder"})
@@ -225,7 +225,7 @@ class GreekEnricherTests(unittest.TestCase):
 
     def test_ltb_enricher_extracts_og_image_cover_url(self):
         from bs4 import BeautifulSoup
-        from src.ltb_enricher import _parse_cover_url
+        from src.dbi.ltb_enricher import _parse_cover_url
         soup = BeautifulSoup(
             '<meta property="og:image" content="https://www.lustiges-taschenbuch.de/sites/default/files/cover/LTB-618.jpg">',
             "html.parser",
@@ -236,7 +236,7 @@ class GreekEnricherTests(unittest.TestCase):
         )
 
     def test_build_ltb_url_handles_unspaced_issue_codes(self):
-        from src.ltb_enricher import _build_ltb_url
+        from src.dbi.ltb_enricher import _build_ltb_url
         self.assertEqual(
             _build_ltb_url("de/LTBE100"),
             "https://www.lustiges-taschenbuch.de/ausgaben/nebenreihen/enten-edition/band-100",

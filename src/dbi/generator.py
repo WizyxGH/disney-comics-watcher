@@ -283,12 +283,12 @@ def generate_dbi_skeleton(info: dict, publication_type: str, overrides: dict | N
             try:
                 info["issue_path"] = issue_path
                 if publication_type == "de":
-                    from src.ltb_enricher import enrich_ltb_metadata
+                    from src.dbi.ltb_enricher import enrich_ltb_metadata
                     info = enrich_ltb_metadata(info)
                     if info.get("name"):
                         data["name"] = info["name"]
                 else:
-                    from src.gr_enricher import enrich_gr_metadata
+                    from src.dbi.gr_enricher import enrich_gr_metadata
                     info = enrich_gr_metadata(info)
                 for key in ("date", "pages", "price"):
                     if info.get(key):

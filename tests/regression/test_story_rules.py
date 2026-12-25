@@ -68,7 +68,7 @@ class LtbSkeleton(unittest.TestCase):
         enriched = dict(info, pages=230, pages_estimated=True, stories=[
             story("I TL 3583-1P", 5, 52, "Marco Polo"), story("I TL 3622-1", 57, 30, "Goofs"),
             story("I TL 3017-3", 87, 104, "Lang")])
-        with mock.patch("src.ltb_enricher.enrich_ltb_metadata", lambda i: dict(enriched)):
+        with mock.patch("src.dbi.ltb_enricher.enrich_ltb_metadata", lambda i: dict(enriched)):
             lines = generate_dbi_skeleton(info, "de").splitlines()
         self.assertNotIn("[pages:230]", lines[0], "a page count worked out from the last story is not written")
         self.assertEqual(lines[2][:30], "LTB 613p005 I TL 3583-1P  26 3")

@@ -239,7 +239,7 @@ def fetch_lustiges_taschenbuch_de_details(url: str) -> dict:
         s = get_session()
         r = s.get(url, timeout=15)
         if r.status_code == 200:
-            from src.ltb_enricher import _parse_stories
+            from src.dbi.ltb_enricher import _parse_stories
             cover_title, issue_date, stories = _parse_stories(r.text)
             if issue_date:
                 details["date"] = issue_date

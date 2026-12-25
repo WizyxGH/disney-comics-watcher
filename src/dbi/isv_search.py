@@ -350,7 +350,23 @@ def _load_country_pubs(country: str):
             _PUB_CACHE[country].append((str(pub_code), norm_title, clean_title, int(count or 0)))
 
 
-def _pick_publication(pub_codes: list[str], num: str | None) -> str:
+_PUBLISHER_STOPWORDS = frozenset({
+    "comics", "editore", "editions", "edition", "publishing", "publisher",
+    "entertainment", "media", "group", "presse", "verlag", "books",
+    "italia", "france", "deutschland", "usa", "inc", "ltd", "gmbh", "sas", "srl",
+})
+
+
+def _publisher_tokens(publisher: str | None) -> list[str]:
+    if not publisher:
+        return []
+    return [
+        w for w in _normalize(publisher).split()
+        if len(w) >= 3 and w not in _PUBLISHER_STOPWORDS
+    ]
+
+
+def _pick_publication(pub_codes: list[str], num: str | None, country: str = "", publisher: str | None = None) -> str:
     """Among publications sharing a title, the one an issue number belongs to.
 
     Inducks splits a relaunched magazine into periods with the same title
@@ -358,6 +374,8 @@ def _pick_publication(pub_codes: list[str], num: str | None) -> str:
       - a YYYY-MM number goes to the series numbered that way (bg/MAC, not bg/MA);
       - otherwise a series still running wins over a dead one, "running" being
         judged against the newest of them, so a stale dump does not matter;
+      - when publisher is known and matches a publication's title qualifier
+        (e.g. "(Panini)"), that publication is preferred;
       - then the series whose last number is closest to the issue's.
     """
     pub_codes = list(dict.fromkeys(pub_codes))
@@ -370,6 +388,13 @@ def _pick_publication(pub_codes: list[str], num: str | None) -> str:
         if dated:
             pub_codes = dated
 
+    pub_tokens = _publisher_tokens(publisher)
+    pub_matched: set[str] = set()
+    if pub_tokens and country:
+        for p, norm_t, _, _ in _PUB_CACHE.get(country, []):
+            if p in pub_codes and any(_contains_words(norm_t, tok) for tok in pub_tokens):
+                pub_matched.add(p)
+
     years = [stats[p]["last_year"] for p in pub_codes if stats[p]["last_year"]]
     newest = max(years) if years else 0
 
@@ -377,7 +402,7 @@ def _pick_publication(pub_codes: list[str], num: str | None) -> str:
         st = stats[p]
         running = bool(newest) and st["last_year"] >= newest - _RUNNING_YEARS
         distance = abs(int(num) - st["max_num"]) if num and num.isdigit() and st["max_num"] else float("inf")
-        return (not running, distance, -st["count"])
+        return (not running, p not in pub_matched, distance, -st["count"])
 
     return min(pub_codes, key=key)
 
@@ -732,6 +757,7 @@ def _search_issue_path(raw_title: str, country: str, page_url: str | None, publi
 
         best_score, best_tied = 0, []
         newest = _country_newest_year(country)
+        pub_tokens = _publisher_tokens(publisher)
         for term in dict.fromkeys(t for t in search_terms if t):
             term_words = set(term.split())
             scores: dict[str, int] = {}
@@ -750,8 +776,10 @@ def _search_issue_path(raw_title: str, country: str, page_url: str | None, publi
                     score = 40
                 else:
                     continue
+                if pub_tokens and any(_contains_words(norm_title, tok) for tok in pub_tokens):
+                    score += 15
                 scores[pub_code] = max(score, scores.get(pub_code, 0))
-            if term == segment_term and 100 not in scores.values() and 90 not in scores.values():
+            if term == segment_term and max(scores.values(), default=0) < 90:
                 # A lone segment is only trusted as an exact series name: a
                 # loose hit on "Das Magazin" means nothing.
                 continue
@@ -759,22 +787,24 @@ def _search_issue_path(raw_title: str, country: str, page_url: str | None, publi
                 # Never pick a series that already printed this number long ago (even on
                 # an exact title match like 1957 it/AT #28 vs 2026 it/ATP #28).
                 scores = {p: sc for p, sc in scores.items() if _not_an_old_number(p, num)}
-            if scores and 100 not in scores.values():
-                # A loose or parenthetical-stripped match to a series that stopped years ago
-                # must not beat a running series (e.g. dead it/ATN vs running it/ATP).
-                scores = {
+            if scores and newest:
+                # A match to a series that stopped years ago must not beat a
+                # running series (e.g. dead it/ATN score 100 vs running it/ATP score 90).
+                running_scores = {
                     p: sc for p, sc in scores.items()
-                    if not newest or _pub_stats(p)["last_year"] >= newest - _RUNNING_YEARS
+                    if _pub_stats(p)["last_year"] >= newest - _RUNNING_YEARS
                 }
+                if running_scores:
+                    scores = running_scores
             if scores and max(scores.values()) > best_score:
                 best_score = max(scores.values())
                 # Homonyms (periods of one magazine) tie: the number decides.
                 best_tied = [p for p, sc in scores.items() if sc == best_score]
-            if best_score == 100:
+            if best_score >= 100:
                 break
 
         if best_tied:
-            return issue_code(_pick_publication(best_tied, num), num)
+            return issue_code(_pick_publication(best_tied, num, country=country, publisher=publisher), num)
 
     # 4. Fallback canonical word match (for subtitles: e.g. "Topolino - La grande sfida"),
     # as loose as the matches above, so held to the same number check.
